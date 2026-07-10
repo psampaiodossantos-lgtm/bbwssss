@@ -1,0 +1,14 @@
+{
+"sdd_g82_trunkliner": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Trunk Liner",
+        "value":800,
+    },
+    "slotType" : "sdd_g82_trunkliner",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_trunkliner", ["sdd_g82_body", "sdd_g82_floor"]],
+    ],
+},
+}

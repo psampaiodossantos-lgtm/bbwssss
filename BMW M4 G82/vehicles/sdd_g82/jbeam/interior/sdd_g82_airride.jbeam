@@ -1,0 +1,18 @@
+{
+"sdd_g82_airlift": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"AirLift Air Compressor Assembly",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_airlift",
+	  "slots":[
+        ["type", "default", "description"],
+        ["sdd_g82_airlift_controller","sdd_g82_airlift_controller", "AirLift Controller"],
+    ],
+	 "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_airlift_tank", ["sdd_g82_body", "sdd_g82_floor"]],
+    ],
+},
+}

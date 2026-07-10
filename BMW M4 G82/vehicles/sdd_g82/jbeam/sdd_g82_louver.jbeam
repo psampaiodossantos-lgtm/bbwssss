@@ -1,0 +1,14 @@
+{
+"sdd_g82_louver_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Louver",
+        "value":200,
+    },
+    "slotType" : "sdd_g82_louver_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+		 ["sdd_g82_louver", ["sdd_g82_body"]],
+    ],
+},
+}

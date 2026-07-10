@@ -1,0 +1,64 @@
+{
+"sdd_g82_visor_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Right Sun Visor",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_visor_R",
+	"props": [
+        ["func",            "mesh",                   "idRef:", "idX:", "idY:", "baseRotation",          "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        ["visorR_state",             "sdd_g82_visor_R",                   "rf1", "rf1r", "rf2",     {"x":-94.394, "y":174.618, "z":-0.207}, {"x":-90, "y":0, "z":0}, {"x":0, "y":0, "z":0}, -360,   360,   0,        1],
+    ],
+	 "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_visor_R_mount", ["sdd_g82_body", "sdd_g82_roof"]],
+    ],
+	"triggers2": [
+        ["id", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+
+		 ["visorRFold", "rf1", "rf1r", "rf2", "box", {"x":0.04, "y":0.04, "z":0.04}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.19, "y":0.0, "z":-0.1}]
+
+],
+  "triggerEventLinks2":[
+        ["triggerId:triggers2", "triggerInput", "inputAction"],
+		
+		  ["visorRFold", "action0", "visorRFold"],
+    ],
+		 "actionsEnabled": [
+        ["id"],
+        ["visorRFold"],
+    ],
+},
+"sdd_g82_visor_L": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Left Sun Visor",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_visor_L",
+	"props": [
+        ["func",            "mesh",                   "idRef:", "idX:", "idY:", "baseRotation",          "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        ["visorL_state",             "sdd_g82_visor_L",                   "rf1", "rf1l", "rf2",     {"x":83.640, "y":-5.264, "z":-1.009}, {"x":-90, "y":0, "z":0}, {"x":0, "y":0, "z":0}, -360,   360,   0,        1],
+    ],
+		 "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_visor_L_mount", ["sdd_g82_body", "sdd_g82_roof"]],
+    ],
+	"triggers2": [
+        ["id", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+
+		 ["visorLFold", "rf1", "rf1l", "rf2", "box", {"x":0.04, "y":0.04, "z":0.04}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.19, "y":0.0, "z":0.05}]
+
+],
+   "triggerEventLinks2":[
+        ["triggerId:triggers2", "triggerInput", "inputAction"],
+		
+		  ["visorLFold", "action0", "visorLFold"],
+    ],
+	 "actionsEnabled": [
+        ["id"],
+        ["visorLFold"],
+    ],
+},
+}

@@ -1,0 +1,175 @@
+{
+  "Author":"RoyalRenderings",
+  "Body Style":"Coupe",
+  "Brand":"BMW",
+  "Country":"Germany",
+  "Derby Class":"Sports Car",
+  "Description":"The BMW G82 M4 is the current generation of BMW's iconic high-performance coupe. Featuring a twin-turbocharged 3.0L inline-six engine producing up to 503 horsepower in Competition trim, the M4 delivers exhilarating performance with 0-60 mph times as low as 3.4 seconds. Its aggressive styling is defined by the controversial oversized kidney grille, muscular proportions, and aerodynamic elements that enhance both form and function.Available in both rear-wheel and all-wheel drive configurations, the M4 offers precise handling through its adaptive suspension, electronic differential, and optional carbon ceramic brakes. The driver-focused interior combines luxury with motorsport-inspired details, featuring supportive sport seats, premium materials, and the latest BMW infotainment technology. The G82 M4 continues BMW's performance legacy while embracing modern technology and bold design.",
+  "Name":"M4 G82",
+  "Slogan":"Sheer driving pleasure",
+  "Type":"Car",
+  "Years":{
+    "max":2026,
+    "min":2020
+  },
+  "defaultPaintName1":"Alpine White",
+  "default_pc":"G82 M4 Competition Xdrive (A)",
+  "paints":{
+"Aventurine Red Metallic":{
+       "baseColor":[
+        0.502,
+        0,
+        0,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":1,
+      "roughness":1
+    },
+ "Toronto Red":{
+        "baseColor":[
+        0.848,
+        0,
+        0,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":0,
+      "roughness":1
+    },
+"Sao Paulo Yellow":{
+       "baseColor":[
+        0.63,
+        0.68,
+        0.04,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":0,
+      "roughness":0
+    },
+"Isle Of Man Green":{
+      "baseColor":[
+        0.12,
+        0.617,
+        0.447,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":1,
+      "roughness":0.914
+    },
+"Portimao Blue":{
+      "baseColor":[
+        0.045,
+        0.28,
+        0.766,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":1,
+      "roughness":1
+    },
+"Frozen Portimao Blue":{
+      "baseColor":[
+        0.045,
+        0.28,
+        0.766,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":1,
+      "metallic":1,
+      "roughness":1
+    },
+"Tanzanite Blue":{
+           "baseColor":[
+        0,
+        0.108,
+        0.332,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":1,
+      "roughness":0.757
+    },
+"Alpine White":{
+           "baseColor":[
+        0.754,
+        0.754,
+        0.754,
+        1
+      ],
+      "clearcoat":0,
+      "clearcoatRoughness":0,
+      "metallic":0,
+      "roughness":0
+    },
+"Frozen Brilliant White":{
+         "baseColor":[
+        0.754,
+        0.754,
+        0.754,
+        1
+      ],
+      "clearcoat":0,
+      "clearcoatRoughness":0,
+      "metallic":0.337,
+      "roughness":0.708
+    },
+"Brooklyn Grey Metallic":{
+              "baseColor":[
+        0.537,
+        0.608,
+        0.652,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":0.765,
+      "roughness":1
+    },
+"Skyscraper Gray":{
+         "baseColor":[
+        0.503,
+        0.503,
+        0.503,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":1,
+      "roughness":1
+    },
+"Dravit Grey":{
+              "baseColor":[
+        0.252,
+        0.275,
+        0.311,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":0.65,
+      "roughness":1
+    },
+"Black saphire metallic":{
+          "baseColor":[
+        0.029,
+        0.029,
+        0.029,
+        1
+      ],
+      "clearcoat":1,
+      "clearcoatRoughness":0,
+      "metallic":1,
+      "roughness":0.761
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "0-100 km/h": 3.9,
+  "0-100 mph": 8.4,
+  "0-120 mph": 11.7,
+  "0-200 km/h": 12.5,
+  "0-60 mph": 3.8,
+  "100-0 km/h": 32.8,
+  "100-200 km/h": 8.6,
+  "60-0 mph": 107,
+  "60-100 mph": 4.6,
+  "60-120 mph": 7.9,
+  "Body Style": "Coupe",
+  "BoundingBox": [
+    [
+      -0.73,
+      -2.12,
+      -0.165
+    ],
+    [
+      1.39,
+      2.33,
+      1.16
+    ]
+  ],
+  "Braking G": 1.113,
+  "Config Type": "Factory",
+  "Configuration": "G82 M4 Competition Jake Schnatter (A)",
+  "Description": "Famous spec of popular content creator Jake Schnatter. Equipped with a 3.0L twin-turbocharged inline-6 engine (S58) producing 503 hp and 479 lb-ft of torque. Features BMW's 8-speed M Steptronic transmission and rear-wheel drive configuration.",
+  "Drag Times": {
+    "time_1000": 11.41515025,
+    "time_1_4": 13.54946059,
+    "time_1_8": 8.894032032,
+    "time_330": 5.969927296,
+    "time_60": 2.464764958,
+    "velAt_1_4": 47.61142423,
+    "velAt_1_8": 38.23195861
+  },
+  "Drivetrain": "RWD",
+  "Fuel Type": "Gasoline",
+  "Induction Type": "Twin Turbo",
+  "Off-Road Score": 33,
+  "Population": 5000,
+  "Power": 503,
+  "PowerPeakRPM": "5600 - 7200",
+  "Propulsion": "ICE",
+  "Top Speed": 80.47, 
+  "Torque": 479,
+  "TorquePeakRPM": "2750 - 5500",
+  "Transmission": "Automatic",
+  "Value": 74700,
+  "Weight": 3830,
+  "Weight/Power": 7.61,
+  "defaultPaintName1": "Isle Of Man Green"
+}

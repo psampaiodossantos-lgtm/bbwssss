@@ -1,0 +1,751 @@
+{
+    "sdd_g82_subwoofer_JL_trunk":{
+        "information":{
+        "authors":"RoyalRenderings",
+        "name":"JL Audio 12s Trunk Subwoofer Box",
+        "value":800,
+        },
+    "slotType" : "sdd_g82_subwoofer",
+
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+		["sdd_g80_subgain_base", ["sdd_g82_dash"]],
+        ["sdd_g80_subbox_JL_trunk", ["sdd_g82_subwoofer"]],
+        ["sdd_g80_subframe_L_JL_trunk", ["sdd_g82_subwoofer"]],
+        ["sdd_g80_subframe_R_JL_trunk", ["sdd_g82_subwoofer"]],
+        ["sdd_g80_subgasket_L_JL_trunk", ["sdd_g82_subwoofer_frame_L", "sdd_g82_subwoofer_L"]],
+        ["sdd_g80_subgasket_R_JL_trunk", ["sdd_g82_subwoofer_frame_R", "sdd_g82_subwoofer_R"]],
+		["sdd_g80_sub_L_JL", ["sdd_g82_subwoofer_L"]],
+        ["sdd_g80_sub_R_JL", ["sdd_g82_subwoofer_R"]],
+    ],
+	
+	 "props": [
+        ["func", "mesh", "idRef:", "idX:", "idY:", "baseRotation", "rotation", "translation", "min", "max", "offset", "multiplier"],
+        ["bassGain", "sdd_g80_subgain_knob", "dsh2","dsh2r","dsh1", {"x":73.611, "y":146.815, "z":-4.262}, {"x":0, "y":0, "z":-300}, {"x":0, "y":0, "z":0}, 0, 1, 0, 1],
+    ],
+ "controller": [
+    ["fileName"],
+    ["bassGainController", {}]
+],
+	 "triggers2":[
+        ["id", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+        ["subGain", "dsh2", "dsh2r", "dsh1", "sphere", 0.01, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.094, "y":-0.074, "z":-0.18}]
+    ],   
+
+
+    "triggerEventLinks2":[
+        ["triggerId:triggers2", "triggerInput", "inputAction"],
+        ["subGain", "action0", "subGain_up"],
+		 ["subGain", "action2", "subGain_down"],
+    ],
+
+    "actionsEnabled": [
+        ["id"],
+        ["subGain_up"],
+		["subGain_down"],
+
+    ],
+    "rails": {
+        "subwoofer_L1":{
+            "links:":["sbwfr_1l", "sbwfr_1ll"], "looped":false, "capped":true,
+        },
+		"subwoofer_L2":{
+            "links:":["sbwfr_2l", "sbwfr_2ll"], "looped":false, "capped":true,
+        },
+		"subwoofer_L3":{
+            "links:":["sbwfr_3l", "sbwfr_3ll"], "looped":false, "capped":true,
+        },
+		"subwoofer_L4":{
+            "links:":["sbwfr_4l", "sbwfr_4ll"], "looped":false, "capped":true,
+        },
+		"subwoofer_L5":{
+            "links:":["sbwfr_5l", "sbwfr_5ll"], "looped":false, "capped":true,
+        },
+		"subwoofer_L6":{
+            "links:":["sbwfr_6l", "sbwfr_6ll"], "looped":false, "capped":true,
+        },
+		"subwoofer_L7":{
+            "links:":["sbwfr_7l", "sbwfr_7ll"], "looped":false, "capped":true,
+        },
+		"subwoofer_L8":{
+            "links:":["sbwfr_8l", "sbwfr_8ll"], "looped":false, "capped":true,
+        },
+		
+		
+		  "subwoofer_R1":{
+            "links:":["sbwfr_1r", "sbwfr_1rr"], "looped":false, "capped":true,
+        },
+		"subwoofer_R2":{
+            "links:":["sbwfr_2r", "sbwfr_2rr"], "looped":false, "capped":true,
+        },
+		"subwoofer_R3":{
+            "links:":["sbwfr_3r", "sbwfr_3rr"], "looped":false, "capped":true,
+        },
+		"subwoofer_R4":{
+            "links:":["sbwfr_4r", "sbwfr_4rr"], "looped":false, "capped":true,
+        },
+		"subwoofer_R5":{
+            "links:":["sbwfr_5r", "sbwfr_5rr"], "looped":false, "capped":true,
+        },
+		"subwoofer_R6":{
+            "links:":["sbwfr_6r", "sbwfr_6rr"], "looped":false, "capped":true,
+        },
+		"subwoofer_R7":{
+            "links:":["sbwfr_7r", "sbwfr_7rr"], "looped":false, "capped":true,
+        },
+		"subwoofer_R8":{
+            "links:":["sbwfr_8r", "sbwfr_8rr"], "looped":false, "capped":true,
+        },
+
+    },
+    "slidenodes": [
+        ["id:", "railName", "attached", "fixToRail", "tolerance", "spring", "strength", "capStrength"],
+        ["sbwfc_1l", "subwoofer_L1", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_2l", "subwoofer_L2", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_3l", "subwoofer_L3", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_4l", "subwoofer_L4", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_5l", "subwoofer_L5", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_6l", "subwoofer_L6", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_7l", "subwoofer_L7", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_8l", "subwoofer_L8", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		
+		["sbwfc_1r", "subwoofer_R1", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_2r", "subwoofer_R2", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_3r", "subwoofer_R3", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_4r", "subwoofer_R4", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_5r", "subwoofer_R5", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_6r", "subwoofer_R6", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_7r", "subwoofer_R7", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+		["sbwfc_8r", "subwoofer_R8", true, true, 0.0, 2801000, "FLT_MAX", "FLT_MAX"],
+    ],
+    "hydros": [
+        ["id1:","id2:"],
+        {"beamDeform":175000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":10001000,"beamDamp":0},
+        {"beamPrecompression":1.0},
+        ["sbwfc_1l","sbwfr_1ll", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_2l","sbwfr_2ll", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_3l","sbwfr_3ll", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_4l","sbwfr_4ll", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_5l","sbwfr_5ll", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_6l","sbwfr_6ll", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_7l","sbwfr_7ll", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_8l","sbwfr_8ll", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		
+		["sbwfc_1r","sbwfr_1rr", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_2r","sbwfr_2rr", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_3r","sbwfr_3rr", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_4r","sbwfr_4rr", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_5r","sbwfr_5rr", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_6r","sbwfr_6rr", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_7r","sbwfr_7rr", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+		["sbwfc_8r","sbwfr_8rr", {"inputSource":"rlaSubwooferDriver","inLimit":0.8,"outLimit":1.5,"inRate":100,"outRate":100,"inputFactor":1}],
+        {"beamPrecompression":1.0},
+    ],
+
+   "nodes":[
+        ["id", "posX", "posY", "posZ"],
+        {"selfCollision":false, "collision":true},
+        {"nodeWeight":2},
+        {"frictionCoef":1},
+        {"nodeMaterial":"|NM_WOOD"},
+        {"group":"sdd_g82_subwoofer"},
+		//Sub Box
+        ["sbwf1l", 0.35349, 1.59772, 0.57821],
+        ["sbwf2l", 0.35349, 1.98675, 0.57821],
+        ["sbwf3l", 0.35349, 1.95172, 0.91691],
+        ["sbwf4l", 0.35349, 1.69444, 0.91691],
+		
+		["sbwf1r", -0.35349, 1.59772, 0.57821],
+        ["sbwf2r", -0.35349, 1.98675, 0.57821],
+        ["sbwf3r", -0.35349, 1.95172, 0.91691],
+        ["sbwf4r", -0.35349, 1.69444, 0.91691],
+
+
+  {"nodeWeight":1},
+        {"group":"sdd_g82_subwoofer_frame_L"},
+		//Sub Mounting Ring Left
+        ["sbwf_SBWF_1l", 0.26947, 1.95665, 0.86732],
+        ["sbwf_SBWF_2l", 0.08232, 1.95665, 0.86732],
+        ["sbwf_SBWF_3l", 0.26947, 1.97870, 0.69062],
+        ["sbwf_SBWF_4l", 0.08232, 1.97870, 0.69062],
+        ["sbwf_SBWF_5l", 0.31026, 1.96793, 0.77611],
+        ["sbwf_SBWF_6l", 0.17789, 1.95279, 0.90097],
+        ["sbwf_SBWF_7l", 0.17789, 1.98377, 0.65114],
+        ["sbwf_SBWF_8l", 0.04552, 1.96804, 0.77590],
+		
+		
+  {"nodeWeight":1},
+        {"group":"sdd_g82_subwoofer_frame_R"},
+		//Sub Mounting Ring Right
+		
+		["sbwf_SBWF_1r", -0.26947, 1.95665, 0.86732],
+        ["sbwf_SBWF_2r", -0.08232, 1.95665, 0.86732],
+        ["sbwf_SBWF_3r", -0.26947, 1.97870, 0.69062],
+        ["sbwf_SBWF_4r", -0.08232, 1.97870, 0.69062],
+        ["sbwf_SBWF_5r", -0.31026, 1.96793, 0.77611],
+        ["sbwf_SBWF_6r", -0.17789, 1.95279, 0.90097],
+        ["sbwf_SBWF_7r", -0.17789, 1.98377, 0.65114],
+        ["sbwf_SBWF_8r", -0.04552, 1.96804, 0.77590],
+		
+		 {"group":"sdd_g82_subwoofer_rail_L"},
+		   {"nodeWeight":1.5},
+		 //Coil Front
+		   ["sbwfr_1l", 0.24548, 2.00745, 0.84717],
+            ["sbwfr_2l", 0.10736, 2.00745, 0.84717],
+            ["sbwfr_3l", 0.24548, 2.02950, 0.71074],
+            ["sbwfr_4l", 0.10736, 2.02950, 0.71074],
+            ["sbwfr_5l", 0.27558, 2.01873, 0.77675],
+            ["sbwfr_6l", 0.17789, 2.00359, 0.87316],
+            ["sbwfr_7l", 0.17789, 2.03457, 0.68026],
+            ["sbwfr_8l", 0.08020, 2.01884, 0.77659],
+
+		//Coil Rear
+            ["sbwfr_1ll", 0.24548, 1.91942, 0.84717],
+            ["sbwfr_2ll", 0.10736, 1.91942, 0.84717],
+            ["sbwfr_3ll", 0.24548, 1.94147, 0.71074],
+            ["sbwfr_4ll", 0.10736, 1.94147, 0.71074],
+            ["sbwfr_5ll", 0.27558, 1.93070, 0.77675],
+            ["sbwfr_6ll", 0.17789, 1.91556, 0.87316],
+            ["sbwfr_7ll", 0.17789, 1.94654, 0.68026],
+            ["sbwfr_8ll", 0.08020, 1.93081, 0.77659],
+		  {"group":"sdd_g82_subwoofer_rail_R"},
+		    {"nodeWeight":1.5},
+ //Coil Front
+		   ["sbwfr_1r", -0.24548, 2.00745, 0.84717],
+            ["sbwfr_2r", -0.10736, 2.00745, 0.84717],
+            ["sbwfr_3r", -0.24548, 2.02950, 0.71074],
+            ["sbwfr_4r", -0.10736, 2.02950, 0.71074],
+            ["sbwfr_5r", -0.27558, 2.01873, 0.77675],
+            ["sbwfr_6r", -0.17789, 2.00359, 0.87316],
+            ["sbwfr_7r", -0.17789, 2.03457, 0.68026],
+            ["sbwfr_8r", -0.08020, 2.01884, 0.77659],
+
+		//Coil Rear
+            ["sbwfr_1rr", -0.24548, 1.91942, 0.84717],
+            ["sbwfr_2rr", -0.10736, 1.91942, 0.84717],
+            ["sbwfr_3rr", -0.24548, 1.94147, 0.71074],
+            ["sbwfr_4rr", -0.10736, 1.94147, 0.71074],
+            ["sbwfr_5rr", -0.27558, 1.93070, 0.77675],
+            ["sbwfr_6rr", -0.17789, 1.91556, 0.87316],
+            ["sbwfr_7rr", -0.17789, 1.94654, 0.68026],
+            ["sbwfr_8rr", -0.08020, 1.93081, 0.77659],
+
+        {"nodeMaterial":"|NM_PLASTIC"},
+        {"nodeWeight":6},
+        {"selfCollision":false},
+        {"group":"sdd_g82_subwoofer_L"},
+		//Subwoofer Left
+            ["sbwfc_1l", 0.24548, 1.96222, 0.84693],
+            ["sbwfc_2l", 0.10736, 1.96222, 0.84693],
+            ["sbwfc_3l", 0.24548, 1.98427, 0.71050],
+            ["sbwfc_4l", 0.10736, 1.98427, 0.71050],
+            ["sbwfc_5l", 0.27558, 1.97350, 0.77651],
+            ["sbwfc_6l", 0.17789, 1.95836, 0.87291],
+            ["sbwfc_7l", 0.17789, 1.98934, 0.68002],
+            ["sbwfc_8l", 0.08020, 1.97361, 0.77635],
+
+            ["sbwf_WFR_l", 0.17791, 1.94204, 0.77635],
+            ["sbwfcr2l", 0.17791, 1.99362, 0.77635],
+
+
+
+        {"group":"sdd_g82_subwoofer_R"},
+		//Subwoofer Right
+		
+		  ["sbwfc_1r", -0.24548, 1.96222, 0.84693],
+            ["sbwfc_2r", -0.10736, 1.96222, 0.84693],
+            ["sbwfc_3r", -0.24548, 1.98427, 0.71050],
+            ["sbwfc_4r", -0.10736, 1.98427, 0.71050],
+            ["sbwfc_5r", -0.27558, 1.97350, 0.77651],
+            ["sbwfc_6r", -0.17789, 1.95836, 0.87291],
+            ["sbwfc_7r", -0.17789, 1.98934, 0.68002],
+            ["sbwfc_8r", -0.08020, 1.97361, 0.77635],
+
+            ["sbwf_WFR_r", -0.17791, 1.94204, 0.77635],
+            ["sbwfcr2r", -0.17791, 1.99362, 0.77635],
+
+        {"group":""},
+    ],
+        "beams":[
+            ["id1:", "id2:"],   
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+
+          {"beamSpring":1001000,"beamDamp":0},
+          {"beamDeform":9000000,"beamStrength":"FLT_MAX"},
+            ["sbwf4l", "sbwf4r"],
+            ["sbwf4r", "sbwf1r"],
+            ["sbwf1r", "sbwf2r"],
+            ["sbwf2r", "sbwf3r"],
+            ["sbwf3r", "sbwf4r"],
+            ["sbwf4r", "sbwf1l"],
+            ["sbwf1l", "sbwf4l"],
+            ["sbwf4l", "sbwf1r"],
+            ["sbwf1r", "sbwf1l"],
+            ["sbwf1l", "sbwf2l"],
+            ["sbwf2l", "sbwf3l"],
+            ["sbwf3l", "sbwf4l"],
+            ["sbwf4l", "sbwf2l"],
+            ["sbwf3l", "sbwf1l"],
+            ["sbwf2r", "sbwf4r"],
+            ["sbwf3r", "sbwf1r"],
+            ["sbwf1r", "sbwf2l"],
+            ["sbwf1l", "sbwf2r"],
+            ["sbwf2r", "sbwf2l"],
+            ["sbwf3l", "sbwf3r"],
+            ["sbwf3r", "sbwf4l"],
+            ["sbwf3l", "sbwf4r"],
+            ["sbwf3l", "sbwf2r"],
+            ["sbwf3r", "sbwf2l"],
+            ["sbwf2r", "sbwf4l"],
+            ["sbwf3r", "sbwf1l"],
+            ["sbwf3l", "sbwf1r"],
+            ["sbwf4r", "sbwf2l"],
+
+        
+        //Sub Frame L
+          {"beamSpring":1501000,"beamDamp":0},
+            ["sbwf_SBWF_6l", "sbwf_SBWF_1l"],
+            ["sbwf_SBWF_1l", "sbwf_SBWF_5l"],
+            ["sbwf_SBWF_5l", "sbwf_SBWF_3l"],
+            ["sbwf_SBWF_3l", "sbwf_SBWF_7l"],
+            ["sbwf_SBWF_7l", "sbwf_SBWF_4l"],
+            ["sbwf_SBWF_4l", "sbwf_SBWF_8l"],
+            ["sbwf_SBWF_8l", "sbwf_SBWF_2l"],
+            ["sbwf_SBWF_2l", "sbwf_SBWF_6l"],
+            ["sbwf_SBWF_6l", "sbwf_SBWF_7l"],
+            ["sbwf_SBWF_3l", "sbwf_SBWF_2l"],
+            ["sbwf_SBWF_5l", "sbwf_SBWF_8l"],
+            ["sbwf_SBWF_1l", "sbwf_SBWF_4l"],
+
+
+   {"beamSpring":1501000,"beamDamp":0},
+            ["sbwf_SBWF_5l", "sbwfr_5ll"],
+            ["sbwf_SBWF_5l", "sbwfr_5l"],
+            ["sbwf_SBWF_3l", "sbwfr_3ll"],
+            ["sbwf_SBWF_3l", "sbwfr_3l"],
+            ["sbwfr_7ll", "sbwf_SBWF_7l"],
+            ["sbwf_SBWF_7l", "sbwfr_7l"],
+            ["sbwfr_4l", "sbwf_SBWF_4l"],
+            ["sbwf_SBWF_4l", "sbwfr_4ll"],
+            ["sbwfr_8l", "sbwf_SBWF_8l"],
+            ["sbwf_SBWF_8l", "sbwfr_8ll"],
+            ["sbwfr_2l", "sbwf_SBWF_2l"],
+            ["sbwf_SBWF_2l", "sbwfr_2ll"],
+            ["sbwfr_6ll", "sbwf_SBWF_6l"],
+            ["sbwf_SBWF_6l", "sbwfr_6l"],
+            ["sbwfr_1ll", "sbwf_SBWF_1l"],
+            ["sbwf_SBWF_1l", "sbwfr_1l"],
+			   {"beamSpring":1801000,"beamDamp":0},
+            ["sbwf_SBWF_3l", "sbwf1l"],
+            ["sbwf_SBWF_3l", "sbwf2l"],
+            ["sbwf2l", "sbwf_SBWF_7l"],
+            ["sbwf_SBWF_7l", "sbwf1l"],
+            ["sbwf_SBWF_5l", "sbwf1l"],
+            ["sbwf_SBWF_5l", "sbwf2l"],
+            ["sbwf_SBWF_5l", "sbwf3l"],
+            ["sbwf_SBWF_5l", "sbwf4l"],
+            ["sbwf4l", "sbwf_SBWF_1l"],
+            ["sbwf_SBWF_1l", "sbwf3l"],
+            ["sbwf_SBWF_6l", "sbwf3l"],
+            ["sbwf_SBWF_6l", "sbwf4l"],
+            ["sbwf_SBWF_7l", "sbwf2r"],
+            ["sbwf_SBWF_7l", "sbwf1r"],
+            ["sbwf_SBWF_4l", "sbwf2r"],
+            ["sbwf_SBWF_4l", "sbwf1r"],
+            ["sbwf_SBWF_8l", "sbwf2r"],
+            ["sbwf_SBWF_8l", "sbwf1r"],
+            ["sbwf_SBWF_8l", "sbwf4r"],
+            ["sbwf_SBWF_8l", "sbwf3r"],
+            ["sbwf_SBWF_2l", "sbwf4r"],
+            ["sbwf_SBWF_2l", "sbwf3r"],
+            ["sbwf_SBWF_6l", "sbwf4r"],
+            ["sbwf_SBWF_6l", "sbwf3r"],
+
+   {"beamSpring":1501000,"beamDamp":0},
+            ["sbwf_SBWF_5l", "sbwfr_3ll"],
+            ["sbwf_SBWF_5l", "sbwfr_3l"],
+            ["sbwf_SBWF_3l", "sbwfr_5ll"],
+            ["sbwf_SBWF_3l", "sbwfr_5l"],
+            ["sbwf_SBWF_5l", "sbwfr_1ll"],
+            ["sbwf_SBWF_5l", "sbwfr_1l"],
+            ["sbwf_SBWF_1l", "sbwfr_5ll"],
+            ["sbwf_SBWF_1l", "sbwfr_5l"],
+            ["sbwf_SBWF_1l", "sbwfr_6ll"],
+            ["sbwf_SBWF_1l", "sbwfr_6l"],
+            ["sbwf_SBWF_6l", "sbwfr_1ll"],
+            ["sbwf_SBWF_6l", "sbwfr_1l"],
+            ["sbwf_SBWF_6l", "sbwfr_2l"],
+            ["sbwf_SBWF_6l", "sbwfr_2ll"],
+            ["sbwf_SBWF_2l", "sbwfr_6l"],
+            ["sbwf_SBWF_2l", "sbwfr_6ll"],
+            ["sbwf_SBWF_2l", "sbwfr_8l"],
+            ["sbwf_SBWF_2l", "sbwfr_8ll"],
+            ["sbwf_SBWF_8l", "sbwfr_2l"],
+            ["sbwf_SBWF_8l", "sbwfr_2ll"],
+            ["sbwf_SBWF_8l", "sbwfr_4ll"],
+            ["sbwf_SBWF_8l", "sbwfr_4l"],
+            ["sbwf_SBWF_4l", "sbwfr_8ll"],
+            ["sbwf_SBWF_4l", "sbwfr_8l"],
+            ["sbwf_SBWF_4l", "sbwfr_7ll"],
+            ["sbwf_SBWF_4l", "sbwfr_7l"],
+            ["sbwf_SBWF_7l", "sbwfr_4ll"],
+            ["sbwf_SBWF_7l", "sbwfr_4l"],
+            ["sbwf_SBWF_7l", "sbwfr_3ll"],
+            ["sbwf_SBWF_7l", "sbwfr_3l"],
+            ["sbwf_SBWF_3l", "sbwfr_7ll"],
+            ["sbwf_SBWF_3l", "sbwfr_7l"],
+
+
+
+
+			//coils Left
+
+            ["sbwfr_5ll", "sbwfr_1ll"],
+            ["sbwfr_1ll", "sbwfr_6ll"],
+            ["sbwfr_6ll", "sbwfr_2ll"],
+            ["sbwfr_2ll", "sbwfr_8ll"],
+            ["sbwfr_8ll", "sbwfr_4ll"],
+            ["sbwfr_4ll", "sbwfr_7ll"],
+            ["sbwfr_7ll", "sbwfr_3ll"],
+            ["sbwfr_5ll", "sbwfr_3ll"],
+			
+			["sbwfr_5l", "sbwfr_1l"],
+            ["sbwfr_1l", "sbwfr_6l"],
+            ["sbwfr_6l", "sbwfr_2l"],
+            ["sbwfr_2l", "sbwfr_8l"],
+            ["sbwfr_8l", "sbwfr_4l"],
+            ["sbwfr_4l", "sbwfr_7l"],
+            ["sbwfr_7l", "sbwfr_3l"],
+            ["sbwfr_5l", "sbwfr_3l"],
+
+            ["sbwfr_7ll", "sbwfr_6ll"],
+            ["sbwfr_2ll", "sbwfr_3ll"],
+            ["sbwfr_5ll", "sbwfr_8ll"],
+            ["sbwfr_1ll", "sbwfr_4ll"],
+
+  			["sbwfr_7l", "sbwfr_6l"],
+            ["sbwfr_2l", "sbwfr_3l"],
+            ["sbwfr_5l", "sbwfr_8l"],
+            ["sbwfr_1l", "sbwfr_4l"],
+			
+			["sbwfr_1l", "sbwfr_1ll"],
+			["sbwfr_2l", "sbwfr_2ll"],
+			["sbwfr_3l", "sbwfr_3ll"],
+			["sbwfr_4l", "sbwfr_4ll"],
+			["sbwfr_5l", "sbwfr_5ll"],
+			["sbwfr_6l", "sbwfr_6ll"],
+			["sbwfr_7l", "sbwfr_7ll"],
+			["sbwfr_8l", "sbwfr_8ll"],
+			
+			
+			
+			 //Sub Frame r
+          {"beamSpring":501000,"beamDamp":0},
+            ["sbwf_SBWF_6r", "sbwf_SBWF_1r"],
+            ["sbwf_SBWF_1r", "sbwf_SBWF_5r"],
+            ["sbwf_SBWF_5r", "sbwf_SBWF_3r"],
+            ["sbwf_SBWF_3r", "sbwf_SBWF_7r"],
+            ["sbwf_SBWF_7r", "sbwf_SBWF_4r"],
+            ["sbwf_SBWF_4r", "sbwf_SBWF_8r"],
+            ["sbwf_SBWF_8r", "sbwf_SBWF_2r"],
+            ["sbwf_SBWF_2r", "sbwf_SBWF_6r"],
+            ["sbwf_SBWF_6r", "sbwf_SBWF_7r"],
+            ["sbwf_SBWF_3r", "sbwf_SBWF_2r"],
+            ["sbwf_SBWF_5r", "sbwf_SBWF_8r"],
+            ["sbwf_SBWF_1r", "sbwf_SBWF_4r"],
+
+
+   {"beamSpring":1001000,"beamDamp":0},
+            ["sbwf_SBWF_5r", "sbwfr_5rr"],
+            ["sbwf_SBWF_5r", "sbwfr_5r"],
+            ["sbwf_SBWF_3r", "sbwfr_3rr"],
+            ["sbwf_SBWF_3r", "sbwfr_3r"],
+            ["sbwfr_7rr", "sbwf_SBWF_7r"],
+            ["sbwf_SBWF_7r", "sbwfr_7r"],
+            ["sbwfr_4r", "sbwf_SBWF_4r"],
+            ["sbwf_SBWF_4r", "sbwfr_4rr"],
+            ["sbwfr_8r", "sbwf_SBWF_8r"],
+            ["sbwf_SBWF_8r", "sbwfr_8rr"],
+            ["sbwfr_2r", "sbwf_SBWF_2r"],
+            ["sbwf_SBWF_2r", "sbwfr_2rr"],
+            ["sbwfr_6rr", "sbwf_SBWF_6r"],
+            ["sbwf_SBWF_6r", "sbwfr_6r"],
+            ["sbwfr_1rr", "sbwf_SBWF_1r"],
+            ["sbwf_SBWF_1r", "sbwfr_1r"],
+			 {"beamSpring":1801000,"beamDamp":0},
+             ["sbwf_SBWF_3r", "sbwf1r"],
+            ["sbwf_SBWF_3r", "sbwf2r"],
+            ["sbwf2r", "sbwf_SBWF_7r"],
+            ["sbwf_SBWF_7r", "sbwf1r"],
+            ["sbwf_SBWF_5r", "sbwf1r"],
+            ["sbwf_SBWF_5r", "sbwf2r"],
+            ["sbwf_SBWF_5r", "sbwf3r"],
+            ["sbwf_SBWF_5r", "sbwf4r"],
+            ["sbwf4r", "sbwf_SBWF_1r"],
+            ["sbwf_SBWF_1r", "sbwf3r"],
+            ["sbwf_SBWF_6r", "sbwf3r"],
+            ["sbwf_SBWF_6r", "sbwf4r"],
+            ["sbwf_SBWF_7r", "sbwf2l"],
+            ["sbwf_SBWF_7r", "sbwf1l"],
+            ["sbwf_SBWF_4r", "sbwf2l"],
+            ["sbwf_SBWF_4r", "sbwf1l"],
+            ["sbwf_SBWF_8r", "sbwf2l"],
+            ["sbwf_SBWF_8r", "sbwf1l"],
+            ["sbwf_SBWF_8r", "sbwf4l"],
+            ["sbwf_SBWF_8r", "sbwf3l"],
+            ["sbwf_SBWF_2r", "sbwf4l"],
+            ["sbwf_SBWF_2r", "sbwf3l"],
+            ["sbwf_SBWF_6r", "sbwf4l"],
+            ["sbwf_SBWF_6r", "sbwf3l"],
+
+   {"beamSpring":1501000,"beamDamp":0},
+            ["sbwf_SBWF_5r", "sbwfr_3rr"],
+            ["sbwf_SBWF_5r", "sbwfr_3r"],
+            ["sbwf_SBWF_3r", "sbwfr_5rr"],
+            ["sbwf_SBWF_3r", "sbwfr_5r"],
+            ["sbwf_SBWF_5r", "sbwfr_1rr"],
+            ["sbwf_SBWF_5r", "sbwfr_1r"],
+            ["sbwf_SBWF_1r", "sbwfr_5rr"],
+            ["sbwf_SBWF_1r", "sbwfr_5r"],
+            ["sbwf_SBWF_1r", "sbwfr_6rr"],
+            ["sbwf_SBWF_1r", "sbwfr_6r"],
+            ["sbwf_SBWF_6r", "sbwfr_1rr"],
+            ["sbwf_SBWF_6r", "sbwfr_1r"],
+            ["sbwf_SBWF_6r", "sbwfr_2r"],
+            ["sbwf_SBWF_6r", "sbwfr_2rr"],
+            ["sbwf_SBWF_2r", "sbwfr_6r"],
+            ["sbwf_SBWF_2r", "sbwfr_6rr"],
+            ["sbwf_SBWF_2r", "sbwfr_8r"],
+            ["sbwf_SBWF_2r", "sbwfr_8rr"],
+            ["sbwf_SBWF_8r", "sbwfr_2r"],
+            ["sbwf_SBWF_8r", "sbwfr_2rr"],
+            ["sbwf_SBWF_8r", "sbwfr_4rr"],
+            ["sbwf_SBWF_8r", "sbwfr_4r"],
+            ["sbwf_SBWF_4r", "sbwfr_8rr"],
+            ["sbwf_SBWF_4r", "sbwfr_8r"],
+            ["sbwf_SBWF_4r", "sbwfr_7rr"],
+            ["sbwf_SBWF_4r", "sbwfr_7r"],
+            ["sbwf_SBWF_7r", "sbwfr_4rr"],
+            ["sbwf_SBWF_7r", "sbwfr_4r"],
+            ["sbwf_SBWF_7r", "sbwfr_3rr"],
+            ["sbwf_SBWF_7r", "sbwfr_3r"],
+            ["sbwf_SBWF_3r", "sbwfr_7rr"],
+            ["sbwf_SBWF_3r", "sbwfr_7r"],
+
+
+
+
+			//coirs reft
+
+            ["sbwfr_5rr", "sbwfr_1rr"],
+            ["sbwfr_1rr", "sbwfr_6rr"],
+            ["sbwfr_6rr", "sbwfr_2rr"],
+            ["sbwfr_2rr", "sbwfr_8rr"],
+            ["sbwfr_8rr", "sbwfr_4rr"],
+            ["sbwfr_4rr", "sbwfr_7rr"],
+            ["sbwfr_7rr", "sbwfr_3rr"],
+            ["sbwfr_5rr", "sbwfr_3rr"],
+			
+			["sbwfr_5r", "sbwfr_1r"],
+            ["sbwfr_1r", "sbwfr_6r"],
+            ["sbwfr_6r", "sbwfr_2r"],
+            ["sbwfr_2r", "sbwfr_8r"],
+            ["sbwfr_8r", "sbwfr_4r"],
+            ["sbwfr_4r", "sbwfr_7r"],
+            ["sbwfr_7r", "sbwfr_3r"],
+            ["sbwfr_5r", "sbwfr_3r"],
+
+            ["sbwfr_7rr", "sbwfr_6rr"],
+            ["sbwfr_2rr", "sbwfr_3rr"],
+            ["sbwfr_5rr", "sbwfr_8rr"],
+            ["sbwfr_1rr", "sbwfr_4rr"],
+
+  			["sbwfr_7r", "sbwfr_6r"],
+            ["sbwfr_2r", "sbwfr_3r"],
+            ["sbwfr_5r", "sbwfr_8r"],
+            ["sbwfr_1r", "sbwfr_4r"],
+			
+			["sbwfr_1r", "sbwfr_1rr"],
+			["sbwfr_2r", "sbwfr_2rr"],
+			["sbwfr_3r", "sbwfr_3rr"],
+			["sbwfr_4r", "sbwfr_4rr"],
+			["sbwfr_5r", "sbwfr_5rr"],
+			["sbwfr_6r", "sbwfr_6rr"],
+			["sbwfr_7r", "sbwfr_7rr"],
+			["sbwfr_8r", "sbwfr_8rr"],
+			
+			
+
+
+
+
+
+
+//subwoofer_L
+    {"beamSpring":8600000,"beamDamp":0},
+
+ 				  ["sbwfc_5l", "sbwfc_1l"],
+            ["sbwfc_1l", "sbwfc_6l"],
+            ["sbwfc_6l", "sbwfc_2l"],
+            ["sbwfc_2l", "sbwfc_8l"],
+            ["sbwfc_8l", "sbwfc_4l"],
+            ["sbwfc_4l", "sbwfc_7l"],
+            ["sbwfc_7l", "sbwfc_3l"],
+            ["sbwfc_5l", "sbwfc_3l"],
+
+   			 ["sbwfc_7l", "sbwfc_6l"],
+            ["sbwfc_2l", "sbwfc_3l"],
+            ["sbwfc_5l", "sbwfc_8l"],
+            ["sbwfc_1l", "sbwfc_4l"],
+
+
+
+            ["sbwfc_1l", "sbwfc_3l"],
+            ["sbwfc_3l", "sbwfc_4l"],
+            ["sbwfc_4l", "sbwfc_2l"],
+            ["sbwfc_2l", "sbwfc_1l"],
+            ["sbwfc_6l", "sbwfc_5l"],
+            ["sbwfc_5l", "sbwfc_7l"],
+            ["sbwfc_7l", "sbwfc_8l"],
+            ["sbwfc_8l", "sbwfc_6l"],
+
+
+            ["sbwfc_6l", "sbwf_WFR_l"],
+            ["sbwf_WFR_l", "sbwfcr2l"],
+            ["sbwfcr2l", "sbwfc_6l"],
+            ["sbwfcr2l", "sbwfc_2l"],
+            ["sbwfc_2l", "sbwf_WFR_l"],
+            ["sbwfc_8l", "sbwf_WFR_l"],
+            ["sbwfcr2l", "sbwfc_8l"],
+            ["sbwfc_4l", "sbwfcr2l"],
+            ["sbwfc_4l", "sbwf_WFR_l"],
+            ["sbwfcr2l", "sbwfc_7l"],
+            ["sbwfc_7l", "sbwf_WFR_l"],
+            ["sbwf_WFR_l", "sbwfc_3l"],
+            ["sbwfc_3l", "sbwfcr2l"],
+            ["sbwfcr2l", "sbwfc_5l"],
+            ["sbwfc_5l", "sbwf_WFR_l"],
+            ["sbwf_WFR_l", "sbwfc_1l"],
+            ["sbwfc_1l", "sbwfcr2l"],
+			
+			
+	//Subwoofer Right
+	
+			  ["sbwfc_5r", "sbwfc_1r"],
+            ["sbwfc_1r", "sbwfc_6r"],
+            ["sbwfc_6r", "sbwfc_2r"],
+            ["sbwfc_2r", "sbwfc_8r"],
+            ["sbwfc_8r", "sbwfc_4r"],
+            ["sbwfc_4r", "sbwfc_7r"],
+            ["sbwfc_7r", "sbwfc_3r"],
+            ["sbwfc_5r", "sbwfc_3r"],
+
+   			 ["sbwfc_7r", "sbwfc_6r"],
+            ["sbwfc_2r", "sbwfc_3r"],
+            ["sbwfc_5r", "sbwfc_8r"],
+            ["sbwfc_1r", "sbwfc_4r"],
+
+
+
+            ["sbwfc_1r", "sbwfc_3r"],
+            ["sbwfc_3r", "sbwfc_4r"],
+            ["sbwfc_4r", "sbwfc_2r"],
+            ["sbwfc_2r", "sbwfc_1r"],
+            ["sbwfc_6r", "sbwfc_5r"],
+            ["sbwfc_5r", "sbwfc_7r"],
+            ["sbwfc_7r", "sbwfc_8r"],
+            ["sbwfc_8r", "sbwfc_6r"],
+
+
+            ["sbwfc_6r", "sbwf_WFR_r"],
+            ["sbwf_WFR_r", "sbwfcr2r"],
+            ["sbwfcr2r", "sbwfc_6r"],
+            ["sbwfcr2r", "sbwfc_2r"],
+            ["sbwfc_2r", "sbwf_WFR_r"],
+            ["sbwfc_8r", "sbwf_WFR_r"],
+            ["sbwfcr2r", "sbwfc_8r"],
+            ["sbwfc_4r", "sbwfcr2r"],
+            ["sbwfc_4r", "sbwf_WFR_r"],
+            ["sbwfcr2r", "sbwfc_7r"],
+            ["sbwfc_7r", "sbwf_WFR_r"],
+            ["sbwf_WFR_r", "sbwfc_3r"],
+            ["sbwfc_3r", "sbwfcr2r"],
+            ["sbwfcr2r", "sbwfc_5r"],
+            ["sbwfc_5r", "sbwf_WFR_r"],
+            ["sbwf_WFR_r", "sbwfc_1r"],
+            ["sbwfc_1r", "sbwfcr2r"],
+
+
+			//attach to Box
+			
+
+
+
+
+
+
+        //Sub Frames R
+
+
+        //Attach
+          {"beamSpring":4001000,"beamDamp":0},
+
+
+
+            ["sbwf2l", "r6ll"],
+            ["r6ll", "sbwf1l"],
+            ["r6rr", "sbwf2r"],
+            ["r6rr", "sbwf1r"],
+            ["r6rr", "sbwf3r"],
+            ["r6rr", "sbwf4r"],
+            ["r6ll", "sbwf3l"],
+            ["r6ll", "sbwf4l"],
+            ["sbwf1l", "f9l"],
+            ["f9l", "sbwf4l"],
+            ["sbwf1r", "f9r"],
+            ["f9r", "sbwf4r"],
+            ["sbwf4l", "f9r"],
+            ["sbwf4r", "f9l"],
+            ["sbwf3l", "tb1l"],
+            ["tb1l", "sbwf4l"],
+            ["sbwf3r", "tb1r"],
+            ["tb1r", "sbwf4r"],
+            ["sbwf2l", "r6"],
+            ["r6", "sbwf2r"],
+            ["r6", "sbwf3r"],
+            ["sbwf3l", "r6"],
+
+
+//to glass
+            ["sbwf4l", "wi1"],
+            ["wi1", "sbwf4r"],
+            ["sbwf1l", "rf3l"],
+            ["rf3l", "sbwf4l"],
+            ["sbwf4r", "rf3r"],
+            ["rf3r", "sbwf1r"],
+            ["sbwf4r", "rf4"],
+            ["rf4", "sbwf4l"],
+
+        
+
+        ],
+        "triangles":[
+            ["id1:", "id2:", "id3:"],  
+
+			
+            ["sbwf4l", "sbwf3l", "sbwf3r"],
+            ["sbwf3r", "sbwf4r", "sbwf4l"],
+            ["sbwf3r", "sbwf2r", "sbwf1r"],
+            ["sbwf1r", "sbwf4r", "sbwf3r"],
+            ["sbwf4l", "sbwf1l", "sbwf2l"],
+            ["sbwf2l", "sbwf3l", "sbwf4l"],
+            ["sbwf4r", "sbwf1r", "sbwf1l"],
+            ["sbwf1l", "sbwf4l", "sbwf4r"],
+            ["sbwf2l", "sbwf1l", "sbwf1r"],
+            ["sbwf1r", "sbwf2r", "sbwf2l"],
+
+   
+        ],
+   }
+}

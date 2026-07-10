@@ -1,0 +1,221 @@
+{
+"sdd_g82_doorhandle_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Right Door Handle",
+        "value":20,
+    },
+    "slotType" : "sdd_g82_doorhandle_R",
+"props": [
+        ["func",            "mesh",                   "idRef:", "idX:", "idY:", "baseRotation",          "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        ["doorHandle_R",             "sdd_g82_doorhandle_R",                   "dh1r","dh3r","dh2r",     {"x":94.481, "y":175.635, "z":-76.533}, {"x":0, "y":0, "z":5}, {"x":0, "y":0, "z":0}, -360,   360,   0,        1],
+    ],
+	"triggers":[
+        ["id", "label", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+        ["door_R", "Open Door", "dh1r","dh3r","dh2r", "box", {"x":0.04, "y":-0.04, "z":0.12}, {"x":0, "y":5, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.0, "y":0.05, "z":0.02}],
+		   ["doorlock_R", "Lock/Unlock", "dh1r","dh3r","dh2r", "box", {"x":0.04, "y":-0.04, "z":0.04}, {"x":0, "y":5, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.005, "y":0.0, "z":0.02}],
+    ],
+    "triggerEventLinks":[
+        ["triggerId:triggers", "action", "targetEventId:events"],
+        ["door_R", "action0", "doorLatch_R"],
+		   ["door_R", "action0", "doorHandle_R"],
+        ["doorlock_R", "action0", "doorLock_R"],
+    ],
+    "events":[
+        ["id", "title", "desc"],
+      ["doorLatch_R", "ui.inputActions.common.doorLatch_R.title", "ui.inputActions.common.doorLatch_R.description", 
+            {"onUp":"if controller.getControllerSafe('doorLocking').getLockState() == 0 then controller.getControllerSafe('doorRCoupler').toggleGroup() end"}],
+        
+		 ["doorHandle_R", "ui.inputActions.common.doorHandle_R.title", "ui.inputActions.common.doorHandle_R.description", {"onChange":"electrics.values.doorHandle_R = 1-(electrics.values.doorHandle_R or 0)"}],
+		
+        ["doorLock_R", "ui.inputActions.common.doorLock_R.title", "ui.inputActions.common.doorLock_R.description", 
+            {"onUp":"controller.getControllerSafe('doorLocking').toggleLock()"}]
+    ],
+	 "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--DOOR--
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true},
+         {"selfCollision":true},
+         {"group":["sdd_g82_doorhandle_R"]},
+         {"nodeWeight":1.65},
+         ["dh1r", -0.90101, 0.62850, 0.83500],
+		             ["dh2r", -0.90101, 0.42894, 0.83500],
+            ["dh3r", -0.90101, 0.62850, 0.87915],
+            ["dh4r", -0.90101, 0.42894, 0.87915],
+
+		   {"group":[""]},
+    ],
+	"beams": [
+          ["id1:", "id2:"],
+          //--DOORS--
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":1501000,"beamDamp":150},
+          {"beamDeform":38000,"beamStrength":"FLT_MAX"},
+          //door main shape
+          {"deformLimitExpansion":1.1},
+            ["dh4r", "dh3r"],
+            ["dh3r", "dh1r"],
+            ["dh1r", "dh2r"],
+            ["dh2r", "dh4r"],
+
+
+          //surficial crossing
+          {"deformLimitExpansion":""},
+          {"beamDeform":7500,"beamStrength":"FLT_MAX"},
+            ["dh4r", "dh1r"],
+            ["dh3r", "dh2r"],
+
+
+
+          //rigidifier
+          {"beamSpring":1001000,"beamDamp":150},
+          {"beamDeform":2000,"beamStrength":"FLT_MAX"},
+
+          {"deformGroup":""},
+		  
+		  //attach
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":301000,"beamDamp":30},
+          {"beamDeform":5000,"beamStrength":5000},
+          {"breakGroup":"doorhandle_R"},
+            ["dh4r", "d8r"],
+            ["dh4r", "d5r"],
+            ["d5r", "dh2r"],
+            ["dh2r", "d8r"],
+            ["dh3r", "d9r"],
+            ["d9r", "dh1r"],
+            ["dh1r", "d6r"],
+            ["d6r", "dh3r"],
+            ["dh4r", "d9r"],
+            ["d9r", "dh2r"],
+
+
+
+          {"breakGroup":""},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.1},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //right doorhandle
+            {"dragCoef":12},
+            {"groundModel":"metal"},
+            {"group":"sdd_g82_doorhandle_R"},
+            ["dh3r", "dh1r", "dh2r"],
+            ["dh2r", "dh4r", "dh3r"],
+
+
+            {"group":""},
+    ],
+},
+"sdd_g82_doorhandle_L": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Left Door Handle",
+        "value":20,
+    },
+    "slotType" : "sdd_g82_doorhandle_L",
+   "props": [
+        ["func",            "mesh",                   "idRef:", "idX:", "idY:", "baseRotation",          "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        ["doorHandle_L",             "sdd_g82_doorhandle_L",                   "dh1l","dh3l","dh2l",     {"x":-91.067, "y":-0.506, "z":-70.517}, {"x":0, "y":0, "z":5}, {"x":0, "y":0, "z":0}, -360,   360,   0,        1],
+    ],
+	"triggers":[
+        ["id", "label", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+        ["door_L", "Open Door", "dh1l","dh3l","dh2l", "box", {"x":0.04, "y":-0.04, "z":0.12}, {"x":0, "y":5, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.0, "y":0.05, "z":0.02}],
+		   ["doorlock_L", "Lock/Unlock", "dh1l","dh3l","dh2l", "box", {"x":0.04, "y":-0.04, "z":0.04}, {"x":0, "y":5, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.005, "y":0.0, "z":0.02}],
+    ],
+    "triggerEventLinks":[
+        ["triggerId:triggers", "action", "targetEventId:events"],
+        ["door_L", "action0", "doorLatch_L"],
+		  ["door_L", "action0", "doorHandle_L"],
+    ],
+    "events":[
+        ["id", "title", "desc"],
+  ["doorLatch_L", "ui.inputActions.common.doorLatch_L.title", "ui.inputActions.common.doorLatch_L.description", 
+            {"onUp":"if controller.getControllerSafe('doorLocking').getLockState() == 0 then controller.getControllerSafe('doorLCoupler').toggleGroup() end"}],
+        
+		 ["doorHandle_L", "ui.inputActions.common.doorHandle_L.title", "ui.inputActions.common.doorHandle_L.description", {"onChange":"electrics.values.doorHandle_L = 1-(electrics.values.doorHandle_L or 0)"}],
+    ],
+	 "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--DOOR--
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"collision":true},
+         {"selfCollision":true},
+         {"group":["sdd_g82_doorhandle_L"]},
+         {"nodeWeight":1.65},
+         ["dh1l", 0.90101, 0.62850, 0.83500],
+		             ["dh2l", 0.90101, 0.42894, 0.83500],
+            ["dh3l", 0.90101, 0.62850, 0.87915],
+            ["dh4l", 0.90101, 0.42894, 0.87915],
+
+		   {"group":[""]},
+    ],
+	"beams": [
+          ["id1:", "id2:"],
+          //--DOORS--
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":1501000,"beamDamp":150},
+          {"beamDeform":38000,"beamStrength":"FLT_MAX"},
+          //door main shape
+          {"deformLimitExpansion":1.1},
+            ["dh4l", "dh3l"],
+            ["dh3l", "dh1l"],
+            ["dh1l", "dh2l"],
+            ["dh2l", "dh4l"],
+
+
+          //surficial crossing
+          {"deformLimitExpansion":""},
+          {"beamDeform":7500,"beamStrength":"FLT_MAX"},
+            ["dh4l", "dh1l"],
+            ["dh3l", "dh2l"],
+
+
+
+          //rigidifier
+          {"beamSpring":1001000,"beamDamp":150},
+          {"beamDeform":2000,"beamStrength":"FLT_MAX"},
+
+          {"deformGroup":""},
+		  
+		  //attach
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":301000,"beamDamp":30},
+          {"beamDeform":5000,"beamStrength":5000},
+          {"breakGroup":"doorhandle_L"},
+            ["dh4l", "d8l"],
+            ["dh4l", "d5l"],
+            ["d5l", "dh2l"],
+            ["dh2l", "d8l"],
+            ["dh3l", "d9l"],
+            ["d9l", "dh1l"],
+            ["dh1l", "d6l"],
+            ["d6l", "dh3l"],
+            ["dh4l", "d9l"],
+            ["d9l", "dh2l"],
+
+
+
+          {"breakGroup":""},
+
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.1},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //right doorhandle
+            {"dragCoef":12},
+            {"groundModel":"metal"},
+            {"group":"sdd_g82_doorhandle_L"},
+         
+
+
+            {"group":""},
+    ],
+},
+}

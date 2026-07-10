@@ -1,0 +1,67 @@
+{
+  "sdd_g82_tire_firehawk": {
+    "name": "sdd_g82_tire_firehawk",
+    "mapTo": "sdd_g82_tire_firehawk",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "sdd_g82_tire_proxe": {
+    "name": "sdd_g82_tire_proxe",
+    "mapTo": "sdd_g82_tire_proxe",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/r888r_dif_v2.dds",
+        "metallicFactor": 0.787999988,
+        "normalMap": "/vehicles/sdd_g82/textures/r888r_nm.png",
+        "roughnessFactor": 0.47299999
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "sdd_g82_tire_ps": {
+    "name": "sdd_g82_tire_ps",
+    "mapTo": "sdd_g82_tire_ps",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/cup2_275_dif_clean.png",
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/cup2_275_nm.png",
+        "roughnessFactor": 0.546999991
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  }
+}

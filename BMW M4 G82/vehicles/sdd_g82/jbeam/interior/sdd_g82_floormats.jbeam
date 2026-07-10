@@ -1,0 +1,14 @@
+{
+"sdd_g82_floormats": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Floor Mats",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_floormats",
+	 "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_floormats", ["sdd_g82_body", "sdd_g82_floor"]],
+    ],
+},
+}

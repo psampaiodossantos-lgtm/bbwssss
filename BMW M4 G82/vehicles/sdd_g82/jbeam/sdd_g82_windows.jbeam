@@ -1,0 +1,382 @@
+{
+"sdd_g82_doorglass_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Right Door Glass",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_doorglass_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         {"deformGroup":"doorglass_R_break", "deformMaterialBase":"scintilla_glass", "deformMaterialDamaged":"glass_invisible"},
+         ["sdd_g82_doorglass_R", ["sdd_g82_window_R"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>glassbreaksound7", "deformVolume":0.7}],
+         {"deformGroup":"doorglass_R_break", "deformMaterialBase":"scintilla_glass_int", "deformMaterialDamaged":"glass_invisible"},
+         ["sdd_g82_doorglass_R_int", ["sdd_g82_window_R"]],
+         {"deformGroup":""},
+    ],
+ "triggers":[
+        ["id", "label", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+     ["window_R", "Window (Left click down/ Middle click up)", "d4r","d14r","d5r", "box", {"x":0.015, "y":0.015, "z":0.015}, {"x":10, "y":30, "z":7}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.345, "y":0.3, "z":-0.06}],
+       
+    ],
+	  "triggerEventLinks": [
+    ["triggerId:triggers", "action", "targetEventId:events"],
+    ["window_R", "action2", "doorglass_R_down"],
+    ["window_R", "action0", "doorglass_R_up"]
+],
+   "events":[
+            ["id", "title", "desc"],
+            ["doorglass_R_down", "Front Right Door", "Opens the front right door", {"onChange":"electrics.values.sdd_g82_glass_R_up = 1-(electrics.values.sdd_g82_glass_R_up or 0)"}],
+			["doorglass_R_up", "Front Right Door", "Closes the front right door", {"onChange":"electrics.values.sdd_g82_glass_R_down = 1-(electrics.values.sdd_g82_glass_R_down or 0)"}],
+        ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_GLASS"},
+         //right door glass
+         {"selfCollision":false},
+         {"collision":true},
+         {"group":"sdd_g82_window_R"},
+         {"nodeWeight":0.8},
+       
+		 ["dg1r", -0.63300, -0.15408, 1.26629],
+			["dg2r", -0.73421, -0.22137, 1.10921],
+			["dg3r", -0.83757, -0.27894, 0.88943],
+			 ["dg1rr", -0.64193, 0.74691, 1.27890],
+            
+            ["dg3rr", -0.78911, 0.69597, 0.92593],
+         {"group":"sdd_g82_window_rails_R"},
+         {"nodeWeight":0.5},
+
+["dgr1r", -0.63300, -0.15408, 1.26629],
+			["dgr2r", -0.73421, -0.22137, 1.10921],
+			["dgr3r", -0.83757, -0.27894, 0.88943],
+			["dgr4r", -0.91538, -0.31068, 0.61922],
+			["dgr5r", -0.92927, -0.13512, 0.49076],
+
+
+            ["dgr1rr", -0.64193, 0.74691, 1.27890],
+            ["dgr2rr", -0.71295, 0.71103, 1.12741],
+            ["dgr3rr", -0.78911, 0.69597, 0.92593],
+            ["dgr4rr", -0.86135, 0.65526, 0.68747],
+            ["dgr5rr", -0.94239, 0.56834, 0.49683],
+			
+			
+			
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamPrecompression":1, "beamLongBound":1.0, "beamShortBound":1.0},
+          {"disableMeshBreaking":true,"disableTriangleBreaking":true},
+          //right door glass
+          {"beamSpring":1001000,"beamDamp":125},
+          {"beamDeform":7000,"beamStrength":500000},
+          {"deformGroup":"doorglass_R_break","deformationTriggerRatio":0.02},
+          {"deformLimitExpansion":""},
+                    ["dg1rr", "dg1r"],
+            ["dg1r", "dg2r"],
+            ["dg2r", "dg3r"],
+            ["dg3r", "dg3rr"],
+            ["dg3rr", "dg1rr"],
+            ["dg1rr", "dg2r"],
+            ["dg2r", "dg3rr"],
+            ["dg3rr", "dg1r"],
+            ["dg3r", "dg1rr"],
+            ["dg1r", "dg3r"],
+
+		
+		
+		
+		
+          {"beamSpring":500800,"beamDamp":10},
+          {"beamDeform":8000,"beamStrength":200000},
+          {"disableTriangleBreaking":true},
+        //door rails
+		             ["dgr1rr", "dgr2rr"],
+            ["dgr2rr", "dgr3rr"],
+            ["dgr3rr", "dgr4rr"],
+            ["dgr4rr", "dgr5rr"],
+            ["dgr5r", "dgr4r"],
+            ["dgr4r", "dgr3r"],
+            ["dgr3r", "dgr2r"],
+            ["dgr2r", "dgr1r"],
+            ["dgr1rr", "dgr1r"],
+            ["dgr1r", "dgr2rr"],
+            ["dgr2rr", "dgr2r"],
+            ["dgr2r", "dgr1rr"],
+            ["dgr2rr", "dgr3r"],
+            ["dgr3r", "dgr3rr"],
+            ["dgr3rr", "dgr2r"],
+            ["dgr3r", "dgr4rr"],
+            ["dgr4rr", "dgr4r"],
+            ["dgr4r", "dgr3rr"],
+            ["dgr4rr", "dgr5r"],
+            ["dgr5r", "dgr5rr"],
+            ["dgr5rr", "dgr4r"],
+            ["dgr1rr", "dgr5rr"],
+            ["dgr5rr", "dgr3rr"],
+            ["dgr4rr", "dgr2rr"],
+            ["dgr1r", "dgr5r"],
+            ["dgr4r", "dgr1r"],
+            ["dgr2r", "dgr5r"],
+            ["dgr5r", "dgr3r"],
+            ["dgr3r", "dgr1r"],
+            ["dgr3rr", "dgr1rr"],
+
+		
+		//attach to door
+            ["d15r", "dgr5rr"],
+            ["d3r", "dgr5rr"],
+            ["dgr5r", "d1r"],
+            ["d2r", "dgr5r"],
+            ["dgr5r", "d14r"],
+            ["dgr4r", "d14r"],
+            ["d4r", "dgr4r"],
+            ["d4r", "dgr3r"],
+            ["dgr3r", "d14r"],
+            ["d7r", "dgr3r"],
+            ["d7r", "dgr2r"],
+            ["dgr2r", "d14r"],
+            ["d14r", "dgr1r"],
+            ["d8r", "dgr1r"],
+            ["d8r", "dgr2rr"],
+            ["dgr2rr", "d9r"],
+            ["d11r", "dgr1rr"],
+            ["dgr1rr", "d9r"],
+            ["d17r", "dgr1rr"],
+            ["d6r", "dgr3rr"],
+            ["dgr3rr", "d9r"],
+            ["d17r", "dgr3rr"],
+            ["dgr4rr", "d17r"],
+            ["dgr4rr", "d6r"],
+            ["d3r", "dgr4rr"],
+            ["dgr4rr", "d15r"],
+
+
+            ["d15r", "dgr1r"],
+            ["d15r", "dgr1rr"],
+
+		
+		
+          {"breakGroup":""},
+          {"deformGroup":""},
+          {"disableMeshBreaking":false,"disableTriangleBreaking":false},
+          {"deformLimitExpansion":1.1},
+    ],
+    "rails": {
+        "dgr1r":{"links:":["dgr1r", "dgr2r", "dgr3r", "dgr4r", "dgr5r"], "looped":false, "capped":true}
+        "dgr1rr":{"links:":["dgr1rr", "dgr2rr", "dgr3rr", "dgr4rr", "dgr5rr"], "looped":false, "capped":true}
+       
+    },
+    "slidenodes": [
+        ["id:", "railName", "attached", "fixToRail", "tolerance", "spring", "strength", "capStrength"],
+        ["dg1r", "dgr1r", true, true, 0.0, 100000, "FLT_MAX", "FLT_MAX"],
+        ["dg2r", "dgr1r", true, true, 0.0, 100000, "FLT_MAX", "FLT_MAX"],
+        ["dg3r", "dgr1r", true, true, 0.0, 100000, "FLT_MAX", "FLT_MAX"],
+		
+		["dg1rr", "dgr1rr", true, true, 0.0, 100000, "FLT_MAX", "FLT_MAX"],
+        ["dg3rr", "dgr1rr", true, true, 0.0, 100000, "FLT_MAX", "FLT_MAX"],
+      
+    ],
+    "hydros": [
+        ["id1:","id2:"],
+       {"beamDeform":485000,"beamStrength":"FLT_MAX"},
+        {"beamLimitSpring":40000,"beamLimitDamp":400},
+      
+    {"beamSpring":40000,"beamDamp":400},
+		 ["dg1r","dgr4r",{"inputSource":"sdd_g82_glass_R","inLimit":0.3,"outLimit":1.1,"inRate":0.45,"outRate":0.45,"inputFactor":-1}],
+        ["dg1rr","dgr4rr",{"inputSource":"sdd_g82_glass_R","inLimit":0.3,"outLimit":1.1,"inRate":0.45,"outRate":0.45,"inputFactor":-1}],
+    ],
+},
+"sdd_g82_doorglass_L": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Left Door Glass",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_doorglass_L",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         {"deformGroup":"doorglass_L_break", "deformMaterialBase":"scintilla_glass", "deformMaterialDamaged":"glass_invisible"},
+         ["sdd_g82_doorglass_L", ["sdd_g82_window_L"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>glassbreaksound7", "deformVolume":0.7}],
+         {"deformGroup":"doorglass_L_break", "deformMaterialBase":"scintilla_glass_int", "deformMaterialDamaged":"glass_invisible"},
+         ["sdd_g82_doorglass_L_int", ["sdd_g82_window_L"]],
+         {"deformGroup":""},
+    ],
+"triggers":[
+        ["id", "label", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+     
+	   ["window_L", "Window Left (Left click down/ Middle click up)", "d4l","d14l","d5l", "box", {"x":0.015, "y":0.015, "z":0.015}, {"x":10, "y":33, "z":7}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.335, "y":0.313, "z":0.046}],
+         ["window_R", "Window Right (Left click down/ Middle click up)", "d4l","d14l","d5l", "box", {"x":0.015, "y":0.015, "z":0.015}, {"x":10, "y":33, "z":7}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.369, "y":0.285, "z":0.046}],
+       
+    ],
+	"triggerEventLinks": [
+    ["triggerId:triggers", "action", "targetEventId:events"],
+    ["window_L", "action2", "doorglass_L_down"],
+    ["window_L", "action0", "doorglass_L_up"]
+],
+   "events":[
+            ["id", "title", "desc"],
+            ["doorglass_L_down", "Front Left Door", "Opens the front left door", {"onChange":"electrics.values.sdd_g82_glass_L_up = 1-(electrics.values.sdd_g82_glass_L_up or 0)"}],
+			["doorglass_L_up", "Front Left Door", "Closes the front left door", {"onChange":"electrics.values.sdd_g82_glass_L_down = 1-(electrics.values.sdd_g82_glass_L_down or 0)"}],
+        ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_GLASS"},
+         //right door glass
+         {"selfCollision":false},
+         {"collision":true},
+         {"group":"sdd_g82_window_L"},
+         {"nodeWeight":0.8},
+       
+		 ["dg1l", 0.63034, -0.15408, 1.26521],
+			["dg2l", 0.73264, -0.22137, 1.10883],
+			["dg3l", 0.83753, -0.27894, 0.88978],
+			 ["dg1ll", 0.63918, 0.74691, 1.27787],
+            
+            ["dg3ll", 0.78882, 0.69597, 0.92594],
+         {"group":"sdd_g82_window_rails_L"},
+         {"nodeWeight":0.5},
+
+["dgr1l", 0.63034, -0.15408, 1.26521],
+			["dgr2l", 0.73264, -0.22137, 1.10883],
+			["dgr3l", 0.83753, -0.27894, 0.88978],
+			["dgr4l", 0.91724, -0.31068, 0.62012],
+			["dgr5l", 0.93202, -0.13512, 0.49176],
+
+
+            ["dgr1ll", 0.63918, 0.74691, 1.27787],
+            ["dgr2ll", 0.71126, 0.71103, 1.12688],
+            ["dgr3ll", 0.78882, 0.69597, 0.92594],
+            ["dgr4ll", 0.86273, 0.65526, 0.68799],
+            ["dgr5ll", 0.94509, 0.56834, 0.49792],
+			
+			
+			
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamPrecompression":1, "beamLongBound":1.0, "beamShortBound":1.0},
+          {"disableMeshBreaking":true,"disableTriangleBreaking":true},
+          //right door glass
+          {"beamSpring":1001000,"beamDamp":125},
+          {"beamDeform":7000,"beamStrength":500000},
+          {"deformGroup":"doorglass_L_break","deformationTriggerRatio":0.02},
+          {"deformLimitExpansion":""},
+                    ["dg1ll", "dg1l"],
+            ["dg1l", "dg2l"],
+            ["dg2l", "dg3l"],
+            ["dg3l", "dg3ll"],
+            ["dg3ll", "dg1ll"],
+            ["dg1ll", "dg2l"],
+            ["dg2l", "dg3ll"],
+            ["dg3ll", "dg1l"],
+            ["dg3l", "dg1ll"],
+            ["dg1l", "dg3l"],
+
+		
+		
+		
+		
+          {"beamSpring":500800,"beamDamp":10},
+          {"beamDeform":8000,"beamStrength":200000},
+          {"disableTriangleBreaking":true},
+        //door rails
+		    ["dgr1ll", "dgr2ll"],
+            ["dgr2ll", "dgr3ll"],
+            ["dgr3ll", "dgr4ll"],
+            ["dgr4ll", "dgr5ll"],
+            ["dgr5l", "dgr4l"],
+            ["dgr4l", "dgr3l"],
+            ["dgr3l", "dgr2l"],
+            ["dgr2l", "dgr1l"],
+            ["dgr1ll", "dgr1l"],
+            ["dgr1l", "dgr2ll"],
+            ["dgr2ll", "dgr2l"],
+            ["dgr2l", "dgr1ll"],
+            ["dgr2ll", "dgr3l"],
+            ["dgr3l", "dgr3ll"],
+            ["dgr3ll", "dgr2l"],
+            ["dgr3l", "dgr4ll"],
+            ["dgr4ll", "dgr4l"],
+            ["dgr4l", "dgr3ll"],
+            ["dgr4ll", "dgr5l"],
+            ["dgr5l", "dgr5ll"],
+            ["dgr5ll", "dgr4l"],
+            ["dgr1ll", "dgr5ll"],
+            ["dgr5ll", "dgr3ll"],
+            ["dgr4ll", "dgr2ll"],
+            ["dgr1l", "dgr5l"],
+            ["dgr4l", "dgr1l"],
+            ["dgr2l", "dgr5l"],
+            ["dgr5l", "dgr3l"],
+            ["dgr3l", "dgr1l"],
+            ["dgr3ll", "dgr1ll"],
+
+		
+		//attach to door
+            ["d15l", "dgr5ll"],
+            ["d3l", "dgr5ll"],
+            ["dgr5l", "d1l"],
+            ["d2l", "dgr5l"],
+            ["dgr5l", "d14l"],
+            ["dgr4l", "d14l"],
+            ["d4l", "dgr4l"],
+            ["d4l", "dgr3l"],
+            ["dgr3l", "d14l"],
+            ["d7l", "dgr3l"],
+            ["d7l", "dgr2l"],
+            ["dgr2l", "d14l"],
+            ["d14l", "dgr1l"],
+            ["d8l", "dgr1l"],
+            ["d8l", "dgr2ll"],
+            ["dgr2ll", "d9l"],
+            ["d11l", "dgr1ll"],
+            ["dgr1ll", "d9l"],
+            ["d17l", "dgr1ll"],
+            ["d6l", "dgr3ll"],
+            ["dgr3ll", "d9l"],
+            ["d17l", "dgr3ll"],
+            ["dgr4ll", "d17l"],
+            ["dgr4ll", "d6l"],
+            ["d3l", "dgr4ll"],
+            ["dgr4ll", "d15l"],
+
+		            ["d15l", "dgr1l"],
+            ["d15l", "dgr1ll"],
+
+		
+          {"breakGroup":""},
+          {"deformGroup":""},
+          {"disableMeshBreaking":false,"disableTriangleBreaking":false},
+          {"deformLimitExpansion":1.1},
+    ],
+    "rails": {
+        "dgr1l":{"links:":["dgr1l", "dgr2l", "dgr3l", "dgr4l", "dgr5l"], "looped":false, "capped":true}
+        "dgr1ll":{"links:":["dgr1ll", "dgr2ll", "dgr3ll", "dgr4ll", "dgr5ll"], "looped":false, "capped":true}
+       
+    },
+    "slidenodes": [
+        ["id:", "railName", "attached", "fixToRail", "tolerance", "spring", "strength", "capStrength"],
+        ["dg1l", "dgr1l", true, true, 0.0, 100000, "FLT_MAX", "FLT_MAX"],
+        ["dg2l", "dgr1l", true, true, 0.0, 100000, "FLT_MAX", "FLT_MAX"],
+        ["dg3l", "dgr1l", true, true, 0.0, 100000, "FLT_MAX", "FLT_MAX"],
+		
+		["dg1ll", "dgr1ll", true, true, 0.0, 100000, "FLT_MAX", "FLT_MAX"],
+        ["dg3ll", "dgr1ll", true, true, 0.0, 100000, "FLT_MAX", "FLT_MAX"],
+      
+    ],
+     "hydros": [
+        ["id1:","id2:"],
+       {"beamDeform":485000,"beamStrength":"FLT_MAX"},
+        {"beamLimitSpring":40000,"beamLimitDamp":400},
+      
+    {"beamSpring":40000,"beamDamp":400},
+		 ["dg1l","dgr4l",{"inputSource":"sdd_g82_glass_L","inLimit":0.3,"outLimit":1.1,"inRate":0.45,"outRate":0.45,"inputFactor":-1}],
+        ["dg1ll","dgr4ll",{"inputSource":"sdd_g82_glass_L","inLimit":0.3,"outLimit":1.1,"inRate":0.45,"outRate":0.45,"inputFactor":-1}],
+    ],
+},
+}

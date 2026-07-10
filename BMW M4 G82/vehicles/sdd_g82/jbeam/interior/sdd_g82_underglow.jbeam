@@ -1,0 +1,82 @@
+{
+"sdd_g82_underglow": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Dashboard Underglow",
+        "value":4600,
+    },
+    "slotType" : "sdd_g82_underglow",
+	 "glowMap":{
+            "sdd_g82_underglow":   {"simpleFunction":{"ignitionLevel":0.3},                  "off":"invis", "on":"sdd_g82_underglow", "on_intense":"sdd_g82_underglow"},
+          
+    },
+"variables": [
+    ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
+    ["$dashColor_r", "range", "", "Ambient Lighting", 255, 0, 255, "Dashboard Light Red", "Red component"],
+    ["$dashColor_g", "range", "", "Ambient Lighting", 255, 0, 255, "Dashboard Light Green", "Green component"],
+    ["$dashColor_b", "range", "", "Ambient Lighting", 255, 0, 255, "Dashboard Light Blue", "Blue component"],
+    ["$dashColor_a", "range", "", "Ambient Lighting", 255, 0, 255, "Dashboard Light Alpha", "Alpha component"]
+]
+	"props": [
+        ["func", "mesh" , "idRef:", "idX:", "idY:", "baseRotation", "rotation", "translation", "min", "max", "offset", "multiplier"],
+        //pedals
+       // ["brake", "sdd_g82_underglow_pedal_brake",       "fx2l","fx2r","fx4l", {"x":-10, "y":0, "z":180}, {"x":20, "y":0, "z":0}, {"x":0.0, "y":0, "z":0}, 0, 1, 0, 1],
+      //  ["throttle", "sdd_g82_underglow_pedal_gas", "fx2l","fx2r","fx4l", {"x":-10, "y":0, "z":180}, {"x":20, "y":0, "z":0}, {"x":0.0, "y":0, "z":0}, 0, 1, 0, 1],
+     
+{
+    "lightInnerAngle":0,
+    "lightOuterAngle":150,
+  "lightColor": {"r":"$=$dashColor_r", "g":"$=$dashColor_g", "b":"$=$dashColor_b", "a":"$=$dashColor_a"}
+    "lightAttenuation":{"x":0, "y":1, "z":1},
+    "lightCastShadows":false,
+    "flareName":"vehicleHeadLightFlare",
+     "cookieName":"vehicles/sdd_g82/textures/glow.png"
+    "texSize":64,
+    "shadowSoftness":0
+}
+        ["ignitionLevel",  "SPOTLIGHT", "dsh1","dsh1l","dsh2", {"x":-65.739, "y":-170.874, "z":19.144}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":-0.596, "y":1.263, "z":0.095},"lightRange":0.5,"lightBrightness":5.0,"flareScale":0.01,"deformGroup":"headlightglass_R_break"}],
+       ["ignitionLevel",  "SPOTLIGHT", "dsh1","dsh1l","dsh2", {"x":-65.739, "y":-170.874, "z":19.144}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.589, "y":1.263, "z":0.095},"lightRange":0.5,"lightBrightness":5.0,"flareScale":0.01,"deformGroup":"headlightglass_R_break"}],
+       
+	   {
+    "lightInnerAngle":0,
+    "lightOuterAngle":110,
+  "lightColor": {"r":"$=$dashColor_r", "g":"$=$dashColor_g", "b":"$=$dashColor_b", "a":"$=$dashColor_a"}
+    "lightAttenuation":{"x":0, "y":1, "z":1},
+    "lightCastShadows":false,
+    "flareName":"vehicleHeadLightFlare",
+    "cookieName":"vehicles/sdd_g82/textures/glow.png"
+    "texSize":64,
+    "shadowSoftness":0
+}
+        ["ignitionLevel",  "SPOTLIGHT", "d14l","d4l","d15l", {"x":75.521, "y":-138.421, "z":42.778}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.098, "y":0.380, "z":0.073},"lightRange":0.2,"lightBrightness":5.0,"flareScale":0.0,"deformGroup":"headlightglass_R_break"}],
+        ["ignitionLevel",  "SPOTLIGHT", "d14l","d4l","d15l", {"x":13.486, "y":-144.217, "z":-1.488}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.052, "y":0.039, "z":0.005},"lightRange":0.2,"lightBrightness":5.0,"flareScale":0.0,"deformGroup":"headlightglass_R_break"}],
+       
+	   ["ignitionLevel",  "SPOTLIGHT", "d14r","d4r","d15r", {"x":132.692, "y":-84.077, "z":33.237}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":-0.005, "y":0.321, "z":-0.082},"lightRange":0.2,"lightBrightness":5.0,"flareScale":0.0,"deformGroup":"headlightglass_R_break"}],
+        ["ignitionLevel",  "SPOTLIGHT", "d14r","d4r","d15r", {"x":-175.829, "y":-78.601, "z":29.350}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.094, "y":0.059, "z":-0.028},"lightRange":0.2,"lightBrightness":5.0,"flareScale":0.0,"deformGroup":"headlightglass_R_break"}],
+     
+	  	 {
+    "lightInnerAngle":0,
+    "lightOuterAngle":150,
+  "lightColor": {"r":"$=$dashColor_r", "g":"$=$dashColor_g", "b":"$=$dashColor_b", "a":"$=$dashColor_a"}
+    "lightAttenuation":{"x":0, "y":1, "z":1},
+    "lightCastShadows":false,
+    "flareName":"vehicleFlare",
+   "cookieName":"vehicles/sdd_g82/textures/glow.png"
+    "texSize":64,
+    "shadowSoftness":0
+} 
+ ["ignitionLevel",  "SPOTLIGHT", "d14l","d4l","d15l", {"x":106.378, "y":-46.209, "z":65.939}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.396, "y":0.207, "z":-0.334},"lightRange":0.05,"lightBrightness":20.0,"flareScale":0.0,"deformGroup":"headlightglass_R_break"}],
+      ["ignitionLevel",  "SPOTLIGHT", "d14r","d4r","d15r", {"x":73.064, "y":-32.582, "z":-47.034}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.385, "y":0.193, "z":0.327},"lightRange":0.05,"lightBrightness":20.0,"flareScale":0.0,"deformGroup":"headlightglass_R_break"}],
+   
+
+	   
+       ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+        // ["sdd_g82_underglow_dash", ["sdd_g82_dash"]],
+		//  ["sdd_g82_underglow_doorpanel_R", ["sdd_g82_door_R"]],
+		  //  ["sdd_g82_underglow_doorpanel_L", ["sdd_g82_door_L"]],
+			//   ["sdd_g82_underglow_interior", ["sdd_g82_chassis", "sdd_g82_body"]],
+    ],
+},
+}

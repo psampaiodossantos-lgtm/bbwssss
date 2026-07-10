@@ -1,0 +1,242 @@
+{
+  "sdd_backfire": {
+    "name": "sdd_backfire",
+    "mapTo": "sdd_backfire",
+    "class": "Material",
+    "persistentId": "e54d1118-a67c-4703-94e8-10689e1b4435",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "baseColorMap": "@sdd_backfire",
+        "emissiveFactor": [
+          1.52941203,
+          0.748018026,
+          0.173932999
+        ],
+        "emissiveMap": "@sdd_backfire",
+        "metallicFactor": 1,
+        "opacityFactor": 0.61500001,
+        "opacityMap": "@sdd_backfire"
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "alphaTest": true,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "translucent": true,
+    "translucentBlendOp": "Add",
+    "version": 1.5
+  },
+  "sdd_backfire_glow": {
+    "name": "sdd_backfire_glow",
+    "mapTo": "sdd_backfire_glow",
+    "class": "Material",
+    "persistentId": "a6a1ffc0-4cb3-4c4e-89a3-f9780cb101ba",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.211355999,
+          0.211355999,
+          0.211355999,
+          1
+        ],
+        "emissiveFactor": [
+          4.43529415,
+          2.96470594,
+          2.12548995
+        ],
+        "emissiveMap": "/vehicles/sdd_teme/textures/tipglow.png",
+        "metallicFactor": 0.522000015,
+        "roughnessFactor": 0.596000016
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "sdd_backfire_glow_intense": {
+    "name": "sdd_backfire_glow_intense",
+    "mapTo": "sdd_backfire_glow_intense",
+    "class": "Material",
+    "persistentId": "8168c40d-1454-4ead-ade6-bbd0fe7dd80a",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.211355999,
+          0.211355999,
+          0.211355999,
+          1
+        ],
+        "emissiveFactor": [
+          1.06666696,
+          1.44705904,
+          4.31372595
+        ],
+        "emissiveMap": "/vehicles/sdd_teme/textures/tipglow.png",
+        "metallicFactor": 0.522000015,
+        "roughnessFactor": 0.596000016
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "version": 1.5
+  },
+  "sdd_backfire_intense": {
+    "name": "sdd_backfire_intense",
+    "mapTo": "sdd_backfire_intense",
+    "class": "Material",
+    "persistentId": "363eb18b-b2c3-4500-a963-26f61065be68",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "baseColorMap": "@sdd_backfire",
+        "emissiveFactor": [
+          0.278430998,
+          0.533333004,
+          7.45882416
+        ],
+        "emissiveMap": "@sdd_backfire",
+        "metallicFactor": 1,
+        "opacityFactor": 0.61500001,
+        "opacityMap": "@sdd_backfire"
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "alphaTest": true,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "translucent": true,
+    "translucentBlendOp": "Add",
+    "version": 1.5
+  },
+  "sdd_teme_backfire_alt": {
+    "name": "sdd_teme_backfire_alt",
+    "mapTo": "sdd_teme_backfire_alt",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "baseColorMap": "@sdd_backfire_alt",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveMap": "@sdd_backfire_alt",
+        "metallicFactor": 1,
+        "opacityFactor": 0.61500001,
+        "opacityMap": "@sdd_backfire_alt"
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "alphaTest": true,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "translucent": true,
+    "translucentBlendOp": "Add",
+    "version": 1.5
+  }
+}

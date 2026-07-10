@@ -1,0 +1,98 @@
+{
+"etkc_strut_F_airlift": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"AirLift Front AirBags",
+        "value":1150,
+    },
+    "slotType" : "etkc_strut_F",
+
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_strut_F_airride", ["sdd_g82_strut_F"]],
+    ],
+
+"hydros": [
+    ["id1:","id2:"],
+    {"beamDeform":48500000,"beamStrength":"FLT_MAX"},
+    {"beamLimitSpring":9000000000,"beamLimitDamp":400},
+    {"beamSpring":40000,"beamDamp":400},
+    ["fh4r","fs1r",{"inputSource":"airliftFR","inLimit":-1.0,"outLimit":2.0,"inRate":1.0,"outRate":1.0,"inputFactor":-1}],
+    ["fh5l","fs1l",{"inputSource":"airliftFL","inLimit":-1.0,"outLimit":2.0,"inRate":1.0,"outRate":1.0,"inputFactor":-1}]
+],
+    "beams": [
+          ["id1:", "id2:"],
+          //front springs
+          {"beamPrecompression":1, "beamType":"|NORMAL"},
+          {"beamDeform":15000,"beamStrength":150000},
+          {"beamSpring":33000,"beamDamp":0},
+          ["fh4r","fs1r", {"name":"spring_FR", "precompressionRange":0.08,"soundFile":"event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01","colorFactor":0.4,"attackFactor":30,"volumeFactor":2.5,"decayFactor":15,"noiseFactor":0.01,"pitchFactor":0.7,"maxStress":5600}],
+          ["fh4l","fs1l", {"name":"spring_FL", "precompressionRange":0.08,"soundFile":"event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01","colorFactor":0.4,"attackFactor":30,"volumeFactor":2.5,"decayFactor":15,"noiseFactor":0.01,"pitchFactor":0.7,"maxStress":5600}],
+          //dampers
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":1, "beamShortBound":1},
+          {"beamSpring":0,"beamDamp":6000},
+          {"beamLimitSpring":0,"beamLimitDamp":0},
+          ["fh1r","fs1r", {"name":"shock_FR", "beamDampFast":2000,"beamDampRebound":9500,"beamDampReboundFast":3167,"beamDampVelocitySplit":0.20,"dampCutoffHz":500}],
+          ["fh1l","fs1l", {"name":"shock_FL", "beamDampFast":2000,"beamDampRebound":9500,"beamDampReboundFast":3167,"beamDampVelocitySplit":0.20,"dampCutoffHz":500}],
+          //soft initial bumpstop
+          {"beamSpring":0,"beamDamp":0},
+          {"beamLimitSpring":61000,"beamLimitDamp":1000},
+          ["fh4r","fs1r", {"longBoundRange":1,"shortBoundRange":0.05,"boundZone":0.1,"beamLimitDampRebound":0,"dampCutoffHz":500}],
+          ["fh4l","fs1l", {"longBoundRange":1,"shortBoundRange":0.05,"boundZone":0.1,"beamLimitDampRebound":0,"dampCutoffHz":500}],
+          //hard bump stop
+          {"beamSpring":0,"beamDamp":0},
+          {"beamLimitSpring":251000,"beamLimitDamp":10000},
+          ["fh4r","fs1r", {"longBoundRange":0.04,"shortBoundRange":0.08,"boundZone":0.05,"beamLimitDampRebound":0,"dampCutoffHz":500}],
+          ["fh4l","fs1l", {"longBoundRange":0.04,"shortBoundRange":0.08,"boundZone":0.05,"beamLimitDampRebound":0,"dampCutoffHz":500}],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+},
+"etkc_strut_F_wide_airlift": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"AirLift Front AirBags",
+        "value":1150,
+    },
+    "slotType" : "sdd_g82_strut_F_wide",
+
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_strut_F_airride", ["sdd_g82_strut_F"]],
+    ],
+
+"hydros": [
+    ["id1:","id2:"],
+    {"beamDeform":48500000,"beamStrength":"FLT_MAX"},
+    {"beamLimitSpring":9000000000,"beamLimitDamp":400},
+    {"beamSpring":40000,"beamDamp":400},
+    ["fh4r","fs1r",{"inputSource":"airliftFR","inLimit":-1.0,"outLimit":2.0,"inRate":1.0,"outRate":1.0,"inputFactor":-1}],
+    ["fh5l","fs1l",{"inputSource":"airliftFL","inLimit":-1.0,"outLimit":2.0,"inRate":1.0,"outRate":1.0,"inputFactor":-1}]
+],
+    "beams": [
+          ["id1:", "id2:"],
+          //front springs
+          {"beamPrecompression":1, "beamType":"|NORMAL"},
+          {"beamDeform":15000,"beamStrength":150000},
+          {"beamSpring":33000,"beamDamp":0},
+          ["fh4r","fs1r", {"name":"spring_FR", "precompressionRange":0.08,"soundFile":"event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01","colorFactor":0.4,"attackFactor":30,"volumeFactor":2.5,"decayFactor":15,"noiseFactor":0.01,"pitchFactor":0.7,"maxStress":5600}],
+          ["fh4l","fs1l", {"name":"spring_FL", "precompressionRange":0.08,"soundFile":"event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01","colorFactor":0.4,"attackFactor":30,"volumeFactor":2.5,"decayFactor":15,"noiseFactor":0.01,"pitchFactor":0.7,"maxStress":5600}],
+          //dampers
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":1, "beamShortBound":1},
+          {"beamSpring":0,"beamDamp":6000},
+          {"beamLimitSpring":0,"beamLimitDamp":0},
+          ["fh1r","fs1r", {"name":"shock_FR", "beamDampFast":2000,"beamDampRebound":9500,"beamDampReboundFast":3167,"beamDampVelocitySplit":0.20,"dampCutoffHz":500}],
+          ["fh1l","fs1l", {"name":"shock_FL", "beamDampFast":2000,"beamDampRebound":9500,"beamDampReboundFast":3167,"beamDampVelocitySplit":0.20,"dampCutoffHz":500}],
+          //soft initial bumpstop
+          {"beamSpring":0,"beamDamp":0},
+          {"beamLimitSpring":61000,"beamLimitDamp":1000},
+          ["fh4r","fs1r", {"longBoundRange":1,"shortBoundRange":0.05,"boundZone":0.1,"beamLimitDampRebound":0,"dampCutoffHz":500}],
+          ["fh4l","fs1l", {"longBoundRange":1,"shortBoundRange":0.05,"boundZone":0.1,"beamLimitDampRebound":0,"dampCutoffHz":500}],
+          //hard bump stop
+          {"beamSpring":0,"beamDamp":0},
+          {"beamLimitSpring":251000,"beamLimitDamp":10000},
+          ["fh4r","fs1r", {"longBoundRange":0.04,"shortBoundRange":0.08,"boundZone":0.05,"beamLimitDampRebound":0,"dampCutoffHz":500}],
+          ["fh4l","fs1l", {"longBoundRange":0.04,"shortBoundRange":0.08,"boundZone":0.05,"beamLimitDampRebound":0,"dampCutoffHz":500}],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+},
+}

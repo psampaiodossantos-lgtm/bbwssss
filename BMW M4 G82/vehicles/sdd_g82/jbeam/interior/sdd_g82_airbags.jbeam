@@ -1,0 +1,32 @@
+{
+"sdd_g82_airbags": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Crash Airbags",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_airbags",
+	 "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+
+         {"deformGroup":"windshield_break", "deformMaterialBase":"invis", "deformMaterialDamaged":"RrpbrMatteWhite"},
+         ["sdd_g82_airbag_steer", ["sdd_g82_dash","sdd_g82_body"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>impact_glass_windscreen_01", "deformVolume":0.0}],
+
+  {"deformGroup":"windshield_break", "deformMaterialBase":"invis", "deformMaterialDamaged":"RrpbrMatteWhite"},
+         ["sdd_g82_airbag_window_L", ["sdd_g82_dash","sdd_g82_body"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>impact_glass_windscreen_01", "deformVolume":0.0}],
+
+{"deformGroup":"windshield_break", "deformMaterialBase":"invis", "deformMaterialDamaged":"RrpbrMatteWhite"},
+         ["sdd_g82_airbag_window_R", ["sdd_g82_dash","sdd_g82_body"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>impact_glass_windscreen_01", "deformVolume":0.0}],
+
+
+{"deformGroup":"windshield_break", "deformMaterialBase":"invis", "deformMaterialDamaged":"RrpbrMatteWhite"},
+         ["sdd_g82_airbag_passenger", ["sdd_g82_dash","sdd_g82_body"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>impact_glass_windscreen_01", "deformVolume":0.0}],
+
+{"deformGroup":"windshield_break", "deformMaterialBase":"invis", "deformMaterialDamaged":"RrpbrMatteWhite"},
+         ["sdd_g82_airbag_floor", ["sdd_g82_dash","sdd_g82_body"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>impact_glass_windscreen_01", "deformVolume":0.0}],
+
+       
+         {"deformGroup":""},
+    ],
+},
+}

@@ -1,0 +1,38 @@
+{
+"sdd_g82_canards_F": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Canards",
+        "value":700,
+    },
+    "slotType" : "sdd_g82_canards_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_canards_F_perf", ["sdd_g82_bumper_F"]],
+    ],
+},
+"sdd_g82_bumpertrim_F": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Bumper Cowls",
+        "value":700,
+    },
+    "slotType" : "sdd_g82_bumpertrim_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_bumper_F_lips", ["sdd_g82_bumper_F"]],
+    ],
+},
+"sdd_g82_bumpertrim_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Bumper Cowls",
+        "value":700,
+    },
+    "slotType" : "sdd_g82_bumpertrim_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_bumper_R_lips", ["sdd_g82_bumper_R"]],
+    ],
+},
+}

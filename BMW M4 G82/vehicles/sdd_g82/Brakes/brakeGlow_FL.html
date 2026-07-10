@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        canvas { position: absolute; top: 0; left: 0; }
+    </style>
+</head>
+<body>
+    <canvas id="glowCanvas" width="512" height="512"></canvas>
+    <img src="glow_1.png" id="glow_1" style="display: none;">
+    <img src="glow_2.png" id="glow_2" style="display: none;">
+    <img src="glow_3.png" id="glow_3" style="display: none;">
+
+    <script>
+        const canvas = document.getElementById('glowCanvas');
+        const ctx = canvas.getContext('2d');
+        let lastTemp = 0;
+        let currentIntensity = 0;
+        
+        // Cooling constants
+        const FADE_RANGE = 15;      // Temperature range over which fading occurs
+        const LERP_FACTOR = 0.05;   // Smoothing factor (lower = smoother but slower transitions)
+        
+        function lerp(start, end, factor) {
+            return start + (end - start) * factor;
+        }
+
+        function init(temp) {
+            lastTemp = temp;
+            currentIntensity = getTargetIntensity(temp);
+            update(temp);
+        }
+
+        function getTargetIntensity(temp) {
+            if (temp > 500) {
+                return Math.min((temp - 500) / 500, 1);
+            }
+            // If temp is below 400 but within FADE_RANGE of last recorded temp above 400
+            if (lastTemp > 500 && (lastTemp - temp) < FADE_RANGE) {
+                // Create smooth falloff over the fade range
+                return Math.max(0, currentIntensity - ((lastTemp - temp) / FADE_RANGE));
+            }
+            return 0;
+        }
+
+        function update(temp) {
+            ctx.clearRect(0, 0, 512, 512);
+            
+            // Calculate target intensity with temperature memory
+            let targetIntensity = getTargetIntensity(temp);
+            
+            // Smooth transition to target intensity
+            currentIntensity = lerp(currentIntensity, targetIntensity, LERP_FACTOR);
+            
+            // Update last temperature if it's significant
+            if (temp > 500 || Math.abs(lastTemp - temp) > 1) {
+                lastTemp = temp;
+            }
+
+            // Draw layers with smooth transitions
+            if (currentIntensity > 0.01) { // Small threshold to prevent tiny residual glows
+                // Base glow
+                ctx.globalAlpha = Math.min(currentIntensity * 1.2, 1);
+                ctx.drawImage(document.getElementById('glow_1'), 0, 0);
+                
+                // Medium glow
+                if (currentIntensity > 0.4) {
+                    ctx.globalAlpha = Math.min((currentIntensity - 0.4) * 1.5, 1);
+                    ctx.drawImage(document.getElementById('glow_2'), 0, 0);
+                }
+                
+                // Intense glow
+                if (currentIntensity > 0.7) {
+                    ctx.globalAlpha = Math.min((currentIntensity - 0.7) * 2, 1);
+                    ctx.drawImage(document.getElementById('glow_3'), 0, 0);
+                }
+            }
+        }
+    </script>
+</body>
+</html>

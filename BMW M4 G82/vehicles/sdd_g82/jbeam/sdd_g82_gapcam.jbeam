@@ -1,0 +1,146 @@
+{
+"sdd_g82_gapcam": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Camera",
+        "value":1400,
+    },
+    "slotType" : "sdd_g82_gapcam",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_gapcam_motorized_1", ["sdd_g82_gapcam_R"], []],
+		 ["sdd_g82_gapcam_motorized_2", ["sdd_g82_gapcam_R"], []],
+		  ["sdd_g82_gapcam_motorized_3", ["sdd_g82_gapcam_R"], []],
+		   ["sdd_g82_gapcam_motorized_4", ["sdd_g82_gapcam_R"], []],
+		    ["sdd_g82_gapcam", ["sdd_g82_gapcam_R"], []],
+			 ["sdd_g82_gapcam_mount", ["sdd_g82_body"], []],
+		  
+    ],
+    "slidenodes": [
+        ["id:", "railName", "attached", "fixToRail", "tolerance", "spring", "strength", "capStrength"],
+        ["antb4r", "ant1r", true, false, 0.0, 9500, "FLT_MAX", "FLT_MAX"],
+        ["ant1r", "ant2r", true, false, 0.0, 5500, "FLT_MAX", "FLT_MAX"],
+        ["ant2r", "ant3r", true, false, 0.0, 3500, "FLT_MAX", "FLT_MAX"],
+    ],
+    "rails": {
+        "ant1r":{"links:":["antb5r", "ant1r"], "broken:":[], "looped":false, "capped":true},
+        "ant2r":{"links:":["antb4r", "ant2r"], "broken:":[], "looped":false, "capped":true},
+        "ant3r":{"links:":["ant1r", "ant3r"], "broken:":[], "looped":false, "capped":true},
+    },
+"camerasInternal": [
+    ["type", "x", "y", "z", "fov", "id1:", "id2:", "id3:", "id4:", "id5:", "id6:"],
+    {"nodeWeight":1.9},
+    {"selfCollision":false},
+    {"collision":false},
+    {"beamSpring":55000,"beamDamp":250},
+    //hood cam
+    ["gapcam", 0.00626, 2.80657, 1.68927, 120, "ant3r", "antb3r", "antb2r", "antb4r", "antb1r", "antb5r", {"beamDeform":5001000,"beamStrength":"FLT_MAX", "filter":"8-Bit"}]
+],
+     "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        {"selfCollision":false},
+        {"collision":true},
+
+        {"nodeWeight":0.703},
+        {"frictionCoef":0.7},
+        {"group":"sdd_g82_gapcambase_R"},
+        {"nodeMaterial":"|NM_METAL"},
+        //gapcam base
+        ["antb1r", -0.04374, 1.89970, 1.22491],
+        ["antb2r", 0.05626, 1.89970, 1.22491],
+        ["antb3r", 0.00626, 1.86878, 1.29339],
+        {"group":"sdd_g82_gapcam_R"},
+        ["antb6r", 0.00626, 2.16028, 0.70186, {"selfCollision":false, "collision":false}],//flexbody node
+        ["antb4r", 0.00626, 1.90871, 1.25703],
+        ["antb5r", 0.00626, 1.79285, 1.20126, {"selfCollision":false, "collision":false}],
+
+        //gapcam
+        {"nodeWeight":0.185},
+        {"selfCollision":true},
+        ["ant1r", 0.00626, 2.22731, 1.41041],
+        ["ant2r", 0.00626, 2.51694, 1.54984],
+        ["ant3r", 0.00626, 2.80657, 1.68927, {"group":["sdd_g82_flag_R", "sdd_g82_gapcam_R"]}],
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        //base
+        {"deformLimitExpansion":""},
+        {"beamSpring":432175,"beamDamp":64.75},
+        {"beamDeform":50000,"beamStrength":"FLT_MAX"},
+        ["antb1r", "antb2r"],
+        ["antb2r", "antb3r"],
+        ["antb3r", "antb1r"],
+        ["antb1r", "antb4r"],
+        ["antb3r", "antb4r"],
+        ["antb2r", "antb4r"],
+        ["antb5r", "antb1r"],
+        ["antb5r", "antb2r"],
+        ["antb5r", "antb3r"],
+        ["antb5r", "antb4r"],
+        ["antb6r", "antb2r"],
+        ["antb6r", "antb1r"],
+        ["antb6r", "antb5r"],
+        //gapcam
+        {"beamSpring":432175,"beamDamp":64.75},
+        {"beamDeform":90000,"beamStrength":"FLT_MAX"},
+        {"deformLimitExpansion":1.1},
+        ["antb4r", "ant1r"],
+        ["ant1r", "ant2r"],
+        ["ant2r", "ant3r"],
+
+        //damping
+        {"deformLimitExpansion":""},
+        {"beamSpring":3025,"beamDamp":55.5},
+        ["antb3r", "ant1r"],
+        ["antb3r", "ant2r"],
+        ["antb3r", "ant3r"],
+        ["antb1r", "ant1r"],
+        ["antb2r", "ant1r"],
+        ["antb1r", "ant2r"],
+        ["antb2r", "ant2r"],
+        ["antb1r", "ant3r"],
+        ["antb2r", "ant3r"],
+
+        {"beamPrecompression":1},
+        {"beamSpring":232175,"beamDamp":64.75},
+        {"beamDeform":4000,"beamStrength":4000},
+        {"breakGroup":"gapcam_R"},
+     
+            ["rx5r", "antb1r"],
+            ["antb1r", "rx5l"],
+            ["rx5l", "antb2r"],
+            ["antb2r", "rx5r"],
+            ["rx5r", "antb5r"],
+            ["antb5r", "rx5l"],
+            ["antb3r", "rx5r"],
+            ["antb3r", "rx5l"],
+            ["antb3r", "rx6r"],
+            ["antb3r", "rx6l"],
+            ["rx6l", "antb2r"],
+            ["antb1r", "rx6r"],
+            ["rx5l", "antb6r"],
+            ["antb6r", "rx5r"],
+      {"breakGroup":""},
+   {"beamSpring":0,"beamDamp":40},
+        {"beamDeform":0,"beamStrength":5000},
+
+            ["ant3r", "q6l"],
+            ["ant3r", "q6r"],
+            ["ant3r", "rf4l"],
+            ["ant3r", "rf4r"],
+            ["ant3r", "tb1l"],
+            ["ant3r", "tb1r"],
+            ["ant2r", "q6l"],
+            ["ant2r", "q6r"],
+            ["ant2r", "rf4r"],
+            ["ant2r", "rf4l"],
+
+
+
+        {"breakGroup":""},
+        {"deformLimitExpansion":1.1},
+
+    ],
+},
+}

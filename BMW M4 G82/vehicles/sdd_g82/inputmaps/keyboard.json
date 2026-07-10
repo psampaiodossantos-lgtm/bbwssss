@@ -1,0 +1,20 @@
+{
+"bindings": [
+    {
+    "control": "9",
+    "action": "airlift_F_up",
+    }
+    {
+    "control": "0",
+    "action": "airlift_R_up",
+    }
+    {
+    "control": "o",
+    "action": "airlift_F_down",
+    }
+    {
+    "control": "p",
+    "action": "airlift_R_down",
+    },
+]
+}

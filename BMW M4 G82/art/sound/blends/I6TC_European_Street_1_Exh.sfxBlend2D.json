@@ -1,0 +1,32 @@
+{
+    "header" : {
+        "version" : 1
+    },
+    "eventName" : "event:>Engine>default",
+    "samples" : 
+    [
+        [
+           ["art/sound/engine/I6TC_European_Street_1_Exh/Idle_Dec_1068_ADPCM.wav", 1068],
+["art/sound/engine/I6TC_European_Street_1_Exh/Dec_07_Dec_1448_ADPCM.wav", 1448],
+["art/sound/engine/I6TC_European_Street_1_Exh/Dec_08_Dec_1941_ADPCM.wav", 1941],
+["art/sound/engine/I6TC_European_Street_1_Exh/Dec_11_Dec_2431_ADPCM.wav", 2431],
+["art/sound/engine/I6TC_European_Street_1_Exh/Dec_09_Dec_2958_ADPCM.wav", 2958],
+["art/sound/engine/I6TC_European_Street_1_Exh/Dec_10_Dec_3515_ADPCM.wav", 3515],
+["art/sound/engine/I6TC_European_Street_1_Exh/Dec_05_Dec_4072_ADPCM.wav", 4072],
+["art/sound/engine/I6TC_European_Street_1_Exh/Dec_04_Dec_4687_ADPCM.wav", 4687],
+["art/sound/engine/I6TC_European_Street_1_Exh/Dec_03_Dec_5390_ADPCM.wav", 5390],
+["art/sound/engine/I6TC_European_Street_1_Exh/Dec_02_Dec_6093_ADPCM.wav", 6093],
+["art/sound/engine/I6TC_European_Street_1_Exh/Dec_01_Dec_6571_ADPCM.wav", 6571]
+        ],
+        [
+           ["art/sound/engine/I6TC_European_Street_1_Exh/Acc_03_Acc_1435_ADPCM.wav", 1435],
+["art/sound/engine/I6TC_European_Street_1_Exh/Acc_04_Acc_2051_ADPCM.wav", 2051],
+["art/sound/engine/I6TC_European_Street_1_Exh/Acc_05_Acc_2958_ADPCM.wav", 2958],
+["art/sound/engine/I6TC_European_Street_1_Exh/Acc_06_Acc_3844_ADPCM.wav", 3844],
+["art/sound/engine/I6TC_European_Street_1_Exh/Acc_10_Acc_4679_ADPCM.wav", 4679],
+["art/sound/engine/I6TC_European_Street_1_Exh/Acc_09_Acc_5362_ADPCM.wav", 5362],
+["art/sound/engine/I6TC_European_Street_1_Exh/Acc_08_Acc_6035_ADPCM.wav", 6035],
+["art/sound/engine/I6TC_European_Street_1_Exh/Acc_07_Acc_6679_ADPCM.wav", 6679]
+        ]
+    ]
+}

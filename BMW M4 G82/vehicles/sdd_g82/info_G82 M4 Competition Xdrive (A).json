@@ -1,0 +1,54 @@
+{
+  "0-100 km/h": 3.5,
+  "0-100 mph": 7.9,
+  "0-120 mph": 11.0,
+  "0-200 km/h": 11.8,
+  "0-60 mph": 3.4,
+  "100-0 km/h": 32.8,
+  "100-200 km/h": 8.3,
+  "60-0 mph": 107,
+  "60-100 mph": 4.5,
+  "60-120 mph": 7.6,
+  "Body Style": "Coupe",
+  "BoundingBox": [
+    [
+      -0.73,
+      -2.12,
+      -0.165
+    ],
+    [
+      1.39,
+      2.33,
+      1.16
+    ]
+  ],
+  "Braking G": 1.113,
+  "Config Type": "Factory",
+  "Configuration": "G82 M4 Competition xDrive (A)",
+  "Description": "Equipped with a 3.0L twin-turbocharged inline-6 engine (S58) producing 503 hp and 479 lb-ft of torque. Features BMW's 8-speed M Steptronic transmission and advanced xDrive all-wheel-drive system with selectable RWD mode.",
+  "Drag Times": {
+    "time_1000": 10.87,
+    "time_1_4": 12.82,
+    "time_1_8": 8.31,
+    "time_330": 5.50,
+    "time_60": 2.28,
+    "velAt_1_4": 49.23,
+    "velAt_1_8": 39.75
+  },
+  "Drivetrain": "AWD",
+  "Fuel Type": "Gasoline",
+  "Induction Type": "Twin Turbo",
+  "Off-Road Score": 41,
+  "Population": 5000,
+  "Power": 503,
+  "PowerPeakRPM": "5600 - 7200",
+  "Propulsion": "ICE",
+  "Top Speed": 80.47, 
+  "Torque": 479,
+  "TorquePeakRPM": "2750 - 5500",
+  "Transmission": "Automatic",
+  "Value": 78800,
+  "Weight": 3880,
+  "Weight/Power": 7.71,
+  "defaultPaintName1": "Sao Paulo Yellow"
+}

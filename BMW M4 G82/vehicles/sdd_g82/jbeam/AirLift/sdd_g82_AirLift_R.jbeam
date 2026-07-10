@@ -1,0 +1,32 @@
+{
+"etkc_spring_R_airlift": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"AirLift Rear AirBags",
+        "value":750,
+    },
+    "slotType" : "etkc_spring_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_spring_R_airride", ["sdd_g82_spring_R","sdd_g82_lowerarm_R"]],
+    ],
+		 "hydros": [
+        ["id1:","id2:"],
+     {"beamDeform":48500000,"beamStrength":"FLT_MAX"},
+    {"beamLimitSpring":9000000000,"beamLimitDamp":400},
+    {"beamSpring":40000,"beamDamp":400},
+		 ["rh1r","r1rr",{"inputSource":"airliftRR","inLimit":0,"outLimit":2.0,"inRate":1.0,"outRate":1.0,"inputFactor":-1}],
+        ["rh1l","r1ll",{"inputSource":"airliftRL","inLimit":0,"outLimit":2.0,"inRate":1.0,"outRate":1.0,"inputFactor":-1}],
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //rear springs
+          {"beamPrecompression":1, "beamType":"|NORMAL"},
+          {"beamDeform":15000,"beamStrength":150000},
+          {"beamSpring":28000,"beamDamp":0},
+          ["rh1r","r1rr", {"name":"spring_RR", "precompressionRange":0.12,"soundFile":"event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01","colorFactor":0.4,"attackFactor":30,"volumeFactor":1.8,"decayFactor":15,"noiseFactor":0.01,"pitchFactor":0.7,"maxStress":1600}],
+          ["rh1l","r1ll", {"name":"spring_RL", "precompressionRange":0.12,"soundFile":"event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01","colorFactor":0.4,"attackFactor":30,"volumeFactor":1.8,"decayFactor":15,"noiseFactor":0.01,"pitchFactor":0.7,"maxStress":1600}],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+},
+}

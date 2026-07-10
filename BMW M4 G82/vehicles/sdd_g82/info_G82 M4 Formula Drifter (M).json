@@ -1,0 +1,54 @@
+{
+  "0-100 km/h": 3.9,
+  "0-100 mph": 7.8,
+  "0-120 mph": 10.8,
+  "0-200 km/h": 11.0,
+  "0-60 mph": 3.7,
+  "100-0 km/h": 34.5,
+  "100-200 km/h": 7.1,
+  "60-0 mph": 110,
+  "60-100 mph": 4.1,
+  "60-120 mph": 7.1,
+  "Body Style": "Coupe",
+  "BoundingBox": [
+    [
+      -0.73,
+      -2.12,
+      -0.165
+    ],
+    [
+      1.39,
+      2.33,
+      1.16
+    ]
+  ],
+  "Braking G": 1.05,
+  "Config Type": "Modified",
+  "Configuration": "G82 M4 Formula Drifter (M)",
+  "Description": "Extensively modified for professional drifting with a fully customized suspension setup, hydraulic handbrake, reinforced differential, and track-oriented cooling system. Features a higher-output S58 engine with strengthened internals and custom ECU tuning.",
+  "Drag Times": {
+    "time_1000": 11.05,
+    "time_1_4": 12.65,
+    "time_1_8": 8.15,
+    "time_330": 5.40,
+    "time_60": 2.24,
+    "velAt_1_4": 50.20,
+    "velAt_1_8": 40.15
+  },
+  "Drivetrain": "RWD",
+  "Fuel Type": "Gasoline",
+  "Induction Type": "Twin Turbo",
+  "Off-Road Score": 25,
+  "Population": 50,
+  "Power": 580,
+  "PowerPeakRPM": "6500",
+  "Propulsion": "ICE",
+  "Top Speed": 76.94,
+  "Torque": 520,
+  "TorquePeakRPM": "3000 - 6000",
+  "Transmission": "Automatic",
+  "Value": 110000,
+  "Weight": 3520,
+  "Weight/Power": 6.07,
+  "defaultPaintName1": "Matte Black"
+}

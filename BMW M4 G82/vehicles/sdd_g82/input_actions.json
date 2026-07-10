@@ -1,0 +1,74 @@
+{
+    "airlift_FL_up": {
+        "order": 1,
+        "title": "Toggle Raise Front Left",
+        "desc": "Toggles raising the front left suspension",
+        "onChange": "electrics.values.airlift_FL_up = 1-(electrics.values.airlift_FL_up or 0)"
+    },
+    "airlift_FL_down": {
+        "order": 2,
+        "title": "Toggle Lower Front Left",
+        "desc": "Toggles lowering the front left suspension",
+        "onChange": "electrics.values.airlift_FL_down = 1-(electrics.values.airlift_FL_down or 0)"
+    },
+	    "airlift_FR_up": {
+        "order": 3,
+        "title": "Toggle Raise Front Right",
+        "desc": "Toggles raising the front right suspension",
+        "onChange": "electrics.values.airlift_FR_up = 1-(electrics.values.airlift_FR_up or 0)"
+    },
+    "airlift_FR_down": {
+        "order": 4,
+        "title": "Toggle Lower Front Right",
+        "desc": "Toggles lowering the front right suspension",
+        "onChange": "electrics.values.airlift_FR_down = 1-(electrics.values.airlift_FR_down or 0)"
+    },
+	    "airlift_RL_up": {
+        "order": 5,
+        "title": "Toggle Raise Rear Left",
+        "desc": "Toggles raising the rear left suspension",
+        "onChange": "electrics.values.airlift_RL_up = 1-(electrics.values.airlift_RL_up or 0)"
+    },
+    "airlift_RL_down": {
+        "order": 6,
+        "title": "Toggle Lower Rear Left",
+        "desc": "Toggles lowering the rear left suspension",
+        "onChange": "electrics.values.airlift_RL_down = 1-(electrics.values.airlift_RL_down or 0)"
+    },
+	    "airlift_FR_up": {
+        "order": 7,
+        "title": "Toggle Raise Rear Right",
+        "desc": "Toggles raising the rear right suspension",
+        "onChange": "electrics.values.airlift_RR_up = 1-(electrics.values.airlift_RR_up or 0)"
+    },
+    "airlift_FR_down": {
+        "order": 8,
+        "title": "Toggle Lower Rear Right",
+        "desc": "Toggles lowering the rear right suspension",
+        "onChange": "electrics.values.airlift_RR_down = 1-(electrics.values.airlift_RR_down or 0)"
+    },
+	 "airlift_F_up": {
+        "order": 9,
+        "title": "Toggle Raise Front",
+        "desc": "Toggles raising the front suspension",
+        "onChange": "electrics.values.airlift_F_up = 1-(electrics.values.airlift_F_up or 0)"
+    },
+	 "airlift_F_down": {
+        "order": 10,
+        "title": "Toggle Lower Rear",
+        "desc": "Toggles lowering the front suspension",
+       "onChange": "electrics.values.airlift_F_down = 1-(electrics.values.airlift_F_down or 0)"
+    },
+    "airlift_R_up": {
+        "order": 11,
+        "title": "Toggle Raise Rear",
+        "desc": "Toggles raising the rear suspension",
+        "onChange": "electrics.values.airlift_R_up = 1-(electrics.values.airlift_R_up or 0)"
+    },
+    "airlift_R_down": {
+        "order": 12,
+        "title": "Toggle Lower Rear",
+        "desc": "Toggles lowering the rear suspension",
+        "onChange": "electrics.values.airlift_R_down = 1-(electrics.values.airlift_R_down or 0)"
+    }
+}

@@ -1,0 +1,15 @@
+{
+"sdd_g82_radsupport": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Radiator Support Brace",
+        "value":250,
+    },
+    "slotType" : "sdd_g82_radsupport",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_radsupport", ["sdd_g82_body"]],
+		  ["sdd_g82_frontshit", ["sdd_g82_body"]],
+    ],
+},
+}

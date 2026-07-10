@@ -1,0 +1,98 @@
+{
+"sdd_g82_lip_F_c": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"PAKTECHZ Carbon Front Splitter",
+        "value":500,
+    },
+    "slotType" : "sdd_g82_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_lip_F_paktechz", ["sdd_g82_bumper_F"]],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"nodeWeight":0.5},
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"sdd_g82_bumper_F"},
+         {"collision":true},
+         {"selfCollision":true},
+
+         ["fb3rr", -0.73000, -2.04340, 0.21806],
+         ["fb3r", -0.40000, -2.18756, 0.21806],
+         ["fb3", 0.00000, -2.23867, 0.21806],
+         ["fb3l", 0.40000, -2.18756, 0.21806],
+         ["fb3ll", 0.73000, -2.04340, 0.21806],
+
+         ["fb6rr", -0.91497, -1.67288, 0.19993],
+         ["fb6ll", 0.91497, -1.67288, 0.19993],
+         {"group":""},
+    ],
+},
+"sdd_g82_lip_F_perf": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"M Performance Front Splitter",
+        "value":300,
+    },
+    "slotType" : "sdd_g82_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_lip_F_perf", ["sdd_g82_bumper_F"]],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"nodeWeight":0.5},
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"sdd_g82_bumper_F"},
+         {"collision":true},
+         {"selfCollision":true},
+
+         ["fb3rr", -0.73000, -2.01487, 0.19993],
+         ["fb3r", -0.40000, -2.15903, 0.19993],
+         ["fb3", 0.00000, -2.21014, 0.19993],
+         ["fb3l", 0.40000, -2.15903, 0.19993],
+         ["fb3ll", 0.73000, -2.01487, 0.19993],
+
+         ["fb6rr", -0.91497, -1.67288, 0.19993],
+         ["fb6ll", 0.91497, -1.67288, 0.19993],
+         {"group":""},
+    ],
+},
+"sdd_g82_lip_F_vorsteiner": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Vorsteiner Front Splitter",
+        "value":900,
+    },
+    "slotType" : "sdd_g82_lip_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_lip_F_vorsteiner", ["sdd_g82_bumper_F"]],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"nodeWeight":0.5},
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"sdd_g82_bumper_F"},
+         {"collision":true},
+         {"selfCollision":true},
+
+         ["fb3rr", -0.73000, -2.01487, 0.19993],
+         ["fb3r", -0.40000, -2.15903, 0.19993],
+         ["fb3", 0.00000, -2.21014, 0.19993],
+         ["fb3l", 0.40000, -2.15903, 0.19993],
+         ["fb3ll", 0.73000, -2.01487, 0.19993],
+
+         ["fb6rr", -0.91497, -1.67288, 0.19993],
+         ["fb6ll", 0.91497, -1.67288, 0.19993],
+         {"group":""},
+    ],
+},
+}

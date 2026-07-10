@@ -1,0 +1,33 @@
+{
+  "bindings":[
+    {
+      "action":"navBack",
+      "control":"modifier2 btn_b"
+    },
+    {
+      "action":"navDown",
+      "control":"modifier2 dpov"
+    },
+    {
+      "action":"navLeft",
+      "control":"modifier2 lpov"
+    },
+    {
+      "action":"navUp",
+      "control":"modifier2 upov"
+    },
+    {
+      "action":"navSelect",
+      "control":"modifier2 btn_a"
+    },
+    {
+      "action":"navRight",
+      "control":"modifier2 rpov"
+    }
+  ],
+  "devicetype":"xinput",
+  "guid":"xinput0",
+  "name":"XBox Controller 1",
+  "version":1,
+  "vidpid":"XIDevice"
+}

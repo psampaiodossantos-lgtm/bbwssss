@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Climate Control Display</title>
+    <style>
+        @font-face {
+            font-family: 'SF Pixelate';
+            src: url('SF Pixelate.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1080px;
+            height: 1080px;
+            position: relative;
+            overflow: hidden;
+            background: transparent;
+            font-family: Arial, sans-serif;
+        }
+
+        .radio-container {
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+
+        .radio-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('radio.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .fan-stage {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+
+        .fan-stage.active {
+            opacity: 1;
+        }
+
+        .fan-stage-1 { background-image: url('radio1.png'); }
+        .fan-stage-2 { background-image: url('radio2.png'); }
+        .fan-stage-3 { background-image: url('radio3.png'); }
+        .fan-stage-4 { background-image: url('radio4.png'); }
+        .fan-stage-5 { background-image: url('radio5.png'); }
+        .fan-stage-6 { background-image: url('radio6.png'); }
+        .fan-stage-7 { background-image: url('radio7.png'); }
+
+        .airflow-blowL1 { background-image: url('Radio_blowL_1.png'); }
+        .airflow-blowL2 { background-image: url('Radio_blowL_2.png'); }
+        .airflow-blowL3 { background-image: url('Radio_blowL_3.png'); }
+        .airflow-blowR1 { background-image: url('Radio_blowR_1.png'); }
+        .airflow-blowR2 { background-image: url('Radio_blowR_2.png'); }
+
+        /* Temperature displays - repositioned for square format */
+        .temp-display {
+            position: absolute;
+            font-family: 'SF Pixelate', monospace;
+            font-size: 110px;
+            color: #ffffff;
+            text-shadow: 0 0 8px #000000;
+            z-index: 1000;
+            font-weight: normal;
+            letter-spacing: 2px;
+        }
+
+        .temp-left {
+            left: 120px;
+            top: 48%;
+            transform: translateY(-50%);
+        }
+
+        .temp-right {
+            right: 120px;
+            top: 48%;
+            transform: translateY(-50%);
+        }
+
+        /* Status indicators */
+        .status-indicators {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: #00ff00;
+            font-size: 18px;
+            text-shadow: 0 0 5px #000;
+            display: none;
+        }
+
+        .indicator {
+            display: inline-block;
+            margin-left: 8px;
+            opacity: 0.3;
+            transition: opacity 0.2s ease;
+        }
+
+        .indicator.active {
+            opacity: 1;
+        }
+
+        .indicator.ac { color: #4444ff; }
+        .indicator.defrost { color: #ffff44; }
+        .indicator.recirculation { color: #44ff44; }
+        .indicator.seat { color: #ff8844; }
+
+        /* Debug info */
+        .debug-info {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            color: #ffffff;
+            font-size: 14px;
+            background: rgba(0,0,0,0.7);
+            padding: 8px 12px;
+            border-radius: 5px;
+            display: none;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="radio-container">
+        <div class="radio-background"></div>
+        
+        <div class="fan-stage fan-stage-1" id="fanStage1"></div>
+        <div class="fan-stage fan-stage-2" id="fanStage2"></div>
+        <div class="fan-stage fan-stage-3" id="fanStage3"></div>
+        <div class="fan-stage fan-stage-4" id="fanStage4"></div>
+        <div class="fan-stage fan-stage-5" id="fanStage5"></div>
+        <div class="fan-stage fan-stage-6" id="fanStage6"></div>
+        <div class="fan-stage fan-stage-7" id="fanStage7"></div>
+        
+        <div class="fan-stage airflow-blowL1" id="blowL1"></div>
+        <div class="fan-stage airflow-blowL2" id="blowL2"></div>
+        <div class="fan-stage airflow-blowL3" id="blowL3"></div>
+        <div class="fan-stage airflow-blowR1" id="blowR1"></div>
+        <div class="fan-stage airflow-blowR2" id="blowR2"></div>
+        
+        <div class="temp-display temp-left" id="tempLeft">20.0°</div>
+        <div class="temp-display temp-right" id="tempRight">20.0°</div>
+        
+        <div class="status-indicators" id="statusIndicators">
+            <span class="indicator ac" id="acIndicator">AC</span>
+            <span class="indicator defrost" id="defrostIndicator">DEF</span>
+            <span class="indicator recirculation" id="recircIndicator">REC</span>
+            <span class="indicator seat" id="seatIndicator">SEAT</span>
+        </div>
+        
+        <div class="debug-info" id="debugInfo">
+            Fan: <span id="fanLevel">0</span> | 
+            AC: <span id="acStatus">0</span> | 
+            Defrost: <span id="defrostStatus">0</span> | 
+            Recir: <span id="recirStatus">0</span><br>
+            Seat L: <span id="seatLStatus">0</span> | 
+            Seat R: <span id="seatRStatus">0</span> |
+            AirflowL: <span id="airflowLStatus">0</span> |
+            AirflowR: <span id="airflowRStatus">0</span><br>
+            InputL: <span id="airflowRawLStatus">0</span> |
+            InputR: <span id="airflowRawRStatus">0</span> |
+            TempL: <span id="tempLStatus">20.0</span>° |
+            TempR: <span id="tempRStatus">20.0</span>°
+        </div>
+    </div>
+
+    <script>
+        var currentFanLevel = 0;
+        var acActive = false;
+        var frontDefrostActive = false;
+        var rearDefrostActive = false;
+        var recirculationLevel = 0;
+        var seatHeaterL = 0;
+        var seatHeaterR = 0;
+        var debugMode = false;
+        var airflowModeLeft = [1, 2];
+        var airflowModeRight = [1, 2];
+        var airflowInputRawL = 0;
+        var airflowInputRawR = 0;
+        var tempLeft = 20.0;
+        var tempRight = 20.0;
+
+        function updateFromVehicle(data) {
+            if (!data) return;
+            currentFanLevel = data.fanLevel || 0;
+            acActive = (data.ac && data.ac > 0) || false;
+            frontDefrostActive = (data.frontDefrost && data.frontDefrost > 0) || false;
+            rearDefrostActive = (data.rearDefrost && data.rearDefrost > 0) || false;
+            recirculationLevel = data.recirculation || 0;
+            seatHeaterL = data.seatHeaterL || 0;
+            seatHeaterR = data.seatHeaterR || 0;
+            airflowModeLeft = data.airflowModeLeft || [1, 2];
+            airflowModeRight = data.airflowModeRight || [1, 2];
+            airflowInputRawL = data.airflowInputRawL || 0;
+            airflowInputRawR = data.airflowInputRawR || 0;
+            tempLeft = data.tempLeft || 20.0;
+            tempRight = data.tempRight || 20.0;
+            updateDisplay();
+        }
+
+        function updateData(data) {
+            updateFromVehicle(data);
+        }
+
+        function updateDisplay() {
+            updateFanDisplay();
+            updateAirflowDisplay();
+            updateTemperatureDisplay();
+            updateIndicators();
+            updateDebugInfo();
+        }
+
+        function updateFanDisplay() {
+            // Hide all fan stages first
+            for (let i = 1; i <= 7; i++) {
+                const element = document.getElementById(`fanStage${i}`);
+                if (element) {
+                    element.classList.remove('active');
+                }
+            }
+            
+            // Show ONLY the current fan level (not cumulative)
+            if (currentFanLevel > 0 && currentFanLevel <= 7) {
+                const element = document.getElementById(`fanStage${currentFanLevel}`);
+                if (element) {
+                    element.classList.add('active');
+                }
+            }
+        }
+
+        function updateAirflowDisplay() {
+            const airflowIds = ['blowL1', 'blowL2', 'blowL3', 'blowR1', 'blowR2'];
+            airflowIds.forEach(id => {
+                const element = document.getElementById(id);
+                if (element) {
+                    element.classList.remove('active');
+                }
+            });
+            
+            if (Array.isArray(airflowModeLeft)) {
+                airflowModeLeft.forEach(mode => {
+                    if (mode >= 1 && mode <= 3) {
+                        const element = document.getElementById(`blowL${mode}`);
+                        if (element) element.classList.add('active');
+                    }
+                });
+            }
+            
+            if (Array.isArray(airflowModeRight)) {
+                airflowModeRight.forEach(mode => {
+                    if (mode >= 1 && mode <= 2) {
+                        const element = document.getElementById(`blowR${mode}`);
+                        if (element) element.classList.add('active');
+                    }
+                });
+            }
+        }
+
+        function updateTemperatureDisplay() {
+            const tempLeftElement = document.getElementById('tempLeft');
+            const tempRightElement = document.getElementById('tempRight');
+            
+            if (tempLeftElement) {
+                tempLeftElement.textContent = tempLeft.toFixed(1) + '°';
+            }
+            
+            if (tempRightElement) {
+                tempRightElement.textContent = tempRight.toFixed(1) + '°';
+            }
+        }
+
+        function updateIndicators() {
+            const acIndicator = document.getElementById('acIndicator');
+            const defrostIndicator = document.getElementById('defrostIndicator');
+            const recircIndicator = document.getElementById('recircIndicator');
+            const seatIndicator = document.getElementById('seatIndicator');
+            
+            if (acIndicator) {
+                acIndicator.classList.toggle('active', acActive);
+            }
+            if (defrostIndicator) {
+                defrostIndicator.classList.toggle('active', frontDefrostActive || rearDefrostActive);
+            }
+            if (recircIndicator) {
+                recircIndicator.classList.toggle('active', recirculationLevel > 0);
+            }
+            if (seatIndicator) {
+                seatIndicator.classList.toggle('active', seatHeaterL > 0 || seatHeaterR > 0);
+            }
+        }
+
+        function updateDebugInfo() {
+            if (debugMode) {
+                const fanLevel = document.getElementById('fanLevel');
+                const acStatus = document.getElementById('acStatus');
+                const defrostStatus = document.getElementById('defrostStatus');
+                const recirStatus = document.getElementById('recirStatus');
+                const seatLStatus = document.getElementById('seatLStatus');
+                const seatRStatus = document.getElementById('seatRStatus');
+                const airflowLStatus = document.getElementById('airflowLStatus');
+                const airflowRStatus = document.getElementById('airflowRStatus');
+                const airflowRawLStatus = document.getElementById('airflowRawLStatus');
+                const airflowRawRStatus = document.getElementById('airflowRawRStatus');
+                const tempLStatus = document.getElementById('tempLStatus');
+                const tempRStatus = document.getElementById('tempRStatus');
+                
+                if (fanLevel) fanLevel.textContent = currentFanLevel;
+                if (acStatus) acStatus.textContent = acActive ? '1' : '0';
+                if (defrostStatus) defrostStatus.textContent = (frontDefrostActive || rearDefrostActive) ? '1' : '0';
+                if (recirStatus) recirStatus.textContent = recirculationLevel;
+                if (seatLStatus) seatLStatus.textContent = seatHeaterL;
+                if (seatRStatus) seatRStatus.textContent = seatHeaterR;
+                if (airflowLStatus) airflowLStatus.textContent = Array.isArray(airflowModeLeft) ? airflowModeLeft.join('+') : airflowModeLeft;
+                if (airflowRStatus) airflowRStatus.textContent = Array.isArray(airflowModeRight) ? airflowModeRight.join('+') : airflowModeRight;
+                if (airflowRawLStatus) airflowRawLStatus.textContent = airflowInputRawL;
+                if (airflowRawRStatus) airflowRawRStatus.textContent = airflowInputRawR;
+                if (tempLStatus) tempLStatus.textContent = tempLeft.toFixed(1);
+                if (tempRStatus) tempRStatus.textContent = tempRight.toFixed(1);
+                
+                const debugInfo = document.getElementById('debugInfo');
+                if (debugInfo) debugInfo.style.display = 'block';
+            } else {
+                const debugInfo = document.getElementById('debugInfo');
+                if (debugInfo) debugInfo.style.display = 'none';
+            }
+        }
+
+        function toggleDebugMode() {
+            debugMode = !debugMode;
+            updateDebugInfo();
+        }
+
+        function toggleStatusIndicators() {
+            const indicators = document.getElementById('statusIndicators');
+            if (indicators) {
+                indicators.style.display = indicators.style.display === 'none' ? 'block' : 'none';
+            }
+        }
+
+        function testFanLevel(level) {
+            var testData = {};
+            for (let i = 1; i <= 7; i++) {
+                testData['blower_' + i] = (i <= level) ? 1 : 0;
+            }
+            testData.fanLevel = level;
+            updateFromVehicle(testData);
+        }
+
+        function testAirflowModes(leftModes, rightModes) {
+            updateFromVehicle({
+                fanLevel: currentFanLevel,
+                airflowModeLeft: leftModes,
+                airflowModeRight: rightModes,
+                tempLeft: tempLeft,
+                tempRight: tempRight
+            });
+        }
+
+        function testTemperatures(leftTemp, rightTemp) {
+            updateFromVehicle({
+                fanLevel: currentFanLevel,
+                airflowModeLeft: airflowModeLeft,
+                airflowModeRight: airflowModeRight,
+                tempLeft: leftTemp,
+                tempRight: rightTemp
+            });
+        }
+
+        function testDefaultAirflow() {
+            testAirflowModes([1, 2], [1, 2]);
+        }
+
+        function testTemperatureRange() {
+            console.log('Testing temperature range 16° to 28°...');
+            setTimeout(() => testTemperatures(16.0, 28.0), 0);
+            setTimeout(() => testTemperatures(22.5, 18.5), 1500);
+            setTimeout(() => testTemperatures(20.0, 20.0), 3000);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            updateDisplay();
+            console.log('Climate control display initialized (1080x1080)');
+            console.log('Temperature displays positioned at left and right sides');
+        });
+    </script>
+</body>
+</html>

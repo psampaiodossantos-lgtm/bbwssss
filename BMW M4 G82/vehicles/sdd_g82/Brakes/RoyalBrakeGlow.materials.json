@@ -1,0 +1,150 @@
+{
+  "sdd_g82_brakedisc_FL": {
+    "name": "sdd_g82_brakedisc_FL",
+    "mapTo": "sdd_g82_brakedisc_FL",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_b.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveMap": "@royalrenderings_brakeglow_mod_fl",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_m.data.png",
+        "normalMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_nm.normal.png",
+        "roughnessMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_r.data.png"
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_brakedisc_FR": {
+    "name": "sdd_g82_brakedisc_FR",
+    "mapTo": "sdd_g82_brakedisc_FR",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_b.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveMap": "@royalrenderings_brakeglow_mod_fr",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_m.data.png",
+        "normalMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_nm.normal.png",
+        "roughnessMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_r.data.png"
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_brakedisc_RL": {
+    "name": "sdd_g82_brakedisc_RL",
+    "mapTo": "sdd_g82_brakedisc_RL",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_b.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveMap": "@royalrenderings_brakeglow_mod_rl",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_m.data.png",
+        "normalMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_nm.normal.png",
+        "roughnessMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_r.data.png"
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_brakedisc_RR": {
+    "name": "sdd_g82_brakedisc_RR",
+    "mapTo": "sdd_g82_brakedisc_RR",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_b.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveMap": "@royalrenderings_brakeglow_mod_rr",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_m.data.png",
+        "normalMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_nm.normal.png",
+        "roughnessMap": "/vehicles/common/etk/etk_brakedisc_carbon_ttsport_r.data.png"
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "translucentBlendOp": "None",
+    "version": 1.5
+  }
+}

@@ -1,0 +1,583 @@
+{
+    "fileversion": 2,
+    "actions": {
+        "hoodCatchSmart": {
+            "order": 10.1,
+            "onDown": "controller.getControllerSafe('hoodCatchCoupler').toggleGroupConditional({{'hoodLatchCoupler','attached','vehicle.advancedCouplerControl.releaseHoodFirstInterior'}})",
+            "title": "Smart Hood Catch",
+            "desc": "Electric-controlled hood release"
+        },
+        "trunkLatch2": {
+            "order": 10.1,
+             "onUp":"if electrics.values.door_is_locked ~= 1 then controller.getControllerSafe('trunkCoupler').toggleGroup() end",
+            "title": "Trunk Latch",
+            "desc": "Opens Trunk"
+        },
+		
+		    "start": {
+            "order": 10.1,
+            "onDown"  :"electrics.toggleIgnitionLevelOnDown()",
+			"onUp"  :"electrics.toggleIgnitionLevelOnUp()",
+            "title": "Toggle Ignition",
+            "desc": "Toggle Ignition"
+        },
+        
+        "doorglass_R_down": {
+            "order": 10.1,
+            "onDown": "electrics.values.sdd_s650_glass_R_up = 1-(electrics.values.sdd_s650_glass_R_up or 0)",
+            "title": "Right Window Down",
+            "desc": "Right Window Down"
+        },
+        "doorglass_R_up": {
+            "order": 10.1,
+            "onDown": "electrics.values.sdd_s650_glass_R_down = 1-(electrics.values.sdd_s650_glass_R_down or 0)",
+            "title": "Right Window Up",
+            "desc": "Right Window Up"
+        },
+        
+        "doorglass_L_down": {
+            "order": 10.1,
+            "onDown": "electrics.values.sdd_s650_glass_L_up = 1-(electrics.values.sdd_s650_glass_L_up or 0)",
+            "title": "Left Window Down",
+            "desc": "Left Window Down"
+        },
+        "doorglass_L_up": {
+            "order": 10.1,
+            "onDown": "electrics.values.sdd_s650_glass_L_down = 1-(electrics.values.sdd_s650_glass_L_down or 0)",
+            "title": "Left Window Up",
+            "desc": "Left Window Up"
+        },
+		
+		 "gloveBox": {
+            "order": 10.1,
+          "onDown": "electrics.values.gloveBox_trigger = 1", 
+			"onUp": "electrics.values.gloveBox_trigger = 0",
+            "title": "Open/Close Glove Box",
+            "desc": "Open/Close Glove Box"
+        },
+        
+        "autoOff": {
+            "order": 10.1,
+            "onDown": "electrics.values.sdd_s650_glass_L_down = 1-(electrics.values.sdd_s650_glass_L_down or 0)",
+            "title": "Auto Engine Off",
+            "desc": "Auto Engine Off"
+        },
+		   "driveMode": {
+            "order": 10.1,
+         "onDown"  :"if controller.getController('driveModes') then controller.getController('driveModes').nextDriveMode() else controller.getControllerSafe('esc').nextESCMode() end", "title": "ui.inputActions.vehicle.nextESCMode.title", "desc": "ui.inputActions.vehicle.nextESCMode.description" ,
+            "title": "Next Drive Mode",
+            "desc": "Next Drive Mode"
+        },
+		"driveModeBack": {
+            "order": 10.1,
+        "onDown"  :"if controller.getController('driveModes') then controller.getController('driveModes').previousDriveMode() else controller.getControllerSafe('esc').previousESCMode() end", "title": "ui.inputActions.vehicle.previousESCMode.title", "desc": "ui.inputActions.vehicle.previousESCMode.description" ,
+            "title": "Previous Drive Mode",
+            "desc": "Previous Drive Mode"
+        },
+        "hazardButton": {
+            "order": 10.1,
+            "onDown": "electrics.toggle_warn_signal()",
+            "title": "Toggle Hazards",
+            "desc": "Toggle Hazards"
+        },
+        "windshieldHeatMax": {
+            "order": 10.1,
+            "onDown": "electrics.values.sdd_s650_glass_L_down = 1-(electrics.values.sdd_s650_glass_L_down or 0)",
+            "title": "Windshield Heat Max",
+            "desc": "Windshield Heat Max"
+        },
+        
+        "toggleIgnition": {
+            "order": 10.1,
+            "onDown": "controller.getControllerSafe('dashboardProps').onToggleIgnition(); electrics.toggleIgnitionLevelOnDown()",
+            "onUp": "electrics.toggleIgnitionLevelOnUp()",
+            "title": "Toggle Ignition",
+            "desc": "Toggle Ignition"
+        },
+        
+        "volumeControl_up": {
+            "order": 10.1,
+              "onDown": "electrics.values.volumeControl_up = 1",
+            "onUp": "electrics.values.volumeControl_up = 0",
+            "title": "Radio Volume Up",
+            "desc": "Radio Volume Up"
+        },
+		  "volumeControl_down": {
+            "order": 10.1,
+              "onDown": "electrics.values.volumeControl_down = 1",
+            "onUp": "electrics.values.volumeControl_down = 0",
+            "title": "Radio Volume Down",
+            "desc": "Radio Volume Down"
+        },
+        
+        "toggleHeadlights": {
+            "order": 10.1,
+            "onDown": "controller.getControllerSafe('dashboardProps').onToggleHeadlights()",
+            "title": "Toggle Headlights",
+            "desc": "Cycle through headlight modes"
+        },
+        
+        "hoodRelease": {
+            "order": 10.2,
+            "onDown": "controller.getControllerSafe('hoodLatchCoupler').toggleGroup()",
+            "title": "Hood Release",
+            "desc": "Interior hood release"
+        },
+
+        "steeringColumn_up": {
+            "order": 10.5,
+            "onDown": "electrics.values.steeringcolumn_up = 1",
+            "onUp": "electrics.values.steeringcolumn_up = 0",
+            "title": "Steering Column Up",
+            "desc": "Raise steering column position"
+        },
+        "steeringColumn_down": {
+            "order": 10.6,
+            "onDown": "electrics.values.steeringcolumn_down = 1",
+            "onUp": "electrics.values.steeringcolumn_down = 0",
+            "title": "Steering Column Down",
+            "desc": "Lower steering column position"
+        },
+		
+		"lampL": {
+			"order": 16.1,
+			"onDown": "electrics.values.lampL_trigger = 1",
+			"onUp": "electrics.values.lampL_trigger = 0",
+			"title": "Toggle Left Lamp",
+			"desc": "Toggle left interior lamp"
+		},
+		"lampR": {
+			"order": 16.2,
+			"onDown": "electrics.values.lampR_trigger = 1",
+			"onUp": "electrics.values.lampR_trigger = 0",
+			"title": "Toggle Right Lamp",
+			"desc": "Toggle right interior lamp"
+		},
+		"lampM": {
+			"order": 16.3,
+			"onDown": "electrics.values.lampM_trigger = 1",
+			"onUp": "electrics.values.lampM_trigger = 0",
+			"title": "Toggle Both Lamps",
+			"desc": "Toggle both interior lamps"
+		},
+		
+		"doorGlass_R_up": {
+           "order": 10.5,
+           "onDown": "electrics.values.doorGlass_R_up = 1",
+           "onUp": "electrics.values.doorGlass_R_up = 0",
+           "title": "Right Door Glass Up",
+           "desc": "Right Door Glass Up"
+        },
+        "doorGlass_R_down": {
+            "order": 10.6,
+            "onDown": "electrics.values.doorGlass_R_down = 1",
+            "onUp": "electrics.values.doorGlass_R_down = 0",
+            "title": "Right Door Glass Down",
+            "desc": "Right Door Glass Down"
+        },
+		
+		 "doorGlass_L_up": {
+            "order": 10.5,
+            "onDown": "electrics.values.doorGlass_L_up = 1",
+            "onUp": "electrics.values.doorGlass_L_up = 0",
+            "title": "Left Door Glass Up",
+            "desc": "Left Door Glass Up"
+        },
+        "doorGlass_L_down": {
+            "order": 10.6,
+            "onDown": "electrics.values.doorGlass_L_down = 1",
+            "onUp": "electrics.values.doorGlass_L_down = 0",
+            "title": "Left Door Glass Down",
+            "desc": "Left Door Glass Down"
+        },
+		
+		"consoleFold": {
+    "order": 14.1,
+    "onDown": "electrics.values.console_trigger = 1",
+    "onUp": "electrics.values.console_trigger = 0",
+    "title": "Open/Close Center Console",
+    "desc": "Open/Close Center Console"
+},
+		
+		        
+        "subGain_up": {
+            "order": 10.1,
+              "onDown": "electrics.values.subGain_up = 1",
+            "onUp": "electrics.values.subGain_up = 0",
+            "title": "Subwoofer Gain Up",
+            "desc": "Subwoofer Gain Up"
+        },
+		  "subGain_down": {
+            "order": 10.1,
+              "onDown": "electrics.values.subGain_down = 1",
+            "onUp": "electrics.values.subGain_down = 0",
+            "title": "Subwoofer Gain Down",
+            "desc": "Subwoofer Gain Down"
+        },
+		  "door_toggle_lock": {
+            "order": 10.1,
+            "onUp": "controller.getControllerSafe('doorLocking').toggleLock()",
+            "title": "Toggle Locking System",
+            "desc": "Toggle Locking System"
+        },
+        "doorLatch_FR": {
+            "order": 10.1,
+            "onUp":"if electrics.values.door_is_locked ~= 1 then controller.getControllerSafe('door_FR_coupler').toggleGroup() end",
+            "title": "Right Door Latch",
+            "desc": "Open/close right door (only works when unlocked)"
+        },
+        "doorLatch_FL": {
+            "order": 10.1,
+           "onUp":"if electrics.values.door_is_locked ~= 1 then controller.getControllerSafe('door_FL_coupler').toggleGroup() end",
+            "title": "Left Door Latch",
+            "desc": "Open/close left door (only works when unlocked)"
+        },     
+		"doorLatch_RR": {
+            "order": 10.1,
+            "onUp":"if electrics.values.door_is_locked ~= 1 then controller.getControllerSafe('door_RR_coupler').toggleGroup() end",
+            "title": "Rear Right Door Latch",
+            "desc": "Open/close rear right door (only works when unlocked)"
+        },
+        "doorLatch_RL": {
+            "order": 10.1,
+           "onUp":"if electrics.values.door_is_locked ~= 1 then controller.getControllerSafe('door_RL_coupler').toggleGroup() end",
+            "title": "Rear Left Door Latch",
+            "desc": "Open/close rear left door (only works when unlocked)"
+        },
+		    "doorHandle_R": {
+            "order": 10.1,
+            "onChange":"electrics.values.doorHandle_R = 1-(electrics.values.doorHandle_R or 0)",
+            "title": "Right Door Handle",
+            "desc": "Right Door Handle"
+        },
+		  "doorHandle_L": {
+            "order": 10.1,
+            "onChange":"electrics.values.doorHandle_L = 1-(electrics.values.doorHandle_L or 0)",
+            "title": "Left Door Handle",
+            "desc": "Left Door Handle"
+        },
+        
+        "tempLKnob_up": {
+            "order": 15.1,
+            "onDown": "electrics.values.temp_L_up = 1",
+            "onUp": "electrics.values.temp_L_up = 0",
+            "title": "Left Temperature Up",
+            "desc": "Increase driver side temperature"
+        },
+        "tempRKnob_up": {
+            "order": 15.2,
+            "onDown": "electrics.values.temp_R_up = 1",
+            "onUp": "electrics.values.temp_R_up = 0",
+            "title": "Right Temperature Up",
+            "desc": "Increase passenger side temperature"
+        },
+        "tempLKnob_down": {
+            "order": 15.1,
+            "onDown": "electrics.values.temp_L_down = 1",
+            "onUp": "electrics.values.temp_L_down = 0",
+            "title": "Left Temperature Down",
+            "desc": "Decrease driver side temperature"
+        },
+        "tempRKnob_down": {
+            "order": 15.2,
+            "onDown": "electrics.values.temp_R_down = 1",
+            "onUp": "electrics.values.temp_R_down = 0",
+            "title": "Right Temperature Down",
+            "desc": "Decrease passenger side temperature"
+        },
+        "fanOnButton": {
+            "order": 15.3,
+            "onDown": "electrics.values.blower_up = 1",
+            "onUp": "electrics.values.blower_up = 0",
+            "title": "Fan Speed Up",
+            "desc": "Increase fan speed"
+        },
+        "fanOffButton": {
+            "order": 15.4,
+            "onDown": "electrics.values.blower_down = 1",
+            "onUp": "electrics.values.blower_down = 0",
+            "title": "Fan Speed Down",
+            "desc": "Decrease fan speed"
+        },
+        "blowPatternLButton": {
+            "order": 15.5,
+            "onDown": "electrics.values.airflow_input_L = 1",
+            "onUp": "electrics.values.airflow_input_L = 0",
+            "title": "Airflow Mode",
+            "desc": "Change airflow direction"
+        },
+        "blowPatternRButton": {
+            "order": 15.6,
+            "onDown": "electrics.values.airflow_input_R = 1",
+            "onUp": "electrics.values.airflow_input_R = 0",
+            "title": "Airflow Mode",
+            "desc": "Change airflow direction"
+        },
+        "airButton": {
+            "order": 15.7,
+            "onDown": "electrics.values.recirculation_input = 1",
+            "onUp": "electrics.values.recirculation_input = 0",
+            "title": "Air Recirculation",
+            "desc": "Toggle air recirculation"
+        },
+        "acButton": {
+            "order": 15.8,
+            "onDown": "electrics.values.ac_input = 1",
+            "onUp": "electrics.values.ac_input = 0",
+            "title": "Air Conditioning",
+            "desc": "Toggle A/C compressor"
+        },
+        "cdButton": {
+            "order": 15.8,
+            "onDown": "electrics.values.cd_input = 1",
+            "onUp": "electrics.values.cd_input = 0",
+            "title": "CD Eject",
+            "desc": "Toggle CD Eject"
+        },
+        "frontDefrostButton": {
+            "order": 15.9,
+            "onDown": "electrics.values.front_defrost_input = 1",
+            "onUp": "electrics.values.front_defrost_input = 0",
+            "title": "Front Defrost",
+            "desc": "Toggle front windshield defrost"
+        },
+        "backDefrostButton": {
+            "order": 15.10,
+            "onDown": "electrics.values.rear_defrost_input = 1",
+            "onUp": "electrics.values.rear_defrost_input = 0",
+            "title": "Rear Defrost",
+            "desc": "Toggle rear window defrost"
+        },
+        "heatedSeatLButton": {
+            "order": 15.11,
+            "onDown": "electrics.values.seat_heater_L_input = 1",
+            "onUp": "electrics.values.seat_heater_L_input = 0",
+            "title": "Left Heated Seat",
+            "desc": "Cycle left seat heating (Off/1/2/3)"
+        },
+        "heatedSeatRButton": {
+            "order": 15.12,
+            "onDown": "electrics.values.seat_heater_R_input = 1",
+            "onUp": "electrics.values.seat_heater_R_input = 0",
+            "title": "Right Heated Seat",
+            "desc": "Cycle right seat heating (Off/1/2/3)"
+        },
+		
+		"seatfoldRR": {
+            "order": 11.1,
+            "onDown": "electrics.values.seatfoldRR_trigger = 1",
+           "onUp": "electrics.values.seatfoldRR_trigger = 0",
+            "title": "Fold Rear Right Seat",
+            "desc": "Fold Rear Right Seat"
+        },
+		"seatfoldRL": {
+            "order": 11.1,
+            "onDown": "electrics.values.seatfoldRL_trigger = 1",
+           "onUp": "electrics.values.seatfoldRL_trigger = 0",
+            "title": "Fold Rear Left Seat",
+            "desc": "Fold Rear Left Seat"
+        },
+        
+        "seat_L_slide_forward": {
+            "order": 11.1,
+            "onDown": "electrics.values.seat_L_slide_reverse = 1",
+            "onUp": "electrics.values.seat_L_slide_reverse = 0",
+            "title": "Seat Slide Forward",
+            "desc": "Move seat forward"
+        },
+        "seat_L_slide_reverse": {
+            "order": 11.2,
+            "onDown": "electrics.values.seat_L_slide_forward = 1",
+            "onUp": "electrics.values.seat_L_slide_forward = 0",
+            "title": "Seat Slide Backward",
+            "desc": "Move seat backward"
+        },
+        "seat_L_height_raise": {
+            "order": 11.3,
+            "onDown": "electrics.values.seat_L_height_raise = 1",
+            "onUp": "electrics.values.seat_L_height_raise = 0",
+            "title": "Seat Height Up",
+            "desc": "Raise seat height"
+        },
+        "seat_L_height_lower": {
+            "order": 11.4,
+            "onDown": "electrics.values.seat_L_height_lower = 1",
+            "onUp": "electrics.values.seat_L_height_lower = 0",
+            "title": "Seat Height Down",
+            "desc": "Lower seat height"
+        },
+        "seat_L_fold_more": {
+            "order": 11.5,
+            "onDown": "electrics.values.seat_L_fold_more = 1",
+            "onUp": "electrics.values.seat_L_fold_more = 0",
+            "title": "Seat Backrest Back",
+            "desc": "Recline seat backrest"
+        },
+        "seat_L_fold_less": {
+            "order": 11.6,
+            "onDown": "electrics.values.seat_L_fold_less = 1",
+            "onUp": "electrics.values.seat_L_fold_less = 0",
+            "title": "Seat Backrest Forward",
+            "desc": "Move seat backrest forward"
+        },
+        "seat_R_slide_forward": {
+            "order": 12.1,
+            "onDown": "electrics.values.seat_R_slide_reverse = 1",
+            "onUp": "electrics.values.seat_R_slide_reverse = 0",
+            "title": "Right Seat Slide Forward",
+            "desc": "Move right seat forward"
+        },
+        "seat_R_slide_reverse": {
+            "order": 12.2,
+            "onDown": "electrics.values.seat_R_slide_forward = 1",
+            "onUp": "electrics.values.seat_R_slide_forward = 0",
+            "title": "Right Seat Slide Backward",
+            "desc": "Move right seat backward"
+        },
+        "seat_R_height_raise": {
+            "order": 12.3,
+            "onDown": "electrics.values.seat_R_height_raise = 1",
+            "onUp": "electrics.values.seat_R_height_raise = 0",
+            "title": "Right Seat Height Up",
+            "desc": "Raise right seat height"
+        },
+        "seat_R_height_lower": {
+            "order": 12.4,
+            "onDown": "electrics.values.seat_R_height_lower = 1",
+            "onUp": "electrics.values.seat_R_height_lower = 0",
+            "title": "Right Seat Height Down",
+            "desc": "Lower right seat height"
+        },
+        "seat_R_fold_more": {
+            "order": 12.5,
+            "onDown": "electrics.values.seat_R_fold_more = 1",
+            "onUp": "electrics.values.seat_R_fold_more = 0",
+            "title": "Right Seat Backrest Back",
+            "desc": "Recline right seat backrest"
+        },
+        "seat_R_fold_less": {
+            "order": 12.6,
+            "onDown": "electrics.values.seat_R_fold_less = 1",
+            "onUp": "electrics.values.seat_R_fold_less = 0",
+            "title": "Right Seat Backrest Forward",
+            "desc": "Move right seat backrest forward"
+        },
+        "navLeft": {
+            "order": 12.6,
+            "onDown": "electrics.values.menuNavLeft = 1",
+            "onUp": "electrics.values.menuNavLeft = 0",
+            "title": "Navigate Left",
+            "desc": "Move selection left"
+        },
+        "navRight": {
+            "order": 12.7,
+            "onDown": "electrics.values.menuNavRight = 1",
+            "onUp": "electrics.values.menuNavRight = 0",
+            "title": "Navigate Right",
+            "desc": "Move selection right"
+        },
+        "navUp": {
+            "order": 12.8,
+            "onDown": "electrics.values.menuNavUp = 1",
+            "onUp": "electrics.values.menuNavUp = 0",
+            "title": "Navigate Up",
+            "desc": "Move selection up"
+        },
+        "navDown": {
+            "order": 12.9,
+            "onDown": "electrics.values.menuNavDown = 1",
+            "onUp": "electrics.values.menuNavDown = 0",
+            "title": "Navigate Down",
+            "desc": "Move selection down"
+        },
+        "navSelect": {
+            "order": 13.0,
+            "onDown": "electrics.values.menuSelect = 1",
+            "onUp": "electrics.values.menuSelect = 0",
+            "title": "Select",
+            "desc": "Select current item"
+        },
+        "navBack": {
+            "order": 13.1,
+            "onDown": "electrics.values.menuBack = 1",
+            "onUp": "electrics.values.menuBack = 0",
+            "title": "Back",
+            "desc": "Go Back"
+        },
+        "navHome": {
+            "order": 13.2,
+            "onDown": "electrics.values.menuHome = 1",
+            "onUp": "electrics.values.menuHome = 0",
+            "title": "Home",
+            "desc": "Go to homepage"
+        },
+        "visorRFold": {
+            "order": 14.1,
+            "onDown": "electrics.values.visorR_input = 1",
+            "onUp": "electrics.values.visorR_input = 0",
+            "title": "Toggle Right Sun Visor",
+            "desc": "Toggle right sun visor up/down"
+        },
+        "visorLFold": {
+            "order": 14.2,
+            "onDown": "electrics.values.visorL_input = 1",
+            "onUp": "electrics.values.visorL_input = 0",
+            "title": "Toggle Left Sun Visor",
+            "desc": "Toggle left sun visor up/down"
+        },
+		   "nextSong": {
+            "order": 13.0,
+            "onDown": "electrics.values.nextSong = 1",
+            "onUp": "electrics.values.nextSong = 0",
+            "title": "Next Song",
+            "desc": "Skip To Next Song"
+        },
+			"previousSong": {
+            "order": 13.0,
+            "onDown": "electrics.values.previousSong = 1",
+            "onUp": "electrics.values.previousSong = 0",
+            "title": "Previous Song",
+            "desc": "Skip To Previous Song"
+        },
+		 "wiperControl": {
+			"order": 10.7,
+			"onDown": "electrics.values.wiperControl = 1",
+			"onUp": "electrics.values.wiperControl = 0",
+			"title": "Wiper Control",
+			"desc": "Cycle through wiper speeds (Off/Low/Medium/Fast)"
+		},
+			"phoneApp": {
+            "order": 13.0,
+            "onDown": "electrics.values.phoneApp = 1",
+            "onUp": "electrics.values.phoneApp = 0",
+            "title": "Open Phone App",
+            "desc": "Open Phone App"
+        },
+//sunroof
+	"sunroof_close": {
+            "order": 13.0,
+           "onDown": "controller.getController('sunRoofController').requestClose()",
+            "title": "Close Sunroof",
+            "desc": "Close Sunroof"
+        },
+		"sunroof_tilt": {
+            "order": 13.0,
+      "onDown": "controller.getController('sunRoofController').requestTilt()",
+            "title": "Tilt Sunroof",
+            "desc": "Tilt Sunroof"
+        },
+			"sunroof_open": {
+            "order": 13.0,
+      "onDown": "controller.getController('sunRoofController').requestOpen()",
+            "title": "Open Sunroof",
+            "desc": "Open Sunroof"
+        },
+		"sunroof_cover": {
+            "order": 13.0,
+     "onDown": "controller.getController('sunRoofController').requestCover()",
+            "title": "Toggle Sunshade",
+            "desc": "Toggle Sunshade"
+        },
+
+    }
+}

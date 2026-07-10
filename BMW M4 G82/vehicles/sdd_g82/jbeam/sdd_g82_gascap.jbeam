@@ -1,0 +1,22 @@
+{
+"sdd_g82_gascap": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Gas Cap",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_gascap",
+   "props": [
+    ["func", "mesh", "idRef:", "idX:", "idY:", "baseRotation", "rotation", "translation", "min", "max", "offset", "multiplier"],
+    ["gascap", "sdd_g82_gaslid", "q3r", "p6r", "q4r", {"x":96.192, "y":-3.449, "z":78.970}, {"x":0, "y":0, "z":70}, {"x":0, "y":0, "z":0}, 0, 1, 0, 1, {"Electric":true, "InputLink": "gascap"}]
+],
+"triggers": [
+    ["id", "label", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+    ["gascap", "Open/Close Gas Cap", "q3r", "p6r", "q4r", "box", {"x":0.04, "y":0.04, "z":0.04}, {"x":-70, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.0, "y":0.0, "z":0.0}]
+],
+"triggerEventLinks": [
+    ["triggerId:triggers", "action", "targetEventId:events"],
+    ["gascap", "action0", "gascapfold"]
+],
+},
+}

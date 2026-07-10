@@ -1,0 +1,441 @@
+{
+"bp_s58sauce_ecu": {
+        "information":{
+            "authors":"Nic",
+            "name":"S58 ECU",
+            "value":3600,
+        },
+        "slotType" : "bp_s58sauce_ecu",
+        "slots": [
+            ["type", "default", "description"],
+            ["s58_Turbo_Style", "s58_Turbo_Style_tts", "Turbo Style", {"coreSlot":true}],
+            ["s58_Fuel", "s58_Fuel_g", "Fuel Type", {"coreSlot":true}],
+            ["s58_Burple", "s58_Burple_off", "Fuel Type", {"coreSlot":true}],
+            ["s58_Burple", "s58_Burple_off", "Burple Aggressiveness", {"coreSlot":true}],
+            ["s58_maxcool", "s58_maxcool", "Turbo Cooling Control"],
+        ],
+        "variables": [
+            ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
+            ["$sustainedAfterFireTime", "range", "s", "Engine", 0.25, 0.10, 3.5, "Exhaust Burple Duration", "How Long The Burples Are Activated For After Dropping Engine Load"],
+        ],
+        "controller": [
+            ["fileName"],
+            ["twoStepLaunch", {"rpmLimit":3500}],
+    ],
+        "mainEngine":{
+            "revLimiterRPM":7500,
+            "revLimiterType":"timeBased",
+            "revLimiterCutTime":"0.0001",
+            "energyStorage": ["fuelTank", "mainTank"],
+            "requiredEnergyType":"gasoline", 
+            //exhaust
+            "instantAfterFireSound": "event:>Vehicle>Afterfire>i6_01>single",
+            "sustainedAfterFireSound": "event:>Vehicle>Afterfire>v12_01>multi",
+            "particulates":0.02,
+            "afterFireAudibleThresholdInstant": 500000,
+            "instantAfterFireCoef": 0.75,
+            "instantAfterFireVolumeCoef": 5.9,
+            "afterFireAudibleThresholdShift": 1500,
+            "afterFireAudibleThresholdSustained": 40000,
+            "intakeMuffling": 0,
+        },
+        "turbocharger": {
+            "wastegateStart":"$wastegateStart",
+        },
+        "vehicleController": {
+            "revMatchThrottle":0.75,
+        },
+        "flexbodies": [
+            ["mesh", "[group]:", "nonFlexMaterials"],
+            ["EMS", ["etk800_body"]],
+        ],
+},
+"s58_Turbo_Style_tts": {
+        "information":{
+            "authors":"Nic",
+            "name":"Stock",
+            "value":3600,
+        },
+        "slotType" : "s58_Turbo_Style"
+        "slots": [
+            ["type", "default", "description"],
+            ["s58_tune_stage", "s58_tune_stage_0", "Engine Tune Stage", {"coreSlot":true}],
+            ["s58_bbg_tts", "s58_nobbg_tts", "Boost By Gear", {"coreSlot":true}],
+			  ["sdd_g82_downpipes","sdd_g82_downpipes", "Downpipe"],
+        ],
+		    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_s58_intake", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+		 ["sdd_g82_s58_turbo", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+		  ["sdd_g82_s58_intercooler", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+
+    ],
+        "variables": [
+            ["name", "type", "unit", "category", "default", "min", "max", "title", "description"]
+        ],
+        "mainEngine": {
+            "ecuTypeVar":2,
+        }
+       "requiredStarterTorque": 250
+        "starterRPM": 1800,,
+        "turbocharger": {
+            "maxExhaustPower": 9900,
+            "wastegateStart":"$wastegateStart",
+            "engineDef":[
+                [0, 0.0, 0.0],
+                [650, 0.02, 0],
+                [1400, 0, 0],
+                [2000, 0.25, 0.2], // Start of spool-up
+                [2500, 0.75, 0.3], // Mid spool-up
+                [2700, 0.85, 0.75], // Peak torque starts
+                [3000, 0.99, 1.09],
+                [3615, 0.99, 1.08],
+                [4000, 0.99, 1.09],
+                [4500, 0.99, 0.98],
+                [5000, 0.98, 0.99],
+                [6000, 0.95, 0.99],
+                [6500, 0.90, 1], // Flatten torque
+                [7000, 0.93, 1], // Flatten torque
+                [7500, 0.91, 1], // Peak horsepower
+                [8000, 0.92, 1], // Maintain high efficiency
+                [9000, 0.91, 1],
+            ],
+        }, 
+},
+"s58_Turbo_Style_Prec": {
+        "information":{
+            "authors":"Nic",
+            "name":"KLM Precision Single Turbo Kit",
+            "value":3600,
+        },
+        "slotType" : "s58_Turbo_Style"
+        "slots": [
+            ["type", "default", "description"],
+            ["s58_tune_stage", "s58_tune_stage_0", "Engine Tune Stage", {"coreSlot":true}],
+			  ["sdd_g82_exhaust_single","sdd_g82_exhaust_single", "Exhaust"],
+			   ["s58_turbofilter", "", "Turbo Filter"],
+        ],
+		    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_s58_turbo_prec_intake", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+		 ["sdd_g82_s58_turbo_prec", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+		  ["sdd_g82_s58_turbo_prec_header", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+		    ["sdd_g82_s58_turbo_prec_downpipe", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+
+    ],
+	  "props": [
+        ["func"      , "mesh"              , "idRef:", "idX:", "idY:"            , "baseRotation"        , "rotation"                 , "translation"        , "min", "max", "offset", "multiplier"],
+        ["turboSpin", "sdd_g82_s58_turbo_prec_blade", "e4r","e4l","e3r",  {"x":90.194, "y":-26.721, "z":-0.818}, {"x":0, "y":1, "z":0}    , {"x":0, "y":0, "z":0}, -360, 360, 0, 1],
+    ],
+        "variables": [
+            ["name", "type", "unit", "category", "default", "min", "max", "title", "description"]
+        ],
+        "mainEngine": {
+            "ecuTypeVar":2,
+        }
+       "requiredStarterTorque": 250
+        "starterRPM": 1800,,
+    "turbocharger": {
+        "turboSizeCoef": 0.9,
+        "bovSoundVolumeCoef": 0.45,
+        "hissVolumePerPSI": 0.035,
+        "whineVolumePer10kRPM": 0.02,
+        "whinePitchPer10kRPM": 0.07,
+    "maxExhaustPower": 19800,
+    "wastegateStart":"$wastegateStart",
+    "engineDef":[
+        [0, 0.0, 0.0],
+        [650, 0.02, 0],
+        [1400, 0, 0],
+        [2000, 0.25, 0.2], // Start of spool-up
+        [2500, 0.80, 0.35], // Faster spool-up
+        [2700, 0.90, 0.85], // Peak torque starts earlier
+        [3000, 1.20, 1.25], // Increased boost
+        [3615, 1.20, 1.30], // Sustained higher boost
+        [4000, 1.25, 1.35], // Power continues rising
+        [4500, 1.30, 1.40], // More midrange power
+        [5000, 1.35, 1.45], // Building to peak
+        [6000, 1.40, 1.50], // High boost maintained
+        [6500, 1.40, 1.55], // High top end
+        [7000, 1.35, 1.50], // Slight taper
+        [7500, 1.30, 1.45], // Peak horsepower point
+        [8000, 1.25, 1.40], // Still strong up top
+        [9000, 1.20, 1.30], // Gradual falloff
+    ],
+},
+},
+    "s58_Fuel_g": {
+        "information":{
+            "authors":"Nic",
+            "name":"Gasoline",
+            "value":3600,
+        },
+        "slotType" : "s58_Fuel",
+        "mainEngine":{
+            "energyStorage": ["fuelTank", "mainTank"],
+            "requiredEnergyType":"gasoline",
+            "burnEfficiency":[
+                    [0, 0.18],  // Idle: Slightly more efficient than before
+                    [0.1, 0.92], // Light throttle: High efficiency for fuel economy
+                    [0.4, 0.78], // Cruising: Still efficient but less optimal
+                    [0.7, 0.48], // Mid throttle: Efficiency begins to drop
+                    [1, 0.40]    // Full throttle: Inefficient to simulate high fuel consumption 
+            ],
+        } 
+},
+    "s58_Fuel_e": {
+        "information":{
+            "authors":"Nic",
+            "name":"E85",
+            "value":3600,
+        },
+        "slotType" : "s58_Fuel",
+        "mainEngine":{
+            "energyStorage": ["fuelTank", "mainTank"],
+            "requiredEnergyType":"E85",
+        "torqueModMult":[
+                ["rpm", "torque"],
+                [0,       1],
+                [500,  1.0],
+                [1000, 1.0],
+                [2000, 1.0],
+                [3000, 1.11],
+                [4000, 1.11],
+                [5000, 1.11],
+                [6000, 1.11],
+                [7000, 1.11],
+                [8000, 1.11],
+                [9000, 1.11],
+            ],
+        }
+},
+    "s58_Burple_s": {
+    "information":{
+        "authors":"Nic",
+        "name":"Soft",
+        "value":3600,
+    },
+    "slotType" : "s58_Burple",
+    "mainEngine":{
+        //exhaust
+        "sustainedAfterFireCoef": 1,
+		 "instantAfterFireCoef": 0.1,
+        "sustainedAfterFireTime": "$sustainedAfterFireTime",
+        "sustainedAfterFireVolumeCoef": 0.5,
+    }    
+},
+"s58_Burple_m": {
+    "information":{
+        "authors":"Nic",
+        "name":"Medium",
+        "value":3600,
+    },
+    "slotType" : "s58_Burple",
+    "mainEngine":{
+        //exhaust
+        "sustainedAfterFireCoef": 1.3,
+		 "instantAfterFireCoef": 0.1,
+        "sustainedAfterFireTime": "$sustainedAfterFireTime",
+        "sustainedAfterFireVolumeCoef": 1.0,
+    }    
+},
+"s58_Burple_h": {
+    "information":{
+        "authors":"Nic",
+        "name":"Hard",
+        "value":3600,
+    },
+    "slotType" : "s58_Burple",
+	 "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_backfire", ["sdd_g82c_exhaust_R","sdd_g82c_exhaust_L"],[],{"pos":{"x":0.0, "y":0.0, "z":0.0}}],
+    ],
+	    "controller": [
+            ["fileName"],
+        ["RoyalBackFire", {"materialName": "@sdd_backfire", "textureWidth":1080, "textureHeight":1080, "htmlPath": "local://local/vehicles/sdd_g82/afterfire/royalAfterFire.html"}],
+    ],
+		"props": [
+        ["func", "mesh", "idRef:", "idX:", "idY:", "baseRotation", "rotation", "translation", "min", "max", "offset", "multiplier"],
+                {
+            "lightInnerAngle":0,
+            "lightOuterAngle":170,
+            "lightColor":{"r":235, "g":60, "b":0, "a":255},
+            "lightAttenuation":{"x":0, "y":360, "z":360},
+            "lightCastShadows":true,
+            "flareName":"vehicleHeadLightFlare",
+            "cookieName":"art/special/BNG_light_cookie_headlight.dds"
+            "texSize":512,
+            "shadowSoftness":0.5,
+        },
+        ["afterFire2",  "SPOTLIGHT", "ex5r", "ex5l", "ex4r", {"x":107.481, "y":166.475, "z":-46.886}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.768, "y":-4.887, "z":0.071},"lightRange":8,"lightBrightness":0.8,"flareScale":0.0,"deformGroup":"bumper_R_break"}],
+		   ["afterFire2",  "SPOTLIGHT", "ex5r", "ex5l", "ex4r", {"x":-74.313, "y":-167.786, "z":47.165}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.991, "y":-5.809, "z":-0.058},"lightRange":2,"lightBrightness":1.0,"flareScale":0.0,"deformGroup":"bumper_R_break"}],
+		   
+		       ["afterFire2",  "SPOTLIGHT", "ex5r", "ex5l", "ex4r", {"x":107.481, "y":166.475, "z":-46.886}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":2.347, "y":-4.817, "z":0.094},"lightRange":8,"lightBrightness":0.8,"flareScale":0.0,"deformGroup":"bumper_R_break"}],
+		   ["afterFire2",  "SPOTLIGHT", "ex5r", "ex5l", "ex4r", {"x":-74.313, "y":-167.786, "z":47.165}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":2.547, "y":-5.809, "z":-0.058},"lightRange":2,"lightBrightness":1.0,"flareScale":0.0,"deformGroup":"bumper_R_break"}],
+],
+    "mainEngine":{
+        //exhaust
+        "sustainedAfterFireCoef": 2,
+		"instantAfterFireCoef": 4,
+        "sustainedAfterFireTime": "$sustainedAfterFireTime",
+        "sustainedAfterFireVolumeCoef": 1.49,
+    }    
+},
+"s58_Burple_off": {
+    "information":{
+        "authors":"Nic",
+        "name":"Off",
+        "value":3600,
+    },
+    "slotType" : "s58_Burple",
+    "mainEngine":{
+    "sustainedAfterFireCoef": 0,
+    }
+},
+    "s58_maxcool": {
+        "information":{
+            "authors":"Nic",
+            "name":"Max Cooling",
+            "value":3600,
+        },
+        "slotType" : "s58_maxcool",
+        "mainEngine":{
+            "$+radiatorEffectiveness":77000,
+            "$+radiatorFanTemperature":40,
+            "$-thermostatTemperature":20,
+        },
+        "turbocharger": {
+            "$+damageThresholdTemperature": 765,
+        },
+},
+"s58_s58_tune_stage_0": {
+    "information":{
+        "authors":"Nic",
+        "name":"Stock",
+        "value":3600,
+    },
+    "slotType" : "s58_tune_stage"
+    "slots": [
+        ["type", "default", "description"],
+    ],
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"]
+    ],
+    "turbocharger": {
+        "maxExhaustPower": 9900,
+        "wastegateStart":"17",
+    }, 
+},
+"s58_s58_tune_stage_1": {
+    "information":{
+        "authors":"Nic",
+        "name":"Stage 1",
+        "value":3600,
+    },
+    "slotType" : "s58_tune_stage"
+    "slots": [
+        ["type", "default", "description"],
+    ],
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"]
+    ],
+    "turbocharger": {
+        "maxExhaustPower": 9900,
+        "wastegateStart":"22",
+        "engineDef":[
+                [0, 0.0, 0.0],
+                [650, 0.02, 0],
+                [1400, 0, 0],
+                [2000, 0.25, 0.2], // Start of spool-up
+                [2500, 0.75, 0.3], // Mid spool-up
+                [2700, 0.85, 0.75], // Peak torque starts
+                [3000, 1.096, 1.09],
+                [3615, 1.088, 1.08],
+                [4000, 1.05, 1.09],
+                [4500, 1.042, 0.98],
+                [5000, 1.032, 0.99],
+                [6000, 0.99, 0.99],
+                [6500, 0.95, 1], // Flatten torque
+                [7000, 0.93, 1], // Flatten torque
+                [7500, 0.91, 1], // Peak horsepower
+                [8000, 0.92, 1], // Maintain high efficiency
+                [9000, 0.91, 1],
+            ],
+    },  
+},
+"s58_s58_tune_stage_2": {
+    "information":{
+        "authors":"Nic",
+        "name":"Stage 2",
+        "value":3600,
+    },
+    "slotType" : "s58_tune_stage"
+    "slots": [
+        ["type", "default", "description"],
+    ],
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"]
+    ],
+    "turbocharger": {
+        "maxExhaustPower": 9900,
+        "wastegateStart":"27",
+        "engineDef":[
+                [0, 0.0, 0.0],
+                [650, 0.02, 0],
+                [1400, 0, 0],
+                [2000, 0.25, 0.2], // Start of spool-up
+                [2500, 0.75, 0.3], // Mid spool-up
+                [2700, 0.85, 0.75], // Peak torque starts
+                [3000, 1.052, 1.09],
+                [3615, 1.044, 1.08],
+                [4000, 1.008, 1.09],
+                [4500, 1.0, 0.98],
+                [5000, 0.991, 0.99],                
+                [6000, 0.99, 0.99],
+                [6500, 0.95, 1], // Flatten torque
+                [7000, 0.93, 1], // Flatten torque
+                [7500, 0.91, 1], // Peak horsepower
+                [8000, 0.92, 1], // Maintain high efficiency
+                [9000, 0.91, 1],
+            ],
+    },
+},
+"s58_s58_tune_prec": {
+    "information":{
+        "authors":"Nic",
+        "name":"Custom Tune",
+        "value":7200,
+    },
+    "slotType" : "s58_tune_stage"
+    "slots": [
+        ["type", "default", "description"],
+    ],
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"]
+    ],
+    "turbocharger": {
+        "maxExhaustPower": 35000,
+        "wastegateStart":"40",
+        "engineDef":[
+            [0, 0.0, 0.0],
+            [650, 0.02, 0.0],
+            [1400, 0.0, 0.0],
+            [2000, 0.30, 0.25], // Start of spool-up
+            [2500, 0.75, 0.45], // Faster spool-up, adjusted efficiency
+            [2700, 0.90, 1.05], // Peak torque starts earlier, balanced efficiency
+            [3000, 1.00, 1.60], // Max efficiency capped at 1.0
+            [3615, 1.00, 1.75], // Sustained peak efficiency
+            [4000, 1.00, 1.90], // Holding efficiency
+            [4500, 1.00, 2.00], // Midrange remains strong
+            [5000, 1.00, 2.10], // Holding peak efficiency
+            [6000, 1.00, 2.20], // Holding efficiency
+            [6500, 1.00, 2.25], // Holding efficiency
+            [7000, 0.98, 2.30], // Slight taper
+            [7500, 0.95, 2.25], // Taper continues
+            [8000, 0.90, 2.15], // Still strong up top
+            [9000, 0.85, 2.00]  // End taper
+        ],
+    },
+},
+}
+    

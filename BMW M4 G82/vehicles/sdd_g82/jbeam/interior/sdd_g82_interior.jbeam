@@ -1,0 +1,824 @@
+{
+"sdd_g82_dash": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Dashboard",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_dash",
+    "slots":[
+        ["type", "default", "description"],
+        ["skin_interior","sdd_g82_skin_interior", "Interior Color", {"coreSlot":true}],
+        ["sdd_g82_steer","sdd_g82_steer", "Steering Wheel"],
+		 ["sdd_g82_console","sdd_g82_console", "Center Console"],
+		  ["sdd_g82_radar","", "Radar Detector"],
+		  ["sdd_g82_underglow","sdd_g82_underglow", "Dash underglow"],
+        ["sdd_g82_shifter","sdd_g82_shifter_A", "Shifter"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_dash", ["sdd_g82_dash"]],
+        ["sdd_g82_intmirror", ["sdd_g82_windshield"]],
+		
+		    {"deformGroup":"display_break", "deformMaterialBase":"sdd_g82_screen", "deformMaterialDamaged":"sdd_g82_screenbreak"},
+        ["sdd_g82_screen", ["sdd_g82_dash"]],
+        {"deformGroup":""},
+		    {"deformGroup":"display_break", "deformMaterialBase":"sdd_g82_screen", "deformMaterialDamaged":"sdd_g82_screenbreak2"},
+        ["sdd_g82_gauge", ["sdd_g82_dash"]],
+        {"deformGroup":""},
+    ],
+		"controller": [
+        ["fileName"],
+		["beamNavigator"],
+		
+["m4_gauge", {
+    "materialName": "@sdd_g82_gauges",
+    "textureFPS": 15,
+    "textureWidth": 1024,
+    "textureHeight": 512, 
+    "htmlPath": "local://local/vehicles/sdd_g82/Screen/m4_gauge.html"
+}]
+
+["climateDisplay", {"screenMaterialName": "@sdd_g82_climatescreen", "htmlFilePath": "local://local/vehicles/sdd_g82/climateScreen/climateDisplay.html","textureWidth": 1080,"textureHeight": 800,"textureFPS": 30,"name": "sdd_g82_climateDisplay"}],
+		  ["dashboardProps", {"name":"dashboardProps"}],
+
+		
+			["carplayWeatherController", {"name":"carplayWeatherController"}],
+		["carplayController", {"screenMaterialName": "@sdd_g82_screen", "htmlFilePath": "local://local/vehicles/sdd_g82/carplay/carplay.html","textureWidth": 1680,"textureHeight": 720,"textureFPS": 60,"name": "sdd_g82_carplay"}],
+        ["carplayMusicController", {"name": "sdd_g82_carplay_music"}],
+        ["carplayVolumeController", {"name": "sdd_g82_carplay_volume"}],
+		
+		
+		],
+		"glowMap":{
+        // Heated seat indicators (3 levels each)
+        "sdd_g82_heatedseat_L_1":{"simpleFunction":{"seatHeaterL":1}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_symbols_b_off", "on_intense":"sdd_g82_buttonlights_on"},
+        "sdd_g82_heatedseat_L_2":{"simpleFunction":{"seatHeaterL":0.4}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_symbols_b_off", "on_intense":"sdd_g82_buttonlights_on"},
+        "sdd_g82_heatedseat_L_3":{"simpleFunction":{"seatHeaterL":0.2}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_symbols_b_off", "on_intense":"sdd_g82_buttonlights_on"},
+		 "sdd_g82_heatedseat_R_1":{"simpleFunction":{"seatHeaterR":1}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_symbols_b_off", "on_intense":"sdd_g82_buttonlights_on"},
+        "sdd_g82_heatedseat_R_2":{"simpleFunction":{"seatHeaterR":0.4}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_symbols_b_off", "on_intense":"sdd_g82_buttonlights_on"},
+        "sdd_g82_heatedseat_R_3":{"simpleFunction":{"seatHeaterR":0.2}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_symbols_b_off", "on_intense":"sdd_g82_buttonlights_on"},
+      
+         "sdd_g82_ac":{"simpleFunction":{"ac":1}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_symbols_b_off", "on_intense":"sdd_g82_buttonlights_on"},
+		  "sdd_g82_frontdefrost":{"simpleFunction":{"frontDefrost":1}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_symbols_b_off", "on_intense":"sdd_g82_buttonlights_on"},
+		   "sdd_g82_reardefrost":{"simpleFunction":{"rearDefrost":1}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_symbols_b_off", "on_intense":"sdd_g82_buttonlights_on"},
+		      "sdd_g82_cycle_1":{"simpleFunction":{"recirculation":0.4}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_buttonlights_on", "on_intense":"sdd_g82_symbols_b_off"},
+            "sdd_g82_cycle_2":{"simpleFunction":{"recirculation":0.4}, "off":"sdd_g82_symbols_b_off", "on":"sdd_g82_symbols_b_off", "on_intense":"sdd_g82_buttonlights_on"},
+			
+			 "sdd_g82_screen2":{"simpleFunction":{"climateScreen":1}, "off":"RrpbrGlossBlack", "on":"RrpbrGlossBlack", "on_intense":"sdd_g82_temp"},
+		   
+       
+    },
+	"props": [
+        ["func",            "mesh",                   "idRef:", "idX:", "idY:", "baseRotation",          "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        ["brake","sdd_g82_pedal_brake", "f1l","f1ll","f6l",  {"x":0, "y":0, "z":0}, {"x":-25, "y":0, "z":0}    , {"x":0.0, "y":0, "z":0}, 0, 1, 0, 1],
+		["throttle","sdd_g82_pedal_gas", "f1l","f1ll","f6l",  {"x":-5, "y":0, "z":0}, {"x":20, "y":0, "z":0}    , {"x":0.0, "y":0, "z":0}, 0, 1, 0, 1],
+
+	   ["gloveBox",             "sdd_g82_glovebox",                   "dsh1", "dsh1r", "dsh2",     {"x":-21.908, "y":178.838, "z":3.388}, {"x":-60, "y":0, "z":0}, {"x":0, "y":0, "z":0}, -360,   360,   0,        1],
+    ],
+	"triggers2": [
+         ["id", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+		 ["glovebox", "dsh1", "dsh1r", "dsh2", "box",{"x":0.07, "y":0.04, "z":0.04}, {"x":-70, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.28, "y":0.25, "z":0.08}],
+		 
+		    // Fan control buttons
+        ["fanButton", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.011, "y":0.011, "z":-0.198}]
+		
+		 ["blowPatternLButton", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.008, "y":0.012, "z":-0.195}]
+		["blowPatternRButton", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.029, "y":0.01, "z":-0.2}]
+		
+		["tempRKnob", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.048, "y":0.009, "z":-0.201}]
+		["tempLKnob", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.026, "y":0.012, "z":-0.19}]
+		
+		["autoAir", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.047, "y":0.013, "z":-0.187}]
+		["airButton", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.07, "y":0.008, "z":-0.202}]
+		
+		["backDefrostButton", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.066, "y":0.014, "z":-0.185}]
+		["frontDefrostButton", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.086, "y":0.015, "z":-0.18}]
+		["heatedSeatLButton", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.105, "y":0.017, "z":-0.18}]
+		
+		["acButton", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.09, "y":0.006, "z":-0.203}]
+		["maxAcButton", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.108, "y":0.005, "z":-0.205}]
+		["heatedSeatRButton", "dsh2", "dsh2r", "dsh1", "box", {"x":0.017, "y":0.017, "z":0.017}, {"x":20, "y":-3, "z":170.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.128, "y":0.0045, "z":-0.2065}]
+],
+
+   "triggerEventLinks2":[
+        ["triggerId:triggers2", "triggerInput", "inputAction"],
+        ["toggleHeadlights", "action0", "toggleHeadlights"],
+        ["steeringColumn_up", "action0", "steeringColumn_up"],
+        ["steeringColumn_down", "action0", "steeringColumn_down"],
+		
+		 ["heatedSeatLButton", "action0", "heatedSeatLButton"],
+        ["heatedSeatRButton", "action0", "heatedSeatRButton"],
+		
+		 ["fanButton", "action2", "fanOffButton"],
+		  ["fanButton", "action0", "fanOnButton"],
+		  ["blowPatternLButton", "action0", "blowPatternLButton"],
+		  ["blowPatternRButton", "action0", "blowPatternRButton"],
+		   ["airButton", "action0", "airButton"],
+		     ["autoAir", "action0", "autoAir"],
+			  ["maxAcButton", "action0", "maxAcButton"],
+		    ["acButton", "action0", "acButton"],
+			["backDefrostButton", "action0", "backDefrostButton"],
+			["frontDefrostButton", "action0", "frontDefrostButton"],
+			["cdButton", "action0", "cdButton"],
+			["hazardButton", "action0", "hazardButton"],
+			["lockButton", "action0", "door_toggle_lock"],
+			  ["glovebox", "action0", "gloveBox"],
+			
+			["tempRKnob", "action0", "tempRKnob_up"],
+			["tempLKnob", "action0", "tempLKnob_up"],
+			["tempRKnob", "action2", "tempRKnob_down"],
+			["tempLKnob", "action2", "tempLKnob_down"],
+			
+			   ["wiperControl", "action0", "wiperControl"],
+    ],
+
+    "actionsEnabled": [
+        ["id"],
+        ["toggleHeadlights"],
+        ["steeringColumn_up"],
+        ["steeringColumn_down"],
+		["heatedSeatLButton"],
+		["heatedSeatRButton"],
+		["fanOffButton"],
+		["fanOnButton"],
+		["blowPatternLButton"],
+		["blowPatternRButton"],
+		["airButton"],
+		["acButton"],
+		["backDefrostButton"],
+		["frontDefrostButton"],
+		["cdButton"],
+			["gloveBox"],
+		["hazardButton"],
+		["door_toggle_lock"],
+		["tempRKnob_up"],
+		["tempLKnob_up"],
+		["tempRKnob_down"],
+		["tempLKnob_down"],
+		["autoAir"],
+		["maxAcButton"],
+	
+		["wiperControl"],
+    ],
+    "mirrors": [
+        ["mesh", "idRef:", "id1:", "id2:"],
+        ["sdd_g82_intmirror","rf1","rf1r","rf2",{"refBaseTranslation":{"x":-0.027,"y":-0.075,"z":-0.157},"baseRotationGlobal":{"x":-13.5,"y":0.0,"z":-0.7}}],
+    ],
+    "soundscape": [
+        ["name", "src"],
+        //indicator6,
+        {"node:":"dsh5"},
+        ["indicatorStart", "event:>Vehicle>Interior>Indicator>POR_On"],
+        ["indicatorStop", "event:>Vehicle>Interior>Indicator>POR_Off"],
+        ["indLoop1", "event:>Vehicle>Interior>Indicator>AU5_Click"],
+        ["indLoop2", "event:>Vehicle>Interior>Indicator>AU5_Clack"],
+        //lights11
+        ["LightOn", "event:>Vehicle>Interior>Light>MER_On"],
+        ["LightOff", "event:>Vehicle>Interior>Light>MER_Off"],
+        //handbrake2
+        {"node:":"dsh3"},
+        ["handbrakeDisengaged","event:>Vehicle>Interior>Handbrake_Electric>Electric_01_Unlock"],
+        ["handbrakeEngaging","event:>Vehicle>Interior>Handbrake_Electric>Electric_01_Lock"],
+        //affects horn location because horn soundscape is loaded after
+        {"node:":"f15"},
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"collision":true},
+         {"selfCollision":true},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         //dashboard
+         {"group":"sdd_g82_dash"},
+         {"nodeWeight":5.5},
+         ["dsh1r",-0.7,-0.51,0.93],
+         ["dsh1",0.0,-0.51,0.93],
+         ["dsh1l",0.7,-0.51,0.93],
+
+         ["dsh2r",-0.72,-0.426,0.72],
+         ["dsh2",0.0,-0.426,0.72],
+         ["dsh2l",0.72,-0.426,0.72],
+
+         ["dsh3",0.0,-0.265,0.55],
+         ["dsh4",0.0,0.50,0.62],
+
+         //steering column
+         {"nodeWeight":3.0},
+         ["dsh5", 0.41, -0.302, 0.84, {"selfCollision":false}],
+         {"group":""},
+
+         //floor thickness nodes add weight
+         {"collision":false},
+         {"selfCollision":false},
+         {"nodeWeight":7.0},
+         {"group":["sdd_g82_floor","sdd_g82_body"]},
+         ["f7rr", -0.81, -0.05, 0.35],
+         ["f7r", -0.33, -0.1, 0.45, {"group":["sdd_g82_body","sdd_g82_dash"]}],
+         ["f7l", 0.33, -0.1, 0.45, {"group":["sdd_g82_body","sdd_g82_dash"]}],
+         ["f7ll", 0.81, -0.05, 0.35],
+         ["f8r", -0.33, 0.45, 0.45, {"group":["sdd_g82_body","sdd_g82_dash"]}],
+         ["f8l", 0.33, 0.45, 0.45, {"group":["sdd_g82_body","sdd_g82_dash"]}],
+         ["f9r", -0.39, 1.11481, 0.65000],
+         ["f9l", 0.39, 1.11481, 0.65000],
+    ],
+    "beams":[
+          ["id1:", "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+
+          //--DASHBOARD--
+          {"beamSpring":2501000,"beamDamp":250},
+          {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+          {"deformLimitExpansion":""},
+          {"deformGroup":"display_break","deformationTriggerRatio":0.05},
+          ["dsh2l", "dsh2"],
+          ["dsh2", "dsh2r"],
+          ["dsh1l", "dsh1"],
+          ["dsh1", "dsh1r"],
+          ["dsh2", "dsh1"],
+          ["dsh2l", "dsh1l"],
+          ["dsh2r", "dsh1r"],
+          ["dsh2", "dsh3"],
+          ["dsh3", "dsh4"],
+          ["dsh1r", "f6rr"],
+          ["dsh2r", "f5rr"],
+          ["dsh1l", "f6ll"],
+          ["dsh2l", "f5ll"],
+          ["dsh1", "f6l"],
+          ["dsh1", "f6r"],
+          ["dsh2", "f5l"],
+          ["dsh2", "f5r"],
+          ["dsh3", "f7l"],
+          ["dsh3", "f7r"],
+          ["dsh4", "f8r"],
+          ["dsh4", "f8l"],
+          ["dsh3", "f5l"],
+          ["dsh3", "f5r"],
+          ["dsh2", "f7l"],
+          ["dsh2", "f7r"],
+          ["dsh3", "f8l"],
+          ["dsh4", "f7l"],
+          ["dsh4", "f7r"],
+          ["dsh3", "f8r"],
+          ["dsh2l", "f5l"],
+          ["dsh2", "f5ll"],
+          ["dsh2", "f5rr"],
+          ["dsh2r", "f5r"],
+          ["dsh2r", "f6rr"],
+          ["dsh1r", "f5rr"],
+          ["dsh1l", "f5ll"],
+          ["dsh2l", "f6ll"],
+          ["dsh1l", "dsh2"],
+          ["dsh2l", "dsh1"],
+          ["dsh1", "dsh2r"],
+          ["dsh1r", "dsh2"],
+          ["dsh1r", "f6r"],
+          ["dsh1l", "f6l"],
+          ["dsh1", "f6ll"],
+          ["dsh1", "f6rr"],
+          ["dsh1", "f5r"],
+          ["dsh1", "f5l"],
+          ["dsh2", "f6r"],
+          ["dsh2", "f6l"],
+          ["dsh4", "f9r"],
+          ["dsh4", "f9l"],
+          {"deformGroup":""},
+
+          //steering column
+          ["dsh5", "f5l"],
+          ["dsh5", "f1l"],
+          ["dsh5", "f5ll"],
+          ["dsh5", "f5r"],
+          ["dsh5", "f6l"],
+          ["dsh5", "dsh2l"],
+          ["dsh5", "dsh1l"],
+          ["dsh5", "dsh2"],
+          ["dsh5", "dsh1"],
+
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":""},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            {"groundModel":"plastic"},
+            {"group":"sdd_g82_dash"},
+            {"dragCoef":0},
+            ["dsh1r", "f6rr", "f6r"],
+            ["dsh1r", "f6r", "dsh1"],
+            ["dsh1", "f6r", "f6l"],
+            ["dsh1", "f6l", "dsh1l"],
+            ["dsh1l", "f6l", "f6ll"],
+            ["dsh1l", "f6ll", "dsh2l"],
+            ["f6ll", "f5ll", "dsh2l"],
+            ["dsh1r", "dsh2r", "f6rr"],
+            ["f6rr", "dsh2r", "f5rr"],
+            ["dsh1", "dsh2", "dsh2r"],
+            ["dsh2r", "dsh1r", "dsh1"],
+            ["dsh1", "dsh1l", "dsh2l"],
+            ["dsh2l", "dsh2", "dsh1"],
+            ["dsh2l", "f5l", "dsh2"],
+            ["dsh2l", "f5ll", "f5l"],
+            ["dsh2", "f5r", "dsh2r"],
+            ["dsh2r", "f5r", "f5rr"],
+            ["f5l", "dsh3", "dsh2"],
+            ["dsh2", "dsh3", "f5r"],
+            ["f5r", "fi1r", "f1rr"],
+            ["f1rr", "f5rr", "f5r"],
+            ["f5l", "f1ll", "fi1l"],
+            ["f5l", "f5ll", "f1ll"],
+
+            ["fi1l", "f1ll", "f7ll"],
+            ["f7ll", "fi2l", "fi1l"],
+            ["fi3l",  "fi2l", "f7ll"],
+            ["fi3l",  "f7ll", "q7l"],
+            ["dsh3", "fi2l", "fi3l"],
+            ["fi3l",  "q7l",  "f9l"],
+            ["f9l",  "q7l",  "q1l"],
+            ["q2l",  "f9l",  "q1l"],
+            ["tb1l", "f9l",  "q2l"],
+            ["tb1",  "f9l",  "tb1l"],
+
+            ["f1rr", "fi1r", "f7rr"],
+            ["fi2r", "f7rr", "fi1r"],
+            ["fi2r", "fi3r",  "f7rr"],
+            ["f7rr", "fi3r",  "q7r"],
+            ["fi2r", "dsh3", "fi3r"],
+            ["q7r",  "fi3r",  "f9r"],
+            ["q7r",  "f9r",  "q1r"],
+            ["f9r",  "q2r",  "q1r"],
+            ["f9r",  "tb1r", "q2r"],
+            ["f9r",  "tb1",  "tb1r"],
+
+            ["tb1", "f9r", "f9l"],
+            ["dsh3", "fi3l", "dsh4"],
+            ["dsh4", "fi3r", "dsh3"],
+            ["dsh4", "fi3l", "f9l"],
+            ["fi3r", "dsh4", "f9r"],
+            ["dsh4", "f9l", "f9r"],
+            ["dsh3", "fi1l", "fi2l"],
+            ["dsh3", "f5l", "fi1l"],
+            ["dsh3", "fi2r", "fi1r"],
+            ["fi1r", "f5r", "dsh3"],
+            {"group":""},
+    ],
+},
+"sdd_g82_dash_lci": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"LCI Dashboard",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_dash",
+    "slots":[
+        ["type", "default", "description"],
+        ["skin_interior","sdd_g82_skin_interior", "Interior Color", {"coreSlot":true}],
+        ["sdd_g82_steer","sdd_g82_steer", "Steering Wheel"],
+		 ["sdd_g82_console","sdd_g82_console", "Center Console"],
+		  ["sdd_g82_radar","", "Radar Detector"],
+		  ["sdd_g82_underglow","sdd_g82_underglow", "Dash underglow"],
+        ["sdd_g82_shifter","sdd_g82_shifter_A", "Shifter"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_dash_lci", ["sdd_g82_dash"]],
+        ["sdd_g82_intmirror", ["sdd_g82_body"]],
+		
+		    {"deformGroup":"display_break", "deformMaterialBase":"sdd_g82_screen", "deformMaterialDamaged":"sdd_g82_screenbreak"},
+        ["sdd_g82_screen_lci", ["sdd_g82_dash"]],
+        {"deformGroup":""},
+    ],
+	"glowMap":{
+              "sdd_g82_screen_lci":{"simpleFunction":{"ignitionLevel":0.49}, "off":"RrpbrGlossBlack", "on":"sdd_g82_screen_lci", "on_intense":"sdd_g82_screen_lci"},
+			    "sdd_g82_gauge_lci":{"simpleFunction":{"ignitionLevel":0.49}, "off":"RrpbrGlossBlack", "on":"sdd_g82_gauges_lci", "on_intense":"sdd_g82_gauges_lci"},
+	},
+		"controller": [
+        ["fileName"],
+		
+["m4_gauge_lci", {
+    "materialName": "@sdd_g82_gauges_lci",
+    "textureFPS": 60,
+    "textureWidth": 1024,
+    "textureHeight": 512, 
+    "htmlPath": "local://local/vehicles/sdd_g82/Screen/m4_gauge_lci.html"
+}]
+		  ["dashboardProps", {"name":"dashboardProps"}],
+				["carplayWeatherController", {"name":"carplayWeatherController"}],
+		["carplayController", {"screenMaterialName": "@sdd_g82_screen_lci", "htmlFilePath": "local://local/vehicles/sdd_g82/carplay/carplay.html","textureWidth": 1680,"textureHeight": 720,"textureFPS": 60,"name": "sdd_g80_carplay"}],
+        ["carplayMusicController", {"name": "sdd_g82_carplay_music"}],
+        ["carplayVolumeController", {"name": "sdd_g82_carplay_volume"}],
+		
+		],
+	"props": [
+        ["func",            "mesh",                   "idRef:", "idX:", "idY:", "baseRotation",          "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        ["brake","sdd_g82_pedal_brake", "f1l","f1ll","f6l",  {"x":0, "y":0, "z":0}, {"x":-25, "y":0, "z":0}    , {"x":0.0, "y":0, "z":0}, 0, 1, 0, 1],
+		["throttle","sdd_g82_pedal_gas", "f1l","f1ll","f6l",  {"x":-5, "y":0, "z":0}, {"x":20, "y":0, "z":0}    , {"x":0.0, "y":0, "z":0}, 0, 1, 0, 1],
+
+	   ["glovebox",             "sdd_g82_glovebox",                   "dsh1", "dsh1r", "dsh2",     {"x":-21.908, "y":178.838, "z":3.388}, {"x":-60, "y":0, "z":0}, {"x":0, "y":0, "z":0}, -360,   360,   0,        1],
+    ],
+	 "mirrors": [
+        ["mesh", "idRef:", "id1:", "id2:"],
+        ["sdd_g82_intmirror","rf1","rf1r","wi1",{"refBaseTranslation":{"x":-0.027,"y":-0.075,"z":-0.157},"baseRotationGlobal":{"x":-13.5,"y":0.0,"z":-0.7}}],
+    ],
+	"triggers": [
+        ["id", "label", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+
+		 ["glovebox", "Open/Close Glove Box", "dsh1", "dsh1r", "dsh2", "box", {"x":0.07, "y":0.04, "z":0.04}, {"x":-70, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.28, "y":0.25, "z":0.08}]
+
+],
+    "triggerEventLinks": [
+        ["triggerId:triggers", "action", "targetEventId:events"],
+
+		  ["glovebox", "action0", "gloveBox"],
+    ],
+"events": [
+    ["id", "title", "desc", "actions"],
+	
+	  ["gloveBox", "Open/Close Glovebox", "Toggle Glove Box", {"onDown": "electrics.values.glovebox_trigger = 1", "onUp": "electrics.values.glovebox_trigger = 0", "order": 1}]
+],
+
+    "soundscape": [
+        ["name", "src"],
+        //indicator6,
+        {"node:":"dsh5"},
+        ["indicatorStart", "event:>Vehicle>Interior>Indicator>POR_On"],
+        ["indicatorStop", "event:>Vehicle>Interior>Indicator>POR_Off"],
+        ["indLoop1", "event:>Vehicle>Interior>Indicator>AU5_Click"],
+        ["indLoop2", "event:>Vehicle>Interior>Indicator>AU5_Clack"],
+        //lights11
+        ["LightOn", "event:>Vehicle>Interior>Light>MER_On"],
+        ["LightOff", "event:>Vehicle>Interior>Light>MER_Off"],
+        //handbrake2
+        {"node:":"dsh3"},
+        ["handbrakeDisengaged","event:>Vehicle>Interior>Handbrake_Electric>Electric_01_Unlock"],
+        ["handbrakeEngaging","event:>Vehicle>Interior>Handbrake_Electric>Electric_01_Lock"],
+        //affects horn location because horn soundscape is loaded after
+        {"node:":"f15"},
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"collision":true},
+         {"selfCollision":true},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         //dashboard
+         {"group":"sdd_g82_dash"},
+         {"nodeWeight":5.5},
+         ["dsh1r",-0.7,-0.51,0.93],
+         ["dsh1",0.0,-0.51,0.93],
+         ["dsh1l",0.7,-0.51,0.93],
+
+         ["dsh2r",-0.72,-0.426,0.72],
+         ["dsh2",0.0,-0.426,0.72],
+         ["dsh2l",0.72,-0.426,0.72],
+
+         ["dsh3",0.0,-0.265,0.55],
+         ["dsh4",0.0,0.50,0.62],
+
+         //steering column
+         {"nodeWeight":3.0},
+         ["dsh5", 0.41, -0.302, 0.84, {"selfCollision":false}],
+         {"group":""},
+
+         //floor thickness nodes add weight
+         {"collision":false},
+         {"selfCollision":false},
+         {"nodeWeight":7.0},
+         {"group":["sdd_g82_floor","sdd_g82_body"]},
+         ["f7rr", -0.81, -0.05, 0.35],
+         ["f7r", -0.33, -0.1, 0.45, {"group":["sdd_g82_body","sdd_g82_dash"]}],
+         ["f7l", 0.33, -0.1, 0.45, {"group":["sdd_g82_body","sdd_g82_dash"]}],
+         ["f7ll", 0.81, -0.05, 0.35],
+         ["f8r", -0.33, 0.45, 0.45, {"group":["sdd_g82_body","sdd_g82_dash"]}],
+         ["f8l", 0.33, 0.45, 0.45, {"group":["sdd_g82_body","sdd_g82_dash"]}],
+         ["f9r", -0.39, 1.11481, 0.65000],
+         ["f9l", 0.39, 1.11481, 0.65000],
+    ],
+    "beams":[
+          ["id1:", "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+
+          //--DASHBOARD--
+          {"beamSpring":2501000,"beamDamp":250},
+          {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+          {"deformLimitExpansion":""},
+          {"deformGroup":"display_break","deformationTriggerRatio":0.05},
+          ["dsh2l", "dsh2"],
+          ["dsh2", "dsh2r"],
+          ["dsh1l", "dsh1"],
+          ["dsh1", "dsh1r"],
+          ["dsh2", "dsh1"],
+          ["dsh2l", "dsh1l"],
+          ["dsh2r", "dsh1r"],
+          ["dsh2", "dsh3"],
+          ["dsh3", "dsh4"],
+          ["dsh1r", "f6rr"],
+          ["dsh2r", "f5rr"],
+          ["dsh1l", "f6ll"],
+          ["dsh2l", "f5ll"],
+          ["dsh1", "f6l"],
+          ["dsh1", "f6r"],
+          ["dsh2", "f5l"],
+          ["dsh2", "f5r"],
+          ["dsh3", "f7l"],
+          ["dsh3", "f7r"],
+          ["dsh4", "f8r"],
+          ["dsh4", "f8l"],
+          ["dsh3", "f5l"],
+          ["dsh3", "f5r"],
+          ["dsh2", "f7l"],
+          ["dsh2", "f7r"],
+          ["dsh3", "f8l"],
+          ["dsh4", "f7l"],
+          ["dsh4", "f7r"],
+          ["dsh3", "f8r"],
+          ["dsh2l", "f5l"],
+          ["dsh2", "f5ll"],
+          ["dsh2", "f5rr"],
+          ["dsh2r", "f5r"],
+          ["dsh2r", "f6rr"],
+          ["dsh1r", "f5rr"],
+          ["dsh1l", "f5ll"],
+          ["dsh2l", "f6ll"],
+          ["dsh1l", "dsh2"],
+          ["dsh2l", "dsh1"],
+          ["dsh1", "dsh2r"],
+          ["dsh1r", "dsh2"],
+          ["dsh1r", "f6r"],
+          ["dsh1l", "f6l"],
+          ["dsh1", "f6ll"],
+          ["dsh1", "f6rr"],
+          ["dsh1", "f5r"],
+          ["dsh1", "f5l"],
+          ["dsh2", "f6r"],
+          ["dsh2", "f6l"],
+          ["dsh4", "f9r"],
+          ["dsh4", "f9l"],
+          {"deformGroup":""},
+
+          //steering column
+          ["dsh5", "f5l"],
+          ["dsh5", "f1l"],
+          ["dsh5", "f5ll"],
+          ["dsh5", "f5r"],
+          ["dsh5", "f6l"],
+          ["dsh5", "dsh2l"],
+          ["dsh5", "dsh1l"],
+          ["dsh5", "dsh2"],
+          ["dsh5", "dsh1"],
+
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":""},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            {"groundModel":"plastic"},
+            {"group":"sdd_g82_dash"},
+            {"dragCoef":0},
+            ["dsh1r", "f6rr", "f6r"],
+            ["dsh1r", "f6r", "dsh1"],
+            ["dsh1", "f6r", "f6l"],
+            ["dsh1", "f6l", "dsh1l"],
+            ["dsh1l", "f6l", "f6ll"],
+            ["dsh1l", "f6ll", "dsh2l"],
+            ["f6ll", "f5ll", "dsh2l"],
+            ["dsh1r", "dsh2r", "f6rr"],
+            ["f6rr", "dsh2r", "f5rr"],
+            ["dsh1", "dsh2", "dsh2r"],
+            ["dsh2r", "dsh1r", "dsh1"],
+            ["dsh1", "dsh1l", "dsh2l"],
+            ["dsh2l", "dsh2", "dsh1"],
+            ["dsh2l", "f5l", "dsh2"],
+            ["dsh2l", "f5ll", "f5l"],
+            ["dsh2", "f5r", "dsh2r"],
+            ["dsh2r", "f5r", "f5rr"],
+            ["f5l", "dsh3", "dsh2"],
+            ["dsh2", "dsh3", "f5r"],
+            ["f5r", "fi1r", "f1rr"],
+            ["f1rr", "f5rr", "f5r"],
+            ["f5l", "f1ll", "fi1l"],
+            ["f5l", "f5ll", "f1ll"],
+
+            ["fi1l", "f1ll", "f7ll"],
+            ["f7ll", "fi2l", "fi1l"],
+            ["fi3l",  "fi2l", "f7ll"],
+            ["fi3l",  "f7ll", "q7l"],
+            ["dsh3", "fi2l", "fi3l"],
+            ["fi3l",  "q7l",  "f9l"],
+            ["f9l",  "q7l",  "q1l"],
+            ["q2l",  "f9l",  "q1l"],
+            ["tb1l", "f9l",  "q2l"],
+            ["tb1",  "f9l",  "tb1l"],
+
+            ["f1rr", "fi1r", "f7rr"],
+            ["fi2r", "f7rr", "fi1r"],
+            ["fi2r", "fi3r",  "f7rr"],
+            ["f7rr", "fi3r",  "q7r"],
+            ["fi2r", "dsh3", "fi3r"],
+            ["q7r",  "fi3r",  "f9r"],
+            ["q7r",  "f9r",  "q1r"],
+            ["f9r",  "q2r",  "q1r"],
+            ["f9r",  "tb1r", "q2r"],
+            ["f9r",  "tb1",  "tb1r"],
+
+            ["tb1", "f9r", "f9l"],
+            ["dsh3", "fi3l", "dsh4"],
+            ["dsh4", "fi3r", "dsh3"],
+            ["dsh4", "fi3l", "f9l"],
+            ["fi3r", "dsh4", "f9r"],
+            ["dsh4", "f9l", "f9r"],
+            ["dsh3", "fi1l", "fi2l"],
+            ["dsh3", "f5l", "fi1l"],
+            ["dsh3", "fi2r", "fi1r"],
+            ["fi1r", "f5r", "dsh3"],
+            {"group":""},
+    ],
+},
+"sdd_g82_console": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Center Console",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_console",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_console", ["sdd_g82_dash"]],
+    ],
+	"props": [
+        ["func",            "mesh",                   "idRef:", "idX:", "idY:", "baseRotation",          "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        ["console",             "sdd_g82_console_lid",                   "dsh1", "dsh1r", "dsh2",     {"x":-21.743, "y":179.138, "z":0.045}, {"x":-90, "y":0, "z":0}, {"x":0, "y":0, "z":0}, -360,   360,   0,        1],
+    ],
+	"glowMap":{
+              "sdd_g82_screen":{"simpleFunction":{"ignitionLevel":0.49}, "off":"RrpbrGlossBlack", "on":"sdd_g82_screen", "on_intense":"sdd_g82_screen"},
+			   "sdd_g82_screen2":{"simpleFunction":{"ignitionLevel":0.49}, "off":"RrpbrGlossBlack", "on":"sdd_g82_temp", "on_intense":"sdd_g82_temp"},
+			    "sdd_g82_gauges":{"simpleFunction":{"ignitionLevel":0.49}, "off":"RrpbrGlossBlack", "on":"sdd_g82_gauges", "on_intense":"sdd_g82_gauges"},
+	},
+	
+		"triggers2": [
+        ["id", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+     
+	    ["volumeControl", "dsh1", "dsh1r", "dsh2", "box", {"x":0.02, "y":0.02, "z":0.02}, {"x":20, "y":0, "z":20}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.101, "y":0.25, "z":0.19}]
+		
+		
+		 ["console", "dsh1", "dsh1r", "dsh2", "box", {"x":0.07, "y":0.04, "z":0.04}, {"x":-70, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.04, "y":0.5, "z":0.5}]
+
+],
+
+
+   	 "triggerEventLinks2": [
+        ["triggerId:triggers", "action", "targetEventId:events"],
+		["navLeft", "action0", "navLeft"],
+		["navRight", "action0", "navRight"],
+		["navUp", "action0", "navUp"],
+		["navDown", "action0", "navDown"],
+		["navBack", "action0", "navBack"],
+		["navSelect", "action0", "navSelect"],
+		
+		  ["console", "action0", "consoleFold"],
+		   ["visorL", "action0", "visorLFold"],
+		     ["visorR", "action0", "visorRFold"],
+			 ["gloveBox", "action0", "gloveBoxFold"],
+			 
+			  ["driveMode", "action0", "driveMode"],
+			    ["driveMode", "action2", "driveModeBack"],
+				 ["tcsOff", "action0", "tcsOff"],
+				  ["start", "action0", "start"],
+		 ["volumeControl", "action0", "volumeControl_up"],
+		 ["volumeControl", "action2", "volumeControl_down"],
+				  
+    ],
+"actionsEnabled": [
+        ["id"],
+        ["navLeft"],
+		["navRight"],
+		["navUp"],
+		["navDown"],
+		["navSelect"],
+		["navBack"],
+		["consoleFold"],
+			["driveMode"],
+			["tcsOff"],
+			["start"],
+			   ["volumeControl_up"],
+		["volumeControl_down"],
+    ],
+},
+"sdd_g82_roofliner": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Roof Liner",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_roofliner",
+	"slots":[
+        ["type", "default", "description"],
+        ["sdd_g82_visor_R","sdd_g82_visor_R", "Right Sun Visor"],
+		  ["sdd_g82_visor_L","sdd_g82_visor_L", "Left Sun Visor"],
+    ],
+	    "props": [
+        ["func",       "mesh",               "idRef:", "idX:", "idY:",  "baseRotation",            "rotation",               "translation",          "min", "max", "offset", "multiplier"],
+	{
+            "lightInnerAngle":0,
+            "lightOuterAngle":150,
+            "lightColor":{"r":235, "g":235, "b":255, "a":255},
+            "lightAttenuation":{"x":0, "y":1, "z":1},
+            "lightCastShadows":true,
+            "flareName":"vehicleHeadLightFlare",
+            "cookieName":"art/special/BNG_light_cookie_headlight.dds"
+            "texSize":512,
+            "shadowSoftness":0.5,
+        },
+        ["lampL",  "SPOTLIGHT", "rf1", "rf1r", "rf2", {"x":-162.743, "y":-165.993, "z":10.974}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":-0.087, "y":0.296, "z":-0.111},"lightRange":2,"lightBrightness":1.0,"flareScale":0.01,"deformGroup":"headlightglass_R_break"}],
+        ["lampR",  "SPOTLIGHT", "rf1", "rf1r", "rf2", {"x":169.304, "y":-155.951, "z":-21.077}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, 0, 0, 0, 1, {"baseTranslation":{"x":0.117, "y":0.240, "z":-0.113},"lightRange":2,"lightBrightness":1.0,"flareScale":0.01,"deformGroup":"headlightglass_R_break"}],
+       ],
+	"triggers": [
+        ["id", "label", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+             ["lampL", "Driver Lamp", "rf1", "rf1r", "rf2", "box", {"x":0.028, "y":-0.028, "z":0.028}, {"x":0.0, "y":75, "z":0.0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":-0.05, "y":0.03, "z":-0.09}]
+			 ["lampM", "Lamps", "rf1", "rf1r", "rf2", "box", {"x":0.028, "y":-0.028, "z":0.028}, {"x":0.0, "y":75, "z":0.0}, {"x":5, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.022, "y":0.013, "z":-0.09}]	
+			 ["lampR", "Passenger Lamp", "rf1", "rf1r", "rf2", "box", {"x":0.028, "y":-0.028, "z":0.028}, {"x":0.0, "y":75, "z":0.0}, {"x":5, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.1, "y":-0.004, "z":-0.08}]
+
+],
+    "triggerEventLinks": [
+        ["triggerId:triggers", "action", "targetEventId:events"],
+
+	["lampL", "action0", "lampL"]
+		["lampR", "action0", "lampR"]
+		["lampM", "action0", "lampM"]
+    ],
+"events": [
+    ["id", "title", "desc", "actions"],
+
+  ["lampL", "Toggle Lamp", "Toggle Left Lamp", {"onDown": "electrics.values.lampL_trigger = 1", "onUp": "electrics.values.lampL_trigger = 0", "order": 1}]
+	  ["lampR", "Toggle lamp", "Toggle Right Lamp", {"onDown": "electrics.values.lampR_trigger = 1", "onUp": "electrics.values.lampR_trigger = 0", "order": 1}]
+	  
+	    ["lampM", "Toggle lamp", "Toggle Right Lamp", {"onDown": "electrics.values.lampM_trigger = 1", "onUp": "electrics.values.lampM_trigger = 0", "order": 1}]
+	 
+],
+"glowMap":{
+      "sdd_g82_lamp_RR_glass":{"simpleFunction":{"lampL":1}, "off":"sdd_g82_lamp_RR_glass", "on":"sdd_g82_lamp_RR_glass_on", "on_intense":"sdd_g82_lamp_RR_glass_on"},
+	    "sdd_82_lamp_RR":{"simpleFunction":{"lampL":1}, "off":"sdd_82_lamp_RR", "on":"sdd_82_lamp_RR_on", "on_intense":"sdd_82_lamp_RR_on"},
+		 "sdd_g82_lamphousing_RR":{"simpleFunction":{"lampL":1}, "off":"sdd_g82_lamphousing_RR", "on":"sdd_g82_lamphousing_RR_on", "on_intense":"sdd_g82_lamphousing_RR_on"},
+		 
+		  "sdd_g82_lamp_LL_glass":{"simpleFunction":{"lampR":1}, "off":"sdd_g82_lamp_RR_glass", "on":"sdd_g82_lamp_RR_glass_on", "on_intense":"sdd_g82_lamp_RR_glass_on"},
+	    "sdd_82_lamp_LL":{"simpleFunction":{"lampR":1}, "off":"sdd_82_lamp_RR", "on":"sdd_82_lamp_RR_on", "on_intense":"sdd_82_lamp_RR_on"},
+		 "sdd_g82_lamphousing_LL":{"simpleFunction":{"lampR":1}, "off":"sdd_g82_lamphousing_RR", "on":"sdd_g82_lamphousing_RR_on", "on_intense":"sdd_g82_lamphousing_RR_on"},
+    },
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_roof.001", ["sdd_g82_body", "sdd_g82_roof"]],
+		  ["sdd_g82_lamp_R", ["sdd_g82_body", "sdd_g82_roof"]],
+		    ["sdd_g82_lamp_F", ["sdd_g82_body", "sdd_g82_roof"]],
+    ],
+},
+"sdd_g82_interiorpanels": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Interior Panels",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_interiorpanels",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_interior", ["sdd_g82_body"]],
+    ],
+},
+"sdd_g82_floor": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Interior Carpet",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_floor",
+	"slots":[
+        ["type", "default", "description"],
+        ["sdd_g82_floormats","sdd_g82_floormats", "Floor Mats"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_floor", ["sdd_g82_body", "sdd_g82_floor"]],
+    ],
+},
+"sdd_g82_radar": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Uniden Radar Detector",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_radar",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_radar_detector", ["sdd_g82_windshield"]],
+    ],
+	  "controller": [
+        ["fileName"],
+		 ["radardetector", {"materialName": "@sdd_g82_radarscreen", "textureFPS": 60,  "textureWidth": 256,
+        "textureHeight": 128, "htmlPath": "local://local/vehicles/sdd_g82/RadarScreen/radar.html"}],
+		],
+		
+		
+		
+"glowMap":{
+      "sdd_g82_radarscreen":{"simpleFunction":{"ignitionLevel":1}, "off":"RrpbrGlossBlack", "on":"sdd_g82_radarscreen", "on_intense":"sdd_g82_radarscreen"},
+    },
+},
+}

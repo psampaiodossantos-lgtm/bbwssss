@@ -1,0 +1,37 @@
+{
+    "header" : {
+        "version" : 1
+    },
+    "eventName" : "event:>Engine>mod_engine",
+    "samples" : 
+    [
+        [
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Idle_Dec_1100_ADPCM.wav", 650],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_07_Dec_1600_ADPCM.wav", 1600],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_12_Dec_2226_ADPCM.wav", 2226],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_11_Dec_2490_ADPCM.wav", 2490],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_08_Dec_2929_ADPCM.wav", 2929],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_09_Dec_3515_ADPCM.wav", 3515],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_10_Dec_4042_ADPCM.wav", 4042],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_05_Dec_4511_ADPCM.wav", 4511],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_04_Dec_5097_ADPCM.wav", 5097],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_03_Dec_5625_ADPCM.wav", 5625],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_02_Dec_6152_ADPCM.wav", 6152],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Dec_01_Dec_6738_ADPCM.wav", 6738]
+        ],
+        [
+           ["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_01_Acc_1326_ADPCM.wav", 1326],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_02_Acc_1880_ADPCM.wav", 1880],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_03_Acc_2376_ADPCM.wav", 2376],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_10_Acc_2984_ADPCM.wav", 2984],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_04_Acc_3644_ADPCM.wav", 3644],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_11_Acc_4218_ADPCM.wav", 4218],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_05_Acc_4775_ADPCM.wav", 4775],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_06_Acc_5402_ADPCM.wav", 5402],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_08_Acc_6237_ADPCM.wav", 6237],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_09_Acc_6914_ADPCM.wav", 6914],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_07_Dec_7307_ADPCM.wav", 7307],
+["art/sound/engine/I6TTM_European_Sport_2_Eng/Acc_12_Acc_7500_ADPCM.wav", 7500]
+        ]
+    ]
+}

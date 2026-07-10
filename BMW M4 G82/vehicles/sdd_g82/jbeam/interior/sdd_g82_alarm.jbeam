@@ -1,0 +1,15 @@
+{
+"sdd_g82_alarm": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Smart Alarm System",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_alarm",
+ "controller": [
+        ["fileName"],
+		["alarm", {}],
+		
+		],
+},
+}

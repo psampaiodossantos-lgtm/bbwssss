@@ -1,0 +1,42 @@
+{
+"sdd_g82_licenseplate_F": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front License Plate",
+        "value":0,
+    },
+    "slotType" : "sdd_g82_licenseplate_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["sdd_g82_bumper_F"],[],{"pos":{"x":0.0, "y":-2.17, "z":0.5}, "rot":{"x":6, "y":0, "z":0}, "scale":{"x":1, "y":1, "z":1}}],
+    ],
+},
+"sdd_g82_licenseplate_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear License Plate",
+        "value":0,
+    },
+    "slotType" : "sdd_g82_licenseplate_R",
+	"slots": [
+        ["type", "default", "description"],
+        ["sdd_g82_licenseplateframe_R","sdd_g82_licenseplateframe_R", "Rear License Plate Frame"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["licenseplate", ["sdd_g82_trunk"],[],{"pos":{"x":0.0, "y":2.5, "z":0.82}, "rot":{"x":15, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+    ],
+},
+"sdd_g82_licenseplateframe_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear License Plate Frame",
+        "value":0,
+    },
+    "slotType" : "sdd_g82_licenseplateframe_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_plateframe", ["sdd_g82_trunk"],[],{"pos":{"x":0.0, "y":2.5, "z":0.82}, "rot":{"x":15, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+    ],
+},
+}

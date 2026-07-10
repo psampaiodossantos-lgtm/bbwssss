@@ -1,0 +1,26 @@
+{
+"sdd_g82_kit_R_adro2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"ADRO Rear Kit",
+        "value":600,
+    },
+    "slotType" : "sdd_g82_kit_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_kit_R_adro2", ["sdd_g82_body"]],
+    ],
+},
+"sdd_g82_kit_R_drift": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Drift Rear Kit",
+        "value":600,
+    },
+    "slotType" : "sdd_g82_kit_R",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_kit_R_drift", ["sdd_g82_body"]],
+    ],
+},
+}

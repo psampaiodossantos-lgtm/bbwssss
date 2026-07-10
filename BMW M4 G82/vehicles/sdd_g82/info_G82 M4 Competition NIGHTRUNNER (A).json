@@ -1,0 +1,54 @@
+{
+  "0-100 km/h": 2.4,
+  "0-100 mph": 4.8,
+  "0-120 mph": 6.2,
+  "0-200 km/h": 7.3,
+  "0-60 mph": 2.2,
+  "100-0 km/h": 30.5,
+  "100-200 km/h": 4.9,
+  "60-0 mph": 101,
+  "60-100 mph": 2.6,
+  "60-120 mph": 4.0,
+  "Body Style": "Coupe",
+  "BoundingBox": [
+    [
+      -0.73,
+      -2.12,
+      -0.165
+    ],
+    [
+      1.39,
+      2.33,
+      1.16
+    ]
+  ],
+  "Braking G": 1.17,
+  "Config Type": "Modified",
+  "Configuration": "G82 M4 Competition NIGHTRUNNER (A)",
+  "Description": "Underground street racing legend with built S58 engine featuring a turbos, forged internals, methanol injection, and advanced cooling. Running E85 fuel, strengthened AWD system, custom ECU, and reinforced transmission with launch control. Inconspicuous exterior maintains stealth during night operations.",
+  "Drag Times": {
+    "time_1000": 8.15,
+    "time_1_4": 9.20,
+    "time_1_8": 5.95,
+    "time_330": 3.90,
+    "time_60": 1.60,
+    "velAt_1_4": 64.80,
+    "velAt_1_8": 50.60
+  },
+  "Drivetrain": "AWD",
+  "Fuel Type": "E85",
+  "Induction Type": "Twin Turbo",
+  "Off-Road Score": 35,
+  "Population": 5,
+  "Power": 1000,
+  "PowerPeakRPM": "7000",
+  "Propulsion": "ICE",
+  "Top Speed": 96.56,
+  "Torque": 850,
+  "TorquePeakRPM": "3500 - 6500",
+  "Transmission": "Automatic",
+  "Value": 175000,
+  "Weight": 3750,
+  "Weight/Power": 3.75,
+  "defaultPaintName1": "Black saphire metallic"
+}

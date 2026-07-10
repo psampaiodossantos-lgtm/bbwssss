@@ -1,0 +1,820 @@
+{
+"sdd_f82_transmission_zf8": {
+    "information":{
+        "authors":"Nic",
+        "name":"ZF8HP51 Automatic Transmission",
+        "value":2800,
+    },
+    "slotType": "sdd_g82_transmission",
+    "slots": [
+        ["type", "default", "description"],
+        ["hp52_converter","etk_converter_bp_3","Torque Converter", {"coreSlot":true}],
+        ["sdd_g82_transfer_case","sdd_g82_transfer_case_RWD", "Transfer Case"],
+        ["hp52_tcu","hp52_tcu", "Transmission Management", {"coreSlot":true}],
+		   ["sdd_g82_shifter_A","sdd_g82_shifter_A", "Shifter"],
+
+    ],
+    "powertrain": [
+        ["type", "name", "inputName", "inputIndex"],
+        ["torqueConverter", "torqueConverter", "mainEngine", 1],
+        ["automaticGearbox", "gearbox", "torqueConverter", 1],
+    ],
+    "gearbox": {
+        "uiName":"Gearbox",
+        "gearRatios":[-3.712, 0, 5.250 , 3.360, 2.172, 1.720, 1.316, 1.0, 0.822, 0.640],
+        "parkLockTorque":2000,
+        "oneWayViscousCoef":80,
+        "gearChangeTime": 0.1,
+        "shiftEfficiency":1,
+        "friction": 1.41,
+        "dynamicFriction": 0.0014,
+        "torqueLossCoef": 0.0006,
+        "gearboxNode:":["tra1"],
+    },
+"vehicleController": {
+    "automaticModes": "PRNDSM",
+    "crawlerGearIndex": 1,
+    "shiftDownRPMOffsetCoef": 1.15,
+    "calculateOptimalLoadShiftPoints": true,
+    "transmissionGearChangeDelay": 0.5,
+    "aggressionHoldOffThrottleDelay": 2.5,
+    "aggressionSmoothingUp": 2,
+    "aggressionSmoothingDown": 0.25,
+    "gearboxDecisionSmoothingUp": 2,
+    "gearboxDecisionSmoothingDown": 2,
+    "lowShiftDownRPM": [0, 0, 0, 650, 650, 850, 1050, 1150, 1250, 1300],
+    "lowShiftUpRPM": [0, 0, 950, 1300, 1650, 1800, 1900, 2000, 2000],
+    "maxGearChangeTime": 0.6,
+    "minGearChangeTime": 0.3,
+    "sportGearChangeTime": 0.1,
+    "throttleCoefWhileShifting": 0.5,
+    "autoDownShiftMinGear": 3,
+    "torqueConverterLockupRPM": 700,
+    "torqueConverterLockupRange": 200,
+    "torqueConverterDelayLockupMinThrottle": 0.15,
+    "torqueConverterDelayLockupMaxThrottle": 0.85,
+    "torqueConverterThrottleLockupRange": 700,
+    "torqueConverterlockupIdleCoef": 1.2,
+    "modernATRevThrottle": 0.9,
+    "lockupAMTCreep": 0.10,
+    "lockupAMTBrakeThreshold": 0.15,
+    "clutchLaunchStartRPM": 3000,  // Slightly below two-step for buildup
+    "clutchLaunchTargetRPM": 3500  // Matches two-step limit
+},
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_transmission", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--8 Speed Auto--
+         {"selfCollision":false},
+         {"collision":true},
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"group":"etk_transmission"},
+         {"nodeWeight":42},
+         ["tra1", 0.00000, -0.68013, 0.37500],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //--TRANSMISSION CONE--
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":15001000,"beamDamp":500},
+          {"beamDeform":250000,"beamStrength":"FLT_MAX"},
+          ["tra1","e1r"],
+          ["tra1","e1l"],
+          ["tra1","e3r"],
+          ["tra1","e3l"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+},
+"S58_DCT": {
+    "information":{
+        "authors":"B.P",
+        "name":"8HP76Z DCT Transmission",
+        "value":2800,
+    },
+    "slotType": "sdd_g82_transmission",
+    "slots": [
+        ["type", "default", "description"],
+        ["sdd_g82_transfer_case2","sdd_g82_transfer_case_RWD2", "Transfer Case"],
+        ["dct_tcu","dct_tcu", "Transmission Management", {"coreSlot":true}],
+		  ["sdd_g82_shifter_A","sdd_g82_shifter_A", "Shifter"],
+    ],
+    "powertrain": [
+        ["type", "name", "inputName", "inputIndex"],
+        ["dctGearbox", "gearbox", "mainEngine", 1],
+        
+    ],
+    "gearbox": {
+        "uiName":"Gearbox",
+        "gearRatios":[-3.59, 0, 5.50, 3.52, 2.20, 1.72, 1.31, 1.0, 0.82, 0.64],
+        "friction": 1.24,
+        "dynamicFriction": 0.0012,
+        "torqueLossCoef": 0.0,
+        "parkLockTorque":2000,
+        "additionalEngineInertia":0,
+        "gearboxNode:":["tra1"],
+
+        "gearWhineCoefsInput":  [0.60, 0.00, 0.13, 0.13, 0.13, 0.13, 0.13, 0.13, 0.13],
+        "gearWhineCoefsOutput": [0.00, 0.00, 0.27, 0.27, 0.27, 0.27, 0.27, 0.27, 0.27],
+        "gearWhineInputEvent": "event:>Vehicle>Transmission>helical_01>twine_in_tuned",
+        "gearWhineOutputEvent": "event:>Vehicle>Transmission>helical_01>twine_out_tuned",
+    },
+	 "vehicleController": {
+    "automaticModes": "PRNDSM",
+    "shiftDownRPMOffsetCoef": 1.15,
+    "calculateOptimalLoadShiftPoints": true,
+    "transmissionGearChangeDelay": 0.25,
+    "aggressionHoldOffThrottleDelay": 2.5,
+    "aggressionSmoothingUp": 2,
+    "aggressionSmoothingDown": 0.2,
+    "gearboxDecisionSmoothingUp": 2,
+    "gearboxDecisionSmoothingDown": 2,
+    "lowShiftDownRPM": [0, 0, 0, 850, 1000, 1100, 1300, 1350, 1400, 1450],
+    "lowShiftUpRPM": [0, 0, 1650, 1700, 1750, 1800, 1850, 1900, 1950],
+    "clutchLaunchStartRPM": 1500,
+    "clutchLaunchTargetRPM": 2200,
+    "dctClutchTime": 0.025,
+    "dctClutchMaxTime": 0.5,
+    "autoDownShiftMinGear": 2,
+    "revMatchThrottle": 0.5,
+    "clutchCreep": 0.10,
+    "clutchCreepBrakeThreshold": 0.15
+}
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_transmission", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--8 Speed Auto--
+         {"selfCollision":false},
+         {"collision":true},
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"group":"etk_transmission"},
+         {"nodeWeight":42},
+         ["tra1", 0.00000, -0.68013, 0.37500],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //--TRANSMISSION CONE--
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":15001000,"beamDamp":500},
+          {"beamDeform":250000,"beamStrength":"FLT_MAX"},
+          ["tra1","e1r"],
+          ["tra1","e1l"],
+          ["tra1","e3r"],
+          ["tra1","e3l"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+},
+"sdd_g82_transmission_6M": {
+    "information": {
+        "authors": "BeamNG",
+        "name": "Getrag 6-speed Manual Transmission",
+        "value": 700
+    },
+    "slotType": "sdd_g82_transmission",
+    "slots": [
+        ["type", "default", "description"],
+        ["etk_flywheel", "etk_flywheel", "Flywheel", {"coreSlot": true}],
+         ["sdd_g82_transfer_case2","sdd_g82_transfer_case_RWD2", "Transfer Case"],
+		  ["sdd_g82_shifter_M","sdd_g82_shifter_M", "Shifter"],
+    ],
+    "powertrain": [
+        ["type", "name", "inputName", "inputIndex"],
+        ["frictionClutch", "clutch", "mainEngine", 1],
+        ["manualGearbox", "gearbox", "clutch", 1]
+    ],
+    "gearbox": {
+        "uiName": "Gearbox",
+        "gearRatios": [-3.73, 0, 4.11, 2.32, 1.54, 1.18, 1.00, 0.85], // Updated to G82 M4 Comp specs
+        "friction": 1.10, // Slightly reduced for efficiency (M4’s refined unit)
+        "dynamicFriction": 0.0011, // Adjusted for smoother power delivery
+        "torqueLossCoef": 0.012, // Lowered to reflect modern transmission efficiency
+        "gearboxNode:": ["tra1"],
+        "gearWhineCoefsInput": [0.60, 0.00, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12], // Unchanged, reasonable for whine
+        "gearWhineCoefsOutput": [0.00, 0.00, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24], // Unchanged
+        "gearWhineInputEvent": "event:>Vehicle>Transmission>helical_01>twine_in",
+        "gearWhineOutputEvent": "event:>Vehicle>Transmission>helical_01>twine_out",
+        "visualPositionRelativeParent": [0, 0.4, 0]
+    },
+    "vehicleController": {
+        "shiftDownRPMOffsetCoef": 1.1, // Slightly tighter for M4’s responsive feel
+        "calculateOptimalLoadShiftPoints": true,
+        "lowShiftDownRPM": [0, 0, 0, 1600, 1800, 2000, 2200, 2400], // Tuned for S58’s torque band
+        "lowShiftUpRPM": [0, 0, 3500, 3400, 3300, 3200, 3100], // Higher RPMs for performance
+        "clutchLaunchStartRPM": 2500, // Matches S58’s torque onset
+        "clutchLaunchTargetRPM": 3500 // Optimized for launch control/two-step
+    },
+   "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_transmission", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--8 Speed Auto--
+         {"selfCollision":false},
+         {"collision":true},
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"group":"etk_transmission"},
+         {"nodeWeight":42},
+         ["tra1", 0.00000, -0.68013, 0.37500],
+         {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0},
+        {"beamSpring": 15001000, "beamDamp": 500},
+        {"beamDeform": 250000, "beamStrength": "FLT_MAX"},
+        ["tra1", "e1r"],
+        ["tra1", "e1l"],
+        ["tra1", "e3r"],
+        ["tra1", "e3l"],
+        {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0}
+    ]
+},
+"etk_converter_2": {
+    "information": {
+        "authors": "Nic",
+        "name": "BNP Stage 1 Converter",
+        "value": 150
+    },
+    "slotType": "hp52_converter",
+    "torqueConverter": {
+        "uiName": "Torque Converter",
+        "converterDiameter": 0.261,
+        "converterStiffness": 9.9,
+        "couplingAVRatio": 0.9,
+        "stallTorqueRatio": 0.51,
+        "lockupClutchTorque": 10000,
+        "additionalEngineInertia": 0,
+        "visualPositionRelativeParent": [0, 0.4, 0],
+        "kFactorSmoothing": 200
+    },
+    "vehicleController": {
+        "torqueConverterLockupRPM": 1200,
+        "torqueConverterLockupMinGear": 1,
+        "torqueConverterHasPartialLockup": true,
+        "torqueConverterMinPartialLockupRatio": 1.0,
+        "torqueConverterAMTRevMargin": 0.05,  // Added for AMT rev-matching
+        "torqueConverterAMTCreep": 0.10,      // Added for idle creep
+        "torqueConverterAMTBrakeThreshold": 0.15  // Added for creep disable with brake
+		
+		"clutchLaunchStartRPM": 2000, 
+		"clutchLaunchTargetRPM": 3000 
+    }
+},
+"etk_converter_bp_1": {
+    "information": {
+        "authors": "Nic",
+        "name": "BNP Stage 2 Converter",
+        "value": 150
+    },
+    "slotType": "hp52_converter",
+    "torqueConverter": {
+        "uiName": "Torque Converter",
+        "converterDiameter": 0.261,
+        "converterStiffness": 9.9,
+        "couplingAVRatio": 0.9,
+        "stallTorqueRatio": 0.51,
+        "lockupClutchTorque": 10000,
+        "additionalEngineInertia": 0,
+        "visualPositionRelativeParent": [0, 0.4, 0],
+        "kFactorSmoothing": 200
+    },
+    "vehicleController": {
+        "torqueConverterLockupRPM": 3300,  // Higher than Stage 1 for performance
+        "torqueConverterLockupMinGear": 1,
+        "torqueConverterHasPartialLockup": true,
+        "torqueConverterMinPartialLockupRatio": 1.0,
+        "torqueConverterAMTRevMargin": 0.05,
+        "torqueConverterAMTCreep": 0.10,
+        "torqueConverterAMTBrakeThreshold": 0.15
+		
+		"clutchLaunchStartRPM": 2000, 
+		"clutchLaunchTargetRPM": 3000 
+    }
+},
+"etk_converter_bp_3": {
+    "information": {
+        "authors": "Nic",
+        "name": "BNP Stock Converter",
+        "value": 150
+    },
+    "slotType": "hp52_converter",
+    "torqueConverter": {
+        "uiName": "Torque Converter",
+        "converterDiameter": 0.295,
+        "converterStiffness": 10,
+        "couplingAVRatio": 0.9,
+        "stallTorqueRatio": 1.8,
+        "lockupClutchTorque": 540,
+        "additionalEngineInertia": 0.14,
+        "visualPositionRelativeParent": [0, 0.4, 0]
+    },
+    "vehicleController": {
+        "torqueConverterLockupRPM": 1300,
+        "torqueConverterLockupMinGear": 1,
+        "torqueConverterHasPartialLockup": true,
+        "torqueConverterMinPartialLockupRatio": 0.5,
+        "torqueConverterAMTRevMargin": 0.05,
+        "torqueConverterAMTCreep": 0.10,
+        "torqueConverterAMTBrakeThreshold": 0.15
+		"clutchLaunchStartRPM": 2000, 
+		"clutchLaunchTargetRPM": 3000 
+    }
+},
+"hp52_tcu": {
+  "information":{
+        "authors":"Nic",
+        "name":"ZF8 TCU",
+        "value":2800,
+    },
+    "slotType": "hp52_tcu",
+    "slots": [
+        ["type", "default", "description"],  
+        ["xhp_stage", "dct_xhp_stage0", "xHP Transmission Tune", {"coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["TMS", ["etk800_body"]],
+    ],
+},
+"etk_converter_bp_4": {
+    "information": {
+        "authors": "Nic",
+        "name": "BNP Stage 3 Converter",
+        "value": 150
+    },
+    "slotType": "hp52_converter",
+    "torqueConverter": {
+        "uiName": "Torque Converter",
+        "converterDiameter": 0.261,
+        "converterStiffness": 10.9,  // Stiffer than Stage 2
+        "couplingAVRatio": 0.9,
+        "stallTorqueRatio": 0.47,  // Lower than Stage 2 for higher RPM efficiency
+        "lockupClutchTorque": 10000,
+        "additionalEngineInertia": 0,
+        "visualPositionRelativeParent": [0, 0.4, 0],
+        "kFactorSmoothing": 200
+    },
+    "vehicleController": {
+        "torqueConverterLockupRPM": 3500,  // Highest for max performance
+        "torqueConverterLockupMinGear": 1,
+        "torqueConverterHasPartialLockup": false,  // Full lockup only
+        "torqueConverterMinPartialLockupRatio": 1.0,
+        "torqueConverterAMTRevMargin": 0.05,
+        "torqueConverterAMTCreep": 0.10,
+        "torqueConverterAMTBrakeThreshold": 0.15
+		"clutchLaunchStartRPM": 2000, 
+		"clutchLaunchTargetRPM": 3000 
+    }
+},
+"xhp_stage0": {
+    "information": {
+        "authors": "Nic",
+        "name": "Stock",
+        "value": 2800
+    },
+    "slotType": "xhp_stage",
+    "vehicleController": {
+        "automaticModes": "PRNDSM",
+        "shiftDownRPMOffsetCoef": 1.15,
+        "calculateOptimalLoadShiftPoints": true,
+        "transmissionGearChangeDelay": 0.5,
+        "aggressionHoldOffThrottleDelay": 2.5,
+        "aggressionSmoothingUp": 2,
+        "aggressionSmoothingDown": 0.2,
+        "gearboxDecisionSmoothingUp": 2,
+        "gearboxDecisionSmoothingDown": 2,
+        "lowShiftDownRPM": 1300,
+        "lowShiftUpRPM": 2100,
+        "maxGearChangeTime": 0.6,
+        "minGearChangeTime": 0.3,
+        "sportGearChangeTime": 0.1,
+        "throttleCoefWhileShifting": 0.5,
+        "modernATRevThrottle": 0.9,
+        "lockupAMTCreep": 0.10,
+        "lockupAMTBrakeThreshold": 0.15
+		"clutchLaunchStartRPM": 2000, 
+		"clutchLaunchTargetRPM": 3000 
+        },
+},
+"xhp_stage1": {
+    "information": {
+        "authors": "Nic",
+        "name": "Stage 1",
+        "value": 2800
+    },
+    "slotType": "xhp_stage",
+    "vehicleController": {
+        "automaticModes": "PRNDSM",
+        "shiftDownRPMOffsetCoef": 1.05,  // Slightly more aggressive than Stock (1.15)
+        "calculateOptimalLoadShiftPoints": true,
+        "transmissionGearChangeDelay": 0.5,  // Matches Stock
+        "aggressionHoldOffThrottleDelay": 2.0,  // Slightly reduced from Stock (2.5)
+        "aggressionSmoothingUp": 3,  // Smoother than Stock (2)
+        "aggressionSmoothingDown": 0.2,  // Matches Stock
+        "gearboxDecisionSmoothingUp": 2,
+        "gearboxDecisionSmoothingDown": 2,
+        "lowShiftDownRPM": 1300,
+        "lowShiftUpRPM": 2100,
+        "maxGearChangeTime": 0.6,
+        "minGearChangeTime": 0.3,
+        "sportGearChangeTime": 0.07,  // Faster than Stock (0.1)
+        "throttleCoefWhileShifting": 0.6,  // Slightly higher than Stock (0.5)
+        "modernATRevThrottle": 0.9,
+        "lockupAMTCreep": 0.10,
+        "lockupAMTBrakeThreshold": 0.15
+		"clutchLaunchStartRPM": 2000, 
+		"clutchLaunchTargetRPM": 3000 
+        },
+	    "mainEngine": {
+        "shiftAfterFireVolumeCoef": 1.5,
+        "shiftAfterFireCoef": 1.5
+    }
+},
+"xhp_stage2": {
+    "information": {
+        "authors": "Nic",
+        "name": "Stage 2",
+        "value": 2800
+    },
+    "slotType": "xhp_stage",
+    "vehicleController": {
+        "automaticModes": "PRNDSM",
+        "shiftDownRPMOffsetCoef": 0.9,  // More aggressive than Stage 1 (1.05)
+        "calculateOptimalLoadShiftPoints": false,  // Disabled for custom tuning
+        "transmissionGearChangeDelay": 0.5,
+        "aggressionHoldOffThrottleDelay": 1.0,  // Sharper than Stage 1 (2.0)
+        "aggressionSmoothingUp": 5,  // Much smoother upshifts
+        "aggressionSmoothingDown": 0.2,
+        "gearboxDecisionSmoothingUp": 2,
+        "gearboxDecisionSmoothingDown": 2,
+        "lowShiftDownRPM": 1300,
+        "lowShiftUpRPM": 2100,
+        "maxGearChangeTime": 0.6,
+        "minGearChangeTime": 0.3,
+        "sportGearChangeTime": 0.03,  // Very fast shifts
+        "throttleCoefWhileShifting": 0.8,  // Higher than Stage 1 (0.6)
+        "modernATRevThrottle": 1.0,  // Slightly more aggressive than Stock (0.9)
+        "lockupAMTCreep": 0.10,
+        "lockupAMTBrakeThreshold": 0.15
+		"clutchLaunchStartRPM": 2000, 
+		"clutchLaunchTargetRPM": 3000 
+    }
+},
+"xhp_stage03": {
+    "information": {
+        "authors": "Nic",
+        "name": "Stage 3",
+        "value": 2800
+    },
+    "slotType": "xhp_stage",
+    "controller": [
+        ["fileName"],
+        ["transbrake", {}]
+    ],
+    "vehicleController": {
+        "automaticModes": "PRNSM",  // Drops 'D' for max performance
+        "shiftDownRPMOffsetCoef": 1.15,  // Matches Stock for balance
+        "calculateOptimalLoadShiftPoints": true,
+        "transmissionGearChangeDelay": 0.5,
+        "aggressionHoldOffThrottleDelay": 0.1,  // Extremely quick response
+        "aggressionSmoothingUp": 1,  // Sharpest upshifts
+        "aggressionSmoothingDown": 0.0,  // Instant downshifts
+        "gearboxDecisionSmoothingUp": 1,  // Reduced smoothing
+        "gearboxDecisionSmoothingDown": 1,
+        "lowShiftDownRPM": 1300,
+        "lowShiftUpRPM": 2100,
+        "maxGearChangeTime": 0.6,
+        "minGearChangeTime": 0.3,
+        "sportGearChangeTime": 0.00001,  // Near-instant shifts
+        "throttleCoefWhileShifting": 0.5,  // Matches Stock for control
+        "ignitionCutTime": 0.00001,  // Ultra-fast upshifts
+        "modernATRevThrottle": 1.2,  // Most aggressive rev-matching
+        "lockupAMTCreep": 0.10,
+        "lockupAMTBrakeThreshold": 0.15
+		"clutchLaunchStartRPM": 2000, 
+		"clutchLaunchTargetRPM": 3000 
+    },
+    "mainEngine": {
+        "shiftAfterFireVolumeCoef": 0.5,
+        "shiftAfterFireCoef": 0.5
+    }
+},
+"sdd_g82_transfer_case_RWD": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Transfer Case",
+        "value":300,
+    },
+    "slotType" : "sdd_g82_transfer_case",
+    "powertrain" : [
+        ["type", "name", "inputName", "inputIndex"],
+        ["shaft", "transfercase", "gearbox", 1, {"friction":0.2, "dynamicFriction":0.00018, "visualPositionRelativeParent":[0,0.6,0], "uiName":"Rear Output Shaft"}],
+    ],
+	   "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_transfercase", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--tcase weight--
+         {"selfCollision":false},
+         {"collision":false},
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"group":"etk_transmission"},
+         {"nodeWeight":20},
+         ["tcase", 0.13000, -0.75013, 0.33000],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":1500600,"beamDamp":60},
+          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          ["tcase","e1r"],
+          ["tcase","e3r"],
+          ["tcase","e1l"],
+          ["tcase","e3l"],
+          ["tcase","tra1"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+},
+"sdd_g82_transfer_case_AWD": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"X-Drive Transfer Case",
+        "value":1650,
+    },
+    "slotType" : "sdd_g82_transfer_case",
+    "controller": [
+        ["fileName"],
+        ["driveModes", {"name":"transfercaseControl"}],
+        ["4wd", {"driveModesTransfercaseNames":["transfercaseControl"]}]
+    ],
+	   "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_transfercase", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+    ],
+    "transfercaseControl":{
+        "uiName": "Drive Mode"
+        "quickAccessTitle":"Drive Mode"
+        "quickAccessIcon":"radial_highrangebox"
+        "quickAccessLevel":"/powertrain/"
+        "enabledModes":["RWD", "AWD"]
+        "defaultMode": "AWD"
+        "modes": {
+            "RWD": {
+                "name": "X-Drive OFF",
+                "order": 10,
+                "settings": [
+                    ["type"],
+                    ["powertrainDeviceMode", {"deviceName":"transfercase", "mode":"disconnected"}],
+                    ["electricsValue", {"electricsName":"transfercase_state", "value":1}],
+                    ["simpleControlButton", {"buttonId":"transfercase", "icon":"powertrain_transfercase_high-2", "uiName":"Drive Mode"}],
+                    ["quickAccess", {"icon":"powertrain_transfercase_high-2"}]
+                ],
+            },
+            "AWD": {
+                "name": "X-Drive ON",
+                "order": 20,
+                "settings": [
+                    ["type"],
+                    ["powertrainDeviceMode", {"deviceName":"transfercase", "mode":"connected"}],
+                    ["electricsValue", {"electricsName":"transfercase_state", "value":0.33}],
+                    ["simpleControlButton", {"buttonId":"transfercase", "icon":"powertrain_transfercase_high-4", "uiName":"Drive Mode"}],
+                    ["quickAccess", {"icon":"powertrain_transfercase_high-4"}]
+                ],
+            },
+        }
+    },
+    "powertrain" : [
+        ["type", "name", "inputName", "inputIndex"],
+        ["splitShaft", "transfercase", "gearbox", 1, {"splitType":"locked", "visualPositionRelativeParent":[0,0.6,0], "primaryOutputID":1, "lockTorque":3000, "friction":0.35, "dynamicFriction":0.00039, "torqueLossCoef":0.02, "uiName":"Electrically Clutched Torque Splitter", "defaultVirtualInertia":0.1, "canDisconnect":true}],
+    ],
+	   "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_transfercase", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"selfCollision":false},
+         {"collision":false},
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"group":"etk_transmission"},
+         {"nodeWeight":36},
+         ["tcase", 0.13, -0.43, 0.33],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":1500600,"beamDamp":60},
+          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          ["tcase","e1r"],
+          ["tcase","e3r"],
+          ["tcase","e1l"],
+          ["tcase","e3l"],
+          ["tcase","tra1"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+},
+"sdd_g82_transfer_case_RWD2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Transfer Case",
+        "value":300,
+    },
+    "slotType" : "sdd_g82_transfer_case2",
+    "powertrain" : [
+        ["type", "name", "inputName", "inputIndex"],
+        ["shaft", "transfercase", "gearbox", 1, {"friction":0.2, "dynamicFriction":0.00018, "visualPositionRelativeParent":[0,0.6,0], "uiName":"Rear Output Shaft"}],
+    ],
+	   "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_transfercase", ["etk_engine","etk_transmission"],[]{"pos":{"x":0,"y":0,"z":0}}],
+    ],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--tcase weight--
+         {"selfCollision":false},
+         {"collision":false},
+         {"nodeMaterial":"|NM_METAL"},
+         {"frictionCoef":0.5},
+         {"group":"etk_transmission"},
+         {"nodeWeight":20},
+         ["tcase", 0.13, -0.43, 0.33],
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":1500600,"beamDamp":60},
+          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          ["tcase","e1r"],
+          ["tcase","e3r"],
+          ["tcase","e1l"],
+          ["tcase","e3l"],
+          ["tcase","tra1"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+},
+"dct_tcu": {
+  "information":{
+        "authors":"Nic",
+        "name":"TCU",
+        "value":2800,
+    },
+    "slotType": "dct_tcu",
+    "slots": [
+        ["type", "default", "description"],  
+        ["dct_xhp_stage", "xhp_stage0", "xHP Transmission Tune", {"coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["TMS", ["etk800_body"]],
+    ],
+},
+"dct_xhp_stage0": {
+     "information":{
+        "authors":"Nic",
+        "name":"Stock",
+        "value":2800,
+    },
+    "slotType": "dct_xhp_stage",
+    "vehicleController": {
+    "shiftLogicName": "dctGearboxLogicmod",
+    "automaticModes": "PRNDSM",
+    "shiftDownRPMOffsetCoef": 1.15,
+    "calculateOptimalLoadShiftPoints": true,
+    "transmissionGearChangeDelay": 0.25,
+    "aggressionHoldOffThrottleDelay": 2.5,
+    "aggressionSmoothingUp": 2,
+    "aggressionSmoothingDown": 0.2,
+    "gearboxDecisionSmoothingUp": 2,
+    "gearboxDecisionSmoothingDown": 2,
+    "lowShiftDownRPM": [0, 0, 0, 850, 1000, 1100, 1300, 1350, 1400, 1450],
+    "lowShiftUpRPM": [0, 0, 1650, 1700, 1750, 1800, 1850, 1900, 1950],
+    "clutchLaunchStartRPM": 1500,
+    "clutchLaunchTargetRPM": 2200,
+    "dctClutchTime": 0.025,
+    "dctClutchMaxTime": 0.5,
+    "autoDownShiftMinGear": 2,
+    "revMatchThrottle": 0.5,
+    "clutchCreep": 0.10,
+    "clutchCreepBrakeThreshold": 0.15
+},
+},
+"dct_xhp_stage1": {
+    "information": {
+        "authors": "Nic",
+        "name": "Stage 1",
+        "value": 2800
+    },
+    "slotType": "dct_xhp_stage",
+    "vehicleController": {
+        "automaticModes": "PRNDSM",
+        "calculateOptimalLoadShiftPoints": true,
+        "shiftDownRPMOffsetCoef": 1.35,  // Mild increase from Stock (1.15)
+        "transmissionGearChangeDelay": 0.2,  // Slightly faster than Stock (0.25)
+        "aggressionHoldOffThrottleDelay": 1.5,  // Reduced from Stock (2.5)
+        "aggressionSmoothingUp": 1.8,  // Slightly sharper than Stock (2)
+        "aggressionSmoothingDown": 0.18,  // More responsive than Stock (0.15)
+        "gearboxDecisionSmoothingUp": 2,
+        "gearboxDecisionSmoothingDown": 2,
+        "lowShiftDownRPM": 1300,
+        "lowShiftUpRPM": 2100,
+        "clutchLaunchStartRPM": 2000,
+        "clutchLaunchTargetRPM": 2500,
+        "dctClutchTime": 0.02,  // Faster than Stock (0.025)
+        "dctClutchMaxTime": 0.5,
+        "clutchCreep": 0.10,
+        "clutchCreepBrakeThreshold": 0.15,
+        "revMatchThrottle": 0.5
+     },
+	    "mainEngine": {
+        "shiftAfterFireVolumeCoef": 1.5,
+        "shiftAfterFireCoef": 1.5
+    }
+},
+"dct_xhp_stage2": {
+    "information": {
+        "authors": "Nic",
+        "name": "Stage 2",
+        "value": 2800
+    },
+    "slotType": "dct_xhp_stage",
+    "vehicleController": {
+        "automaticModes": "PRNDSM",
+        "calculateOptimalLoadShiftPoints": true,
+        "shiftDownRPMOffsetCoef": 1.55,  // More aggressive than Stage 1 (1.35)
+        "transmissionGearChangeDelay": 0.35,  // Adjusted for sharper response
+        "aggressionHoldOffThrottleDelay": 0.75,  // Sharper than Stage 1 (1.5)
+        "aggressionSmoothingUp": 1.3,  // Closer to Stage 3 (1)
+        "aggressionSmoothingDown": 0.2,  // Matches Stage 3 responsiveness
+        "gearboxDecisionSmoothingUp": 2,
+        "gearboxDecisionSmoothingDown": 2,
+        "lowShiftDownRPM": 1300,
+        "lowShiftUpRPM": 2100,
+        "clutchLaunchStartRPM": 2000,
+        "clutchLaunchTargetRPM": 2500,
+        "dctClutchTime": 0.005,  // Much faster than Stage 1 (0.02)
+        "dctClutchMaxTime": 0.5,
+        "ignitionCutTime": 0.01,  // Introduced for faster upshifts
+        "clutchCreep": 0.10,
+        "clutchCreepBrakeThreshold": 0.15,
+        "revMatchThrottle": 0.5  // Initial rev-match value
+    },
+	    "mainEngine": {
+        "shiftAfterFireVolumeCoef": 1.5,
+        "shiftAfterFireCoef": 1.5
+    }
+},
+"dct_xhp_stage03": {
+    "information": {
+        "authors": "Nic",
+        "name": "Stage 3",
+        "value": 2800
+    },
+    "slotType": "dct_xhp_stage",
+    "controller": [
+        ["fileName"]
+    ],
+    "vehicleController": {
+        "automaticModes": "PRNDSM",
+        "calculateOptimalLoadShiftPoints": true,
+        "shiftDownRPMOffsetCoef": 1.75,  // Most aggressive (from original)
+        "transmissionGearChangeDelay": 0.5,  // Matches original for max performance
+        "aggressionHoldOffThrottleDelay": 0.05,  // Extremely quick response
+        "aggressionSmoothingUp": 1,  // Sharpest upshifts
+        "aggressionSmoothingDown": 0.2,  // Matches Stage 2
+        "gearboxDecisionSmoothingUp": 2,
+        "gearboxDecisionSmoothingDown": 2,
+        "lowShiftDownRPM": 1300,
+        "lowShiftUpRPM": 2100,
+        "clutchLaunchStartRPM": 2000,
+        "clutchLaunchTargetRPM": 2500,
+        "dctClutchTime": 0.000001,  // Extremely fast (from original)
+        "dctClutchMaxTime": 0.5,
+        "ignitionCutTime": 0.001,  // Ultra-fast upshifts
+        "clutchCreep": 0.10,
+        "clutchCreepBrakeThreshold": 0.15,
+        "revMatchThrottle": 1  // Max rev-matching throttle
+    },
+    "mainEngine": {
+        "shiftAfterFireVolumeCoef": 1.5,
+        "shiftAfterFireCoef": 1.5
+    }
+},
+}

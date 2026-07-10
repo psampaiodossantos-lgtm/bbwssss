@@ -1,0 +1,89 @@
+{
+"sdd_g82_grille_F": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Stock Front Grilles",
+        "value":200,
+    },
+    "slotType" : "sdd_g82_grille_F",
+    "slots": [
+        ["type", "default", "description"],
+        ["sdd_g82_grillebadge_F","sdd_g82_grillebadge_F", "Front Grille Emblem"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_grille_F", ["sdd_g82_bumper_F"]],
+    ],
+},
+"sdd_g82_grille_F_cslstyle": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Carbon CSL Style Front Grilles",
+        "value":600,
+    },
+    "slotType" : "sdd_g82_grille_F",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_grille_F_cslstyle_carbon", ["sdd_g82_bumper_F"]],
+    ],
+},
+
+"sdd_g82_grille_F_csl": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"CSL Front Grilles",
+        "value":600,
+    },
+    "slotType" : "sdd_g82_grille_F",
+    "slots": [
+        ["type", "default", "description"],
+        ["sdd_g82_grillebadge_F","sdd_g82_grillebadge_F", "Front Grille Emblem"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_grille_F_csl", ["sdd_g82_bumper_F"]],
+    ],
+},
+"sdd_g82_grille_F_cs": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"CS Front Grilles",
+        "value":600,
+    },
+    "slotType" : "sdd_g82_grille_F",
+    "slots": [
+        ["type", "default", "description"],
+        ["sdd_g82_grillebadge_F","sdd_g82_grillebadge_F", "Front Grille Emblem"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_grille_F_cs", ["sdd_g82_bumper_F"]],
+    ],
+},
+"sdd_g82_grillebadge_F_m4": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"M4 Emblem",
+        "value":50,
+    },
+    "slotType" : "sdd_g82_grillebadge_F",
+ "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_emblem_grille_F_m4", ["sdd_g82_bumper_F"],[]{"pos":{"x":0,"y":0,"z":0}}],
+
+    ],
+},
+"sdd_g82_grillebadge_F": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"M4 Competition Emblem",
+        "value":50,
+    },
+    "slotType" : "sdd_g82_grillebadge_F",
+ "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_emblem_grille_F_m4comp", ["sdd_g82_bumper_F"],[]{"pos":{"x":0,"y":0,"z":0}}],
+
+    ],
+},
+}

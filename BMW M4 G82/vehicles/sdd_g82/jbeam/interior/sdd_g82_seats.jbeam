@@ -1,0 +1,316 @@
+{
+"sdd_g82_seat_FL": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Driver Carbon Bucket Seat",
+        "value":1250,
+    },
+    "slotType" : "sdd_g82_seat_FL",
+	 "slots":[
+        ["type", "default", "description"],
+        ["sdd_g82_seatbadge_FL","sdd_g82_seatbadge_FL", "Front Left Seat Badge"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_seat_L_bottom_bucket", ["sdd_g82_floor","sdd_g82_seat_L_bottom"],[],{"pos":{"x":0,"y":0.0,"z":0}}],
+		    ["sdd_g82_seat_L_top_bucket", ["sdd_g82_seat_L_top"],[],{"pos":{"x":0,"y":0.0,"z":0}}],
+    ],
+	 "triggers":[
+        ["id", "label", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+     ["seatfold_L", "Fold Seat", "sf3ll","sf2l","sf3l", "box", {"x":0.05, "y":0.03, "z":0.015}, {"x":20, "y":-10, "z":20}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.05, "y":-0.08, "z":-0.06}],
+       
+    ],
+	  "triggerEventLinks": [
+    ["triggerId:triggers", "action", "targetEventId:events"],
+    ["seatfold_L", "action0", "seatfoldL"],
+],
+"events":[
+    ["id", "title", "desc"],
+    ["seatfoldL", "Fold Left Seat", "Toggle Left Seat", {"onDown": "electrics.values.seatfoldL_trigger = 1", "onUp": "electrics.values.seatfoldL_trigger = 0", "order": 1}]
+],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"collision":true},
+         {"selfCollision":false},
+         {"nodeWeight":15},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         //seats flexbody
+         {"group":"sdd_g82_seat_FL"},
+         {"collision":true},
+         {"selfCollision":true},
+         {"nodeWeight":2.0},
+		 //bottom
+		   {"group":"sdd_g82_seat_L_bottom"},
+         ["sf1l", 0.15435, -0.06000, 0.52974],
+         ["sf1ll", 0.60833, -0.06000, 0.52974],
+         ["sf2l", 0.15435, 0.43252, 0.50978, {"group":["sdd_g82_seat_L_bottom","sdd_g82_seat_L_top"]}],
+         ["sf2ll", 0.60833, 0.43252, 0.50978, {"group":["sdd_g82_seat_L_bottom","sdd_g82_seat_L_top"]}],
+		  {"group":"sdd_g82_seat_L_top"},
+		 //top
+         ["sf3l", 0.19715, 0.65087, 1.03182],
+         ["sf3ll", 0.57082, 0.65087, 1.03182],
+         {"group":""},
+    ],
+	 "hydros": [
+        ["id1:","id2:"],
+       {"beamDeform":48500000,"beamStrength":"FLT_MAX"},
+        {"beamLimitSpring":9000000,"beamLimitDamp":400},
+      
+    {"beamSpring":4000,"beamDamp":400},
+		 ["sf3l","sf1l",{"inputSource":"seatfoldL","inLimit":0.5,"outLimit":0.5,"inRate":0.45,"outRate":0.45,"inputFactor":-1}],
+        ["sf3ll","sf1ll",{"inputSource":"seatfoldL","inLimit":0.5,"outLimit":0.5,"inRate":0.45,"outRate":0.45,"inputFactor":-1}],
+    ],
+    "beams":[
+        ["id1:", "id2:"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        //main shape
+        {"beamSpring":2501000,"beamDamp":300},
+        {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+        {"deformLimitExpansion":1.1},
+        ["sf1l", "sf1ll"],
+        ["sf2l", "sf2ll"],
+        ["sf3l", "sf3ll"],
+        ["sf1l", "sf2l"],
+        ["sf2l", "sf3l"],
+        ["sf1ll", "sf2ll"],
+        ["sf2ll", "sf3ll"],
+        //crossing
+        {"beamDeform":7000,"beamStrength":"FLT_MAX"},
+        {"deformLimitExpansion":""},
+        ["sf1ll", "sf2l"],
+        ["sf2ll", "sf1l"],
+        ["sf2l", "sf3ll"],
+        ["sf3l", "sf2ll"],
+
+
+        //damper
+        {"beamSpring":0,"beamDamp":800},
+        ["sf3ll", "r5ll"],
+        ["sf3l", "r1ll"],
+
+        //attach
+        {"beamSpring":282000,"beamDamp":37.6},
+        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        ["sf2l", "f3l"],
+        ["sf2l", "f2l"],
+        ["sf2l", "f3r"],
+        ["sf2l", "f2r"],
+
+        ["sf2ll", "f3l"],
+        ["sf2ll", "f3ll"],
+        ["sf2ll", "f2l"],
+        ["sf1l", "f2l"],
+        ["sf1ll", "f2l"],
+        ["sf1ll", "f2ll"],
+        ["sf1l", "f3l"],
+
+		
+		  //limiter
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.6, "beamShortBound":0.1},
+          {"beamSpring":0,"beamDamp":100},
+          {"beamLimitSpring":9001000,"beamLimitDamp":50},
+          {"beamDeform":7800,"beamStrength":70000},
+          ["sf3l", "f9l", {"breakGroup":"seat_L"}],
+          ["sf3ll", "f9l", {"breakGroup":"seat_L"}],
+
+        {"optional":false},
+        {"beamPrecompression":1},
+
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"deformLimitExpansion":""},
+    ],
+    "triangles":[
+        ["id1:", "id2:", "id3:"],
+        {"groundModel":"metal"},
+        {"dragCoef":0},
+        //front seat
+        ["sf2l",  "sf1l",  "sf1ll"],
+        ["sf1ll", "sf2ll", "sf2l"],
+        ["sf3l",  "sf2l",  "sf2ll"],
+        ["sf2ll", "sf3ll", "sf3l"],
+    ],
+},
+"sdd_g82_seat_FR": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Passenger Carbon Bucket Seat",
+        "value":1250,
+    },
+    "slotType" : "sdd_g82_seat_FR",
+		 "slots":[
+        ["type", "default", "description"],
+        ["sdd_g82_seatbadge_FR","sdd_g82_seatbadge_FR", "Front Right Seat Badge"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_seat_R_bottom_bucket", ["sdd_g82_floor","sdd_g82_seat_R_bottom"],[],{"pos":{"x":0,"y":0.0,"z":0}}],
+		    ["sdd_g82_seat_R_top_bucket", ["sdd_g82_seat_R_top"],[],{"pos":{"x":0,"y":0.0,"z":0}}],
+    ],
+	 "triggers":[
+        ["id", "label", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+     ["seatfold_R", "Fold Seat", "sf3rr","sf2r","sf3r", "box", {"x":0.05, "y":0.03, "z":0.015}, {"x":-20, "y":10, "z":-20}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.05, "y":-0.08, "z":0.025}],
+       
+    ],
+	  "triggerEventLinks": [
+    ["triggerId:triggers", "action", "targetEventId:events"],
+    ["seatfold_R", "action0", "seatfoldR"],
+],
+"events":[
+    ["id", "title", "desc"],
+    ["seatfoldR", "Fold Right Seat", "Toggle Right Seat", {"onDown": "electrics.values.seatfoldR_trigger = 1", "onUp": "electrics.values.seatfoldR_trigger = 0", "order": 1}]
+	
+	 ["seatfoldRR", "Fold Rear Right Seat", "Toggle Rear Right Seat", {"onDown": "electrics.values.seatfoldRR_trigger = 1", "onUp": "electrics.values.seatfoldRR_trigger = 0", "order": 1}]
+	  ["seatfoldRL", "Fold Rear Left Seat", "Toggle Rear Left Seat", {"onDown": "electrics.values.seatfoldRL_trigger = 1", "onUp": "electrics.values.seatfoldRL_trigger = 0", "order": 1}]
+	
+	 ["consoleFold", "Open Center Console", "Toggle Console", {"onDown": "electrics.values.console_trigger = 1", "onUp": "electrics.values.console_trigger = 0", "order": 1}]
+],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"collision":true},
+         {"selfCollision":false},
+         {"nodeWeight":15},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         //seats flexbody
+         {"group":"sdd_g82_seat_FR"},
+         {"collision":true},
+         {"selfCollision":true},
+         {"nodeWeight":2.0},
+		 //bottom
+		   {"group":"sdd_g82_seat_R_bottom"},
+         ["sf1r", -0.15435, -0.06000, 0.52974],
+         ["sf1rr", -0.60833, -0.06000, 0.52974],
+         ["sf2r", -0.15435, 0.43252, 0.50978, {"group":["sdd_g82_seat_R_bottom","sdd_g82_seat_R_top"]}],
+         ["sf2rr", -0.60833, 0.43252, 0.50978, {"group":["sdd_g82_seat_R_bottom","sdd_g82_seat_R_top"]}],
+		  {"group":"sdd_g82_seat_R_top"},
+		 //top
+         ["sf3r", -0.19715, 0.65087, 1.03182],
+         ["sf3rr", -0.57082, 0.65087, 1.03182],
+         {"group":""},
+    ],
+	 "hydros": [
+        ["id1:","id2:"],
+       {"beamDeform":48500000,"beamStrength":"FLT_MAX"},
+        {"beamLimitSpring":9000000,"beamLimitDamp":400},
+      
+    {"beamSpring":4000,"beamDamp":400},
+		 ["sf3r","sf1r",{"inputSource":"seatfoldR","inLimit":0.5,"outLimit":0.5,"inRate":0.45,"outRate":0.45,"inputFactor":-1}],
+        ["sf3rr","sf1rr",{"inputSource":"seatfoldR","inLimit":0.5,"outLimit":0.5,"inRate":0.45,"outRate":0.45,"inputFactor":-1}],
+    ],
+    "beams":[
+        ["id1:", "id2:"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        //main shape
+        {"beamSpring":2501000,"beamDamp":300},
+        {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+        {"deformLimitExpansion":1.1},
+        ["sf1r", "sf1rr"],
+        ["sf2r", "sf2rr"],
+        ["sf3r", "sf3rr"],
+        ["sf1r", "sf2r"],
+        ["sf2r", "sf3r"],
+        ["sf1rr", "sf2rr"],
+        ["sf2rr", "sf3rr"],
+        //crossing
+        {"beamDeform":7000,"beamStrength":"FLT_MAX"},
+        {"deformLimitExpansion":""},
+        ["sf1rr", "sf2r"],
+        ["sf2rr", "sf1r"],
+        ["sf2r", "sf3rr"],
+        ["sf3r", "sf2rr"],
+
+
+        //damper
+        {"beamSpring":0,"beamDamp":800},
+        ["sf3rr", "r5rr"],
+        ["sf3r", "r1rr"],
+
+        //attach
+        {"beamSpring":282000,"beamDamp":37.6},
+        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        ["sf2r", "f3r"],
+        ["sf2r", "f2r"],
+        ["sf2r", "f3r"],
+        ["sf2r", "f2r"],
+
+        ["sf2rr", "f3r"],
+        ["sf2rr", "f3rr"],
+        ["sf2rr", "f2r"],
+        ["sf1r", "f2r"],
+        ["sf1rr", "f2r"],
+        ["sf1rr", "f2rr"],
+        ["sf1r", "f3r"],
+
+		
+		  //limiter
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.6, "beamShortBound":0.1},
+          {"beamSpring":0,"beamDamp":100},
+          {"beamLimitSpring":9001000,"beamLimitDamp":50},
+          {"beamDeform":7800,"beamStrength":70000},
+          ["sf3r", "f9r", {"breakGroup":"seat_R"}],
+          ["sf3rr", "f9r", {"breakGroup":"seat_R"}],
+
+        {"optional":false},
+        {"beamPrecompression":1},
+
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"deformLimitExpansion":""},
+    ],
+    "triangles":[
+        ["id1:", "id2:", "id3:"],
+        {"groundModel":"metal"},
+        {"dragCoef":0},
+        //front seat
+      
+    ],
+},
+"sdd_g82_seatbadge_FR": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"M4 Badge",
+        "value":1250,
+    },
+    "slotType" : "sdd_g82_seatbadge_FR",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+		    ["sdd_g82_seatbadge_FR", ["sdd_g82_seat_R_top"],[],{"pos":{"x":0,"y":0.0,"z":0}}],
+    ],
+},
+"sdd_g82_seatbadge_FL": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"M4 Badge",
+        "value":1250,
+    },
+    "slotType" : "sdd_g82_seatbadge_FL",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+		    ["sdd_g82_seatbadge_FL", ["sdd_g82_seat_L_top"],[],{"pos":{"x":0,"y":0.0,"z":0}}],
+    ],
+},
+"sdd_g82_seatbadge_FR_kith": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"KITH Badge",
+        "value":1250,
+    },
+    "slotType" : "sdd_g82_seatbadge_FR",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+		    ["sdd_g82_seatbadge_FR_kith", ["sdd_g82_seat_R_top"],[],{"pos":{"x":0,"y":0.0,"z":0}}],
+    ],
+},
+"sdd_g82_seatbadge_FL_kith": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"KITH Badge",
+        "value":1250,
+    },
+    "slotType" : "sdd_g82_seatbadge_FL",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+		    ["sdd_g82_seatbadge_FL_kith", ["sdd_g82_seat_L_top"],[],{"pos":{"x":0,"y":0.0,"z":0}}],
+    ],
+},
+}

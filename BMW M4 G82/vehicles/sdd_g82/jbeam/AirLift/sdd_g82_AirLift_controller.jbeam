@@ -1,0 +1,193 @@
+{
+"sdd_g82_airlift_controller": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"AirLift 3H/3P Controller",
+        "value":600,
+    },
+    "slotType" : "sdd_g82_airlift_controller",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_airlift_controller", ["sdd_g82_airlift_controller"]],
+    ],
+	"controller": [
+    ["fileName"],
+    ["air_lift", {
+        "materialName": "@sdd_g82_airlift_screen", 
+        "textureFPS": 60,  
+        "textureWidth": 128,   // Changed from 256
+        "textureHeight": 128,
+        "htmlPath": "local://local/vehicles/sdd_g82/Screen/airlift.html"
+    }],
+],
+	"triggers": [
+        ["id", "label", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+        ["airrideFL_up", "", "alc2", "alc1", "alc4", "box", {"x":0.0075, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.008, "y":0.05, "z":-0.0}]
+		  ["airrideFL_down", "", "alc2", "alc1", "alc4", "box", {"x":0.0075, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.008, "y":0.058, "z":-0.0}]
+		   ["airrideFR_up", "", "alc2", "alc1", "alc4", "box", {"x":0.0075, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.0355, "y":0.05, "z":-0.0}]
+		  ["airrideFR_down", "", "alc2", "alc1", "alc4", "box", {"x":0.0075, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.0355, "y":0.058, "z":-0.0}]
+		
+		  ["airrideRL_up", "", "alc2", "alc1", "alc4", "box", {"x":0.0075, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.008, "y":0.07, "z":0.001}]
+		  ["airrideRL_down", "", "alc2", "alc1", "alc4", "box", {"x":0.0075, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.008, "y":0.078, "z":0.001}]
+		   ["airrideRR_up", "", "alc2", "alc1", "alc4", "box", {"x":0.0075, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.0355, "y":0.07, "z":0.001}]
+		  ["airrideRR_down", "", "alc2", "alc1", "alc4", "box", {"x":0.0075, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.0355, "y":0.078, "z":0.001}]
+		  
+		  ["airride_reset", "", "alc2", "alc1", "alc4", "box", {"x":0.0075, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.022, "y":0.064, "z":-0.0}]
+		
+		 ["airrideF_up", "", "alc2", "alc1", "alc4", "box", {"x":0.012, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.02, "y":0.0559, "z":-0.0}]
+		  ["airrideF_down", "", "alc2", "alc1", "alc4", "box", {"x":0.015, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.0185, "y":0.047, "z":-0.0}]
+		
+		["airrideR_up", "", "alc2", "alc1", "alc4", "box", {"x":0.012, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.02, "y":0.0722, "z":-0.0}]
+		  ["airrideR_down", "", "alc2", "alc1", "alc4", "box", {"x":0.015, "y":0.0075, "z":0.0075}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.0185, "y":0.0805, "z":-0.0}]
+		
+],
+    "triggerEventLinks": [
+        ["triggerId:triggers", "action", "targetEventId:events"],
+		["airrideFL_up", "action0", "airrideFL_up"]
+		["airrideFL_down", "action0", "airrideFL_down"]
+		["airrideFR_up", "action0", "airrideFR_up"]
+		["airrideFR_down", "action0", "airrideFR_down"]
+		
+		["airrideRL_up", "action0", "airrideRL_up"]
+		["airrideRL_down", "action0", "airrideRL_down"]
+		["airrideRR_up", "action0", "airrideRR_up"]
+		["airrideRR_down", "action0", "airrideRR_down"]
+		
+		["airride_reset", "action0", "airride_reset"]
+		
+		["airrideF_up", "action0", "airrideF_up"]
+		["airrideF_down", "action0", "airrideF_down"]
+		["airrideR_up", "action0", "airrideR_up"]
+		["airrideR_down", "action0", "airrideR_down"]
+
+    ],
+"events": [
+    ["id", "title", "desc", "actions"],
+	
+	 ["airrideFL_up", "Raise FL airbag", "Toggle FL airbag up", {"onChange": "electrics.values.airlift_FL_up = 1-(electrics.values.airlift_FL_up or 0)", "order": 1}]
+	 ["airrideFL_down", "Lower FL airbag", "Toggle FL airbag down", {"onChange": "electrics.values.airlift_FL_down = 1-(electrics.values.airlift_FL_down or 0)", "order": 1}]
+	["airrideFR_up", "Raise FR airbag", "Toggle FR airbag up", {"onChange": "electrics.values.airlift_FR_up = 1-(electrics.values.airlift_FR_up or 0)", "order": 1}]
+	 ["airrideFR_down", "Lower FR airbag", "Toggle FR airbag down", {"onChange": "electrics.values.airlift_FR_down = 1-(electrics.values.airlift_FR_down or 0)", "order": 1}]
+	
+	
+	 ["airrideRL_up", "Raise RL airbag", "Toggle RL airbag up", {"onChange": "electrics.values.airlift_RL_up = 1-(electrics.values.airlift_RL_up or 0)", "order": 1}]
+	 ["airrideRL_down", "Lower RL airbag", "Toggle RL airbag down", {"onChange": "electrics.values.airlift_RL_down = 1-(electrics.values.airlift_RL_down or 0)", "order": 1}]
+	["airrideRR_up", "Raise RR airbag", "Toggle RR airbag up", {"onChange": "electrics.values.airlift_RR_up = 1-(electrics.values.airlift_RR_up or 0)", "order": 1}]
+	 ["airrideRR_down", "Lower RR airbag", "Toggle RR airbag down", {"onChange": "electrics.values.airlift_RR_down = 1-(electrics.values.airlift_RR_down or 0)", "order": 1}]
+	
+	
+	 ["airrideR_up", "Raise R airbags", "Toggle R airbags up", {"onChange": "electrics.values.airlift_R_up = 1-(electrics.values.airlift_R_up or 0)", "order": 1}]
+	 ["airrideR_down", "Lower R airbags", "Toggle R airbags down", {"onChange": "electrics.values.airlift_R_down = 1-(electrics.values.airlift_R_down or 0)", "order": 1}]
+	 ["airrideF_up", "Raise F airbags", "Toggle F airbags up", {"onChange": "electrics.values.airlift_F_up = 1-(electrics.values.airlift_F_up or 0)", "order": 1}]
+	 ["airrideF_down", "Lower F airbags", "Toggle F airbags down", {"onChange": "electrics.values.airlift_F_down = 1-(electrics.values.airlift_F_down or 0)", "order": 1}]
+	
+	 ["airride_reset", "Default airbags", "Toggle Airbags Default Position", {"onChange": "electrics.values.airlift_F_down = 1-(electrics.values.airlift_F_down or 0)", "order": 1}]
+	
+],
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         //--FRONT BUMPER--
+         {"nodeWeight":0.5},
+         {"frictionCoef":0.8},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"group":"sdd_g82_airlift_controller"},
+         {"collision":true},
+         {"selfCollision":true},
+         
+      
+         ["alc1", 0.07847, -0.26568, 0.90287],
+
+            ["alc2", 0.12665, -0.27443, 0.90287],
+            ["alc3", 0.08648, -0.23051, 0.81694],
+            ["alc4", 0.13466, -0.23925, 0.81694],
+
+        
+
+         //rigidifier
+         {"nodeWeight":0.8},
+  
+         {"group":""},
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //--FRONT BUMPER--
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":501000,"beamDamp":60},
+          {"beamDeform":18000,"beamStrength":75000},
+          //front bumper main shape
+          {"deformLimitExpansion":1.1},
+                 ["alc1", "alc2"],
+            ["alc2", "alc4"],
+            ["alc4", "alc3"],
+            ["alc3", "alc1"],
+            ["alc1", "alc4"],
+            ["alc2", "alc3"],
+
+
+        
+
+          //crossing
+          {"deformLimitExpansion":""},
+          {"beamDeform":12000,"beamStrength":59000},
+        
+
+          //rigids
+          {"beamDeform":12000,"beamStrength":59000},
+          {"beamSpring":151000,"beamDamp":120},
+      
+
+          //rigidifier
+          {"beamSpring":12000,"beamDamp":150},
+          {"beamDeform":3000,"beamStrength":"FLT_MAX"},
+          
+
+          //attach
+          {"beamSpring":11000,"beamDamp":60},
+          {"beamDeform":4000,"beamStrength":200},
+          {"disableTriangleBreaking":true},
+          //r
+          {"breakGroup":"sdd_g82_airlift_controller"},
+      
+            ["f7r", "alc3"],
+            ["alc4", "f7l"],
+            ["f7l", "alc3"],
+            ["alc4", "f7r"],
+            ["alc3", "fi2r"],
+            ["alc3", "fi2l"],
+            ["fi2l", "alc4"],
+            ["alc4", "fi2r"],
+            ["alc2", "f5l"],
+            ["alc1", "f5r"],
+            ["f5r", "alc2"],
+            ["alc1", "f5l"],
+            ["alc1", "f6r"],
+            ["alc2", "f6l"],
+            ["alc1", "rf1"],
+            ["rf1", "alc2"],
+
+                   ["alc3", "f5r"],
+            ["alc4", "f5l"],
+            ["fi1r", "alc3"],
+            ["alc4", "fi1l"],
+            ["fi1l", "alc3"],
+            ["alc4", "fi1r"],
+
+
+       
+          {"disableTriangleBreaking":false},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.1},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            //front bumper
+            {"groundModel":"plastic"},
+            {"dragCoef":3},
+            {"group":"sdd_g82_airlift_controller"},
+                      ["alc3", "alc1", "alc2"],
+            ["alc2", "alc4", "alc3"],
+
+            {"group":""},
+    ],
+},
+}

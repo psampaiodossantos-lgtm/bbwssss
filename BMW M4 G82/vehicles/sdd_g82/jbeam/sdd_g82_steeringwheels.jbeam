@@ -1,0 +1,66 @@
+{
+"sdd_g82_steer": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Steering Wheel",
+        "value":600,
+    },
+    "slotType" : "sdd_g82_steer",
+    "props": [
+        ["func",     "mesh",         "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "sdd_g82_steer",   "f5l","f5r","dsh5",        {"x":-5, "y":0, "z":180}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1],
+     ],
+},
+"sdd_g82_steer_sparco": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Sparco Steering Wheel",
+        "value":800,
+    },
+    "slotType" : "sdd_g82_steer_gt3",
+    "props": [
+        ["func",     "mesh",         "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "sdd_g82_steering_sparco",   "f5l","f5r","dsh5",        {"x":-5, "y":0, "z":180}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1],
+     ],
+},
+"sdd_g82_steer_shift": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Carbon Shift-Light Steering Wheel",
+        "value":1500,
+    },
+    "slotType" : "sdd_g82_steer",
+    "props": [
+        ["func",     "mesh",         "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "sdd_g82_steer_shift",   "f5l","f5r","dsh5",        {"x":-5, "y":0, "z":180}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1],
+     ],
+	 "controller": [
+        ["fileName"],
+        ["shiftLights"],
+		
+		 ["shiftscreen", {"materialName": "@sdd_g82_shiftscreen", "textureFPS": 60, "textureWidth": 256, "textureHeight": 128, "htmlPath": "local://local/vehicles/sdd_g82/Screen/shiftscreen.html"}],
+    ],
+
+    "shiftLights": {
+        "engineName":"mainEngine",
+        "maxEngineRPMOffset": 400,
+        "rpmRange": 3000,
+        "keepLEDsActive": true,
+        "hasStallWarning": true,
+        "outputElectrics": ["led0", "led1", "led2", "led3", "led4", "led5", "led6", "led7", "led8"],
+        "flashingOutputElectrics": ["led7", "led8"],
+        "flashingAlternateOutputElectrics": [],
+    },
+	"glowMap":{
+        "sdd_g82_shiftlight1":     {"simpleFunction":{"led1":1}, "off":"sdd_g82_shiftlight_off", "on":"sdd_g82_shiftlight_1"},
+        "sdd_g82_shiftlight2":     {"simpleFunction":{"led3":1}, "off":"sdd_g82_shiftlight_off", "on":"sdd_g82_shiftlight_2"},
+        "sdd_g82_shiftlight3":     {"simpleFunction":{"led5":1}, "off":"sdd_g82_shiftlight_off", "on":"sdd_g82_shiftlight_3"},
+        "sdd_g82_shiftlight4":     {"simpleFunction":{"led6":1}, "off":"sdd_g82_shiftlight_off", "on":"sdd_g82_shiftlight_4"},
+		"sdd_g82_shiftlight5":     {"simpleFunction":{"led7":1}, "off":"sdd_g82_shiftlight_off", "on":"sdd_g82_shiftlight_5"},
+		"sdd_g82_shiftlight6":     {"simpleFunction":{"led8":1}, "off":"invis", "on":"sdd_g82_shiftlight_5"},
+    },
+},
+}

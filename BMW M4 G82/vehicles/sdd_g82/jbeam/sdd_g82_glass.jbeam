@@ -1,0 +1,453 @@
+{
+"sdd_g82_windshield": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Windshield",
+        "value":400,
+    },
+    "slotType" : "sdd_g82_windshield",
+    "slots": [
+        ["type", "default", "description"],
+        ["sdd_g82_sunstrip","", "Windshield Banner"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //glass
+		   ["sdd_g82_windshieldbase", ["sdd_g82_windshield"]],
+		   
+         {"deformGroup":"windshield_break", "deformMaterialBase":"scintilla_glass", "deformMaterialDamaged":"scintilla_windshield_dmg"},
+         ["sdd_g82_windshield", ["sdd_g82_windshield"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>impact_glass_windscreen_01", "deformVolume":0.7}],
+
+         {"deformGroup":"windshield_break", "deformMaterialBase":"scintilla_glass_int", "deformMaterialDamaged":"scintilla_glass_int"},
+         ["sdd_g82_windshield_int", ["sdd_g82_windshield"]],
+
+         {"deformGroup":"windshield_break", "deformMaterialBase":"glass_invisible", "deformMaterialDamaged":"glass_mirror"},
+         ["sdd_g82_windshield_dmg", ["sdd_g82_windshield"]],
+         {"deformGroup":""},
+         ["sdd_g82_wipers", ["sdd_g82_body","sdd_g82_uppermounts_R","sdd_g82_shocktop_R","sdd_g82_shocktop_F", "sdd_g82_rad", "sdd_g82_engine_bay"]],
+    ],
+    "sounds": {
+        "$+cabinFilterCoef": 0.12
+    }
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"selfCollision":true},
+         {"collision":true},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_GLASS"},
+         {"nodeWeight":3.0},
+         {"group":""},
+         //windshield node
+         ["wi1", 0.00000, -0.49000, 1.10000, {"group":["sdd_g82_windshield","gps"]}],
+         {"group":""},
+         {"nodeMaterial":"|NM_METAL"},
+
+         //--ADD WEIGHT--
+
+         //windshield
+         {"group":"sdd_g82_body"},
+         //roof
+         {"nodeWeight":3.6},
+          ["rf1r", -0.59672, 0.10000, 1.35192, {"group":["sdd_g82_windshield","sdd_g82_body"]}],
+         ["rf1", 0.00000, -0.05000, 1.37324, {"group":["sdd_g82_windshield","sdd_g82_body"]}],
+         ["rf1l", 0.59672, 0.10000, 1.35192, {"group":["sdd_g82_windshield","sdd_g82_body"]}],
+         //a pillar
+         {"nodeWeight":2.8},
+          ["p1r", -0.64000, -0.36000, 1.10000, {"group":["sdd_g82_body","sdd_g82_windshield"]}],//weight added by glass
+         ["p1l", 0.64000, -0.36000, 1.10000, {"group":["sdd_g82_body","sdd_g82_windshield"]}],//weight added by glass
+         //firewall
+         {"nodeWeight":5.8},
+          ["f6rr", -0.81000, -0.64990, 0.90000, {"group":["sdd_g82_engine_bay","gps","sdd_g82_windshield","sdd_g82_body","sdd_g82_dash"]}],
+         ["f6r", -0.33000, -0.87000, 0.91000, {"group":["sdd_g82_engine_bay","gps","sdd_g82_windshield","sdd_g82_body","sdd_g82_strutbar","sdd_g82_dash"]}],
+         ["f6l", 0.33000, -0.87000, 0.91000, {"group":["sdd_g82_engine_bay","gps","sdd_g82_windshield","sdd_g82_body","sdd_g82_strutbar","sdd_g82_dash"]}],
+         ["f6ll", 0.81000, -0.64990, 0.90000, {"group":["sdd_g82_engine_bay","gps","sdd_g82_windshield","sdd_g82_body","sdd_g82_dash"]}],
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //windshield node
+          {"disableMeshBreaking":true,"disableTriangleBreaking":true},
+          {"beamSpring":1348050,"beamDamp":50},
+          {"beamDeform":3750,"beamStrength":"FLT_MAX"},
+          {"deformGroup":"windshield_break", "deformationTriggerRatio":0.01},
+          {"deformLimitExpansion":""},
+          ["wi1","rf1r"],
+          ["wi1","rf1"],
+          ["wi1","rf1l"],
+
+          ["wi1","p1r"],
+          ["wi1","p1l"],
+          ["wi1","p2r"],
+          ["wi1","p2l"],
+
+          ["wi1","f6r"],
+          ["wi1","f6l"],
+
+          ["wi1","f6rr"],
+          ["wi1","f6ll"],
+          ["wi1","p2rr"],
+          ["wi1","p2ll"],
+
+          {"beamDeform":4050,"beamStrength":10250},
+          ["f6rr","rf1"],
+          ["f6ll","rf1"],
+
+          ["f6r","rf1"],
+          ["f6l","rf1"],
+          ["p1r","p1l"],
+          {"breakGroup":""},
+          {"deformGroup":""},
+          {"disableMeshBreaking":false,"disableTriangleBreaking":false},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.1},
+    ],
+    "triangles": [
+            ["id1:","id2:","id3:"],
+            {"groundModel":"glass"},
+            {"group":"etk800_roof"},
+            {"dragCoef":2},
+            ["rf1r", "p1r", "rf1"],
+            ["p1r", "wi1", "rf1"],
+            ["p1r", "f6rr", "f6r"],
+            ["f6r", "wi1", "p1r"],
+            ["wi1", "p1l", "rf1"],
+            ["rf1", "p1l", "rf1l"],
+            ["wi1", "f6l", "p1l"],
+            ["p1l", "f6l", "f6ll"],
+            ["wi1", "f6r", "f6l"],
+            {"group":""},
+    ],
+},
+"sdd_g82_backlight": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Backlight",
+        "value":200,
+    },
+    "slotType" : "sdd_g82_backlight",
+	  "slots": [
+        ["type", "default", "description"],
+        ["sdd_g82_louver_R","", "Rear Louver"],
+		 ["sdd_g82_backlight_decals","", "Backlight Decal"],
+		  ["sdd_g82_gapcam","", "Gap Camera"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //glass
+		 ["sdd_g82_backlight_base", ["sdd_g82_body"]],
+		  ["sdd_g82_backlight_heat", ["sdd_g82_body"]],
+         {"deformGroup":"backlight_break", "deformMaterialBase":"scintilla_glass", "deformMaterialDamaged":"scintilla_glass_dmg"},
+         ["sdd_g82_backlight", ["sdd_g82_body"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>glassbreaksound9", "deformVolume":0.8}],
+         {"deformGroup":"backlight_break", "deformMaterialBase":"scintilla_glass_int", "deformMaterialDamaged":"scintilla_glass_dmg"},
+         ["sdd_g82_backlight_int", ["sdd_g82_body"]],
+         {"deformGroup":""},
+    ],
+    "sounds": {
+        "$+cabinFilterCoef": 0.12
+    },
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"selfCollision":true},
+         {"collision":true},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+
+         //--ADD WEIGHT--
+
+         //rear window
+         //roof
+         {"nodeWeight":3.7},
+          ["rf4r", -0.56726, 1.31401, 1.29695],
+         ["rf4", 0.00000, 1.39456, 1.32695],
+         ["rf4l", 0.56726, 1.31401, 1.29695],
+         //c pillar
+         {"nodeWeight":3.6},
+            ["p5r", -0.71138, 1.44773, 1.09212, {"group":""}],
+         ["p5l", 0.71138, 1.44773, 1.09212, {"group":""}],
+         //base of rear window/trunk
+         {"nodeWeight":3.7},
+         ["tb1", 0.00000, 2.10418, 1.09325],
+         ["tb1r", -0.60694, 2.02620, 1.09028],
+         ["tb1l", 0.60694, 2.02620, 1.09028],
+         {"group":""},
+
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //rear window
+          {"disableMeshBreaking":true,"disableTriangleBreaking":true},
+          {"beamSpring":1238050,"beamDamp":50},
+          {"beamDeform":10000,"beamStrength":10000},
+          {"deformGroup":"backlight_break", "deformationTriggerRatio":0.001},
+          {"breakGroup":"backlight"},
+          ["rf4","tb1"],
+          ["rf4","tb1l"],
+          ["rf4","tb1r"],
+          ["rf4r","tb1"],
+          ["rf4l","tb1"],
+
+          ["tb1r","rf4l"],
+          ["tb1l","rf4r"],
+          ["p6r","p6l"],
+
+          ["p6r","rf4l"],
+          ["p6r","tb1"],
+          ["p6l","rf4r"],
+          ["p6l","tb1"],
+          {"breakGroup":""},
+          {"deformGroup":""},
+          {"disableMeshBreaking":false,"disableTriangleBreaking":false},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.1},
+    ],
+},
+"sdd_g82_quarterglass_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Right Quarter Glass",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_quarterglass_R",
+	 "slots": [
+        ["type", "default", "description"],
+        ["sdd_g82_quarterglass_R_decals","", "Right Quarter Glass Decal"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //glass
+		 ["sdd_g82_sideglass_R_base", ["sdd_g82_body"]],
+         {"deformGroup":"sideglass_R_break", "deformMaterialBase":"scintilla_glass", "deformMaterialDamaged":"scintilla_glass_dmg"},
+         ["sdd_g82_sideglass_R", ["sdd_g82_body"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>glassbreaksound6", "deformVolume":0.6}],
+         {"deformGroup":"sideglass_R_break", "deformMaterialBase":"scintilla_glass_int", "deformMaterialDamaged":"scintilla_glass_dmg"},
+         ["sdd_g82_sideglass_R_int", ["sdd_g82_body"]],
+         {"deformGroup":""},
+    ],
+    "sounds": {
+        "$+cabinFilterCoef": 0.02
+    }
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"selfCollision":true},
+         {"collision":true},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+
+         //--ADD WEIGHT--
+         {"group":"sdd_g82_body"},
+         //quarter windows
+         //roof
+         {"nodeWeight":3.1},
+        ["rf3r", -0.56785, 0.80963, 1.38324],//weight added by glass
+         //c pillar
+         {"nodeWeight":3.0},
+           ["p6r", -0.59010, 1.68752, 1.18899],
+         //quarter panel
+         {"nodeWeight":2.5},
+           ["q1r", -0.80744, 0.78888, 0.99094],
+         ["q2r", -0.85000, 1.34481, 0.95000],
+         {"group":""},
+
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //brittle glass beams
+          {"beamSpring":1238050,"beamDamp":50},
+          {"beamDeform":8000,"beamStrength":8000},
+          {"disableMeshBreaking":true,"disableTriangleBreaking":true},
+          //side glass
+          {"deformGroup":"sideglass_R_break", "deformationTriggerRatio":0.03},
+          {"breakGroup":"sideglass_R"},
+          ["rf3r","q1r"],
+          ["rf3r","q2r"],
+          ["rf4r","q1r"],
+          ["rf4r","q2r"],
+          ["rf4r","q3r"],
+          {"breakGroup":""},
+          {"deformGroup":""},
+          {"disableMeshBreaking":false,"disableTriangleBreaking":false},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.1},
+    ],
+},
+"sdd_g82_quarterglass_L": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Left Quarter Glass",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_quarterglass_L",
+		 "slots": [
+        ["type", "default", "description"],
+        ["sdd_g82_quarterglass_L_decals","", "Left Quarter Glass Decal"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //glass
+		  ["sdd_g82_sideglass_L_base", ["sdd_g82_body"]],
+         {"deformGroup":"sideglass_L_break", "deformMaterialBase":"scintilla_glass", "deformMaterialDamaged":"scintilla_glass_dmg"},
+         ["sdd_g82_sideglass_L", ["sdd_g82_body"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>glassbreaksound6", "deformVolume":0.6}],
+         {"deformGroup":"sideglass_L_break", "deformMaterialBase":"scintilla_glass_int", "deformMaterialDamaged":"scintilla_glass_dmg"},
+         ["sdd_g82_sideglass_L_int", ["sdd_g82_body"]],
+         {"deformGroup":""},
+    ],
+    "sounds": {
+        "$+cabinFilterCoef": 0.02
+    }
+    "nodes": [
+         ["id", "posX", "posY", "posZ"],
+         {"selfCollision":true},
+         {"collision":true},
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+
+         //--ADD WEIGHT--
+         {"group":"sdd_g82_body"},
+       //quarter windows
+         //roof
+         {"nodeWeight":3.1},
+        ["rf3l", 0.56785, 0.80963, 1.38324],//weight added by glass
+         //c pillar
+         {"nodeWeight":3.0},
+           ["p6l", 0.59010, 1.68752, 1.18899],
+         //quarter panel
+         {"nodeWeight":2.5},
+           ["q1l", 0.80744, 0.78888, 0.99094],
+         ["q2l", 0.85000, 1.34481, 0.95000],
+         {"group":""},
+
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //brittle glass beams
+          {"beamSpring":1238050,"beamDamp":50},
+          {"beamDeform":8000,"beamStrength":8000},
+          {"disableMeshBreaking":true,"disableTriangleBreaking":true},
+          //side glass
+          {"deformGroup":"sideglass_L_break", "deformationTriggerRatio":0.03},
+          {"breakGroup":"sideglass_L"},
+          ["rf3l","q1l"],
+          ["rf3l","q2l"],
+          ["rf4l","q1l"],
+          ["rf4l","q2l"],
+          ["rf4l","q3l"],
+          {"breakGroup":""},
+          {"deformGroup":""},
+          {"disableMeshBreaking":false,"disableTriangleBreaking":false},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.1},
+    ],
+},
+
+"sdd_g82_sunstrip": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"RATED-M Windshield Banner",
+        "value":30,
+    },
+    "slotType" : "sdd_g82_sunstrip",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_windshield.001", ["sdd_g82_windshield"]],
+    ],
+},
+"sdd_g82_sunstrip_2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"DIDDY DO IT Windshield Banner",
+        "value":30,
+    },
+    "slotType" : "sdd_g82_sunstrip",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_windshield_banner_2", ["sdd_g82_windshield"]],
+    ],
+},
+"sdd_g82_sunstrip_3": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"#Bimmer4Life Windshield Banner",
+        "value":30,
+    },
+    "slotType" : "sdd_g82_sunstrip",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_windshield_banner_3", ["sdd_g82_windshield"]],
+    ],
+},
+"sdd_g82_quarterglass_R_decals": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Shopping List Decals",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_quarterglass_R_decals",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_sideglass_R_decals1", ["sdd_g82_body"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>glassbreaksound6", "deformVolume":0.6}],
+    ],
+},
+"sdd_g82_quarterglass_L_decals": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Shopping List Decals",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_quarterglass_L_decals",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_sideglass_L_decals1", ["sdd_g82_body"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>glassbreaksound6", "deformVolume":0.6}],
+    ],
+},
+
+"sdd_g82_backlight_decals": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Ghost Decal",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_backlight_decals",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_backlight_decal1", ["sdd_g82_body"]],
+    ],
+},
+"sdd_g82_backlight_decals2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Need Money Decal",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_backlight_decals",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_backlight_decal2", ["sdd_g82_body"]],
+    ],
+},
+"sdd_g82_backlight_decals3": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"My Only Comp Decal",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_backlight_decals",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_backlight_decal3", ["sdd_g82_body"]],
+    ],
+},
+"sdd_g82_backlight_decals4": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Stickers Decal #1",
+        "value":80,
+    },
+    "slotType" : "sdd_g82_backlight_decals",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["sdd_g82_backlight_decal4", ["sdd_g82_body"]],
+    ],
+},
+}

@@ -1,0 +1,82 @@
+{
+"sdd_g82_innerfender_FR": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Right Inner Fender",
+        "value":235,
+    },
+
+    "slotType" : "sdd_g82_innerfender_FR",
+
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_innerfender_FR", ["sdd_g82_body","sdd_g82_tub_R"]],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //--INNER FENDERS--
+        {"nodeMaterial":"|NM_METAL"},
+        {"frictionCoef":0.5},
+        {"collision":true},
+        {"selfCollision":true},
+
+        {"nodeWeight":4.5},
+        {"group":"sdd_g82_tub_R"},
+        ["f19rr", -0.83, -1.70, 0.19],
+    ],
+},
+"sdd_g82_innerfender_FL": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Left Inner Fender",
+        "value":235,
+    },
+
+    "slotType" : "sdd_g82_innerfender_FL",
+
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+		  ["sdd_g82_innerfender_FL", ["sdd_g82_body","sdd_g82_tub_L"]],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //--INNER FENDERS--
+        {"nodeMaterial":"|NM_METAL"},
+        {"frictionCoef":0.5},
+        {"collision":true},
+        {"selfCollision":true},
+
+        {"nodeWeight":4.5},
+        {"group":"sdd_g82_tub_L"},
+        ["f19ll", 0.83, -1.70, 0.19],
+    ],
+},
+"sdd_g82_innerfender_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Right Inner Fender",
+        "value":235,
+    },
+
+    "slotType" : "sdd_g82_innerfender_RR",
+
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_innerfender_RR", ["sdd_g82_body"]],
+    ],
+},
+"sdd_g82_innerfender_RL": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Left Inner Fender",
+        "value":235,
+    },
+
+    "slotType" : "sdd_g82_innerfender_RL",
+
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["sdd_g82_innerfender_RL", ["sdd_g82_body"]],
+    ],
+},
+}

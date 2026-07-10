@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fire Texture</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+        }
+        #fireGif {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            image-rendering: optimizeSpeed; /* Prioritize speed over quality */
+            transform: translateZ(0); /* Enable hardware acceleration */
+            will-change: transform; /* Hint to browser for optimization */
+        }
+    </style>
+</head>
+<body>
+    <img id="fireGif" src="fire.gif" alt="Fire effect">
+</body>
+</html>

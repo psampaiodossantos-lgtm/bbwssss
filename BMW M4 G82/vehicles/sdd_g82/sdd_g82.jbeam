@@ -1,0 +1,328 @@
+{
+"sdd_g82": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"BMW 4-Series G-chassis",
+    },
+    "slotType" : "main",
+    "slots": [
+        ["type", "default", "description"],
+        ["sdd_g82_body","sdd_g82_body", "Body", {"coreSlot":true}],
+        ["paint_design","", "Paint Design"],
+        ["licenseplate_design_2_1","","License Plate Design"],
+        ["etkc_mod", "", "Additional Modification"],
+	 ["skin_glass","scintilla_glass_skin_glass_none", "Glass Tint", {"coreSlot":true}],
+    ],
+ "scalenodeWeight":1.1,
+    "scaledragCoef":1.65,
+
+    "glowMap":{
+            "sdd_g82_signal_L":{"simpleFunction":{"signal_L":0.49}, "off":"sdd_g82_lights", "on":"sdd_g82_lights_on_intense", "on_intense":"sdd_g82_lights_on_intense"},
+            "sdd_g82_signal_R":{"simpleFunction":{"signal_R":0.49}, "off":"sdd_g82_lights", "on":"sdd_g82_lights_on_intense", "on_intense":"sdd_g82_lights_on_intense"},
+			
+			
+			  "sdd_g82_tailsignal_L_csl":{"simpleFunction":{"signal_L":0.49}, "off":"sdd_g82_lights", "on":"sdd_g82_drl_signal", "on_intense":"sdd_g82_lights_on_intense"},
+            "sdd_g82_tailsignal_R_csl":{"simpleFunction":{"signal_R":0.49}, "off":"sdd_g82_lights", "on":"sdd_g82_drl_signal", "on_intense":"sdd_g82_lights_on_intense"},
+        
+		"sdd_g82_mirror_signal_L":{"simpleFunction":{"signal_L":0.49}, "off":"sdd_g82_lights", "on":"sdd_g82_drl_signal", "on_intense":"sdd_g82_lights_on_intense"},
+            "sdd_g82_mirror_signal_R":{"simpleFunction":{"signal_R":0.49}, "off":"sdd_g82_lights", "on":"sdd_g82_drl_signal", "on_intense":"sdd_g82_lights_on_intense"},
+        
+		
+		   "sdd_g82_brakelight":{"simpleFunction":{"brakelights":100}, "off":"sdd_g82_blights", "on":"sdd_g82_blights_on", "on_intense":"sdd_g82_blights_on_intense"},
+		   
+		      "sdd_g82_brakelight_R":{"simpleFunction":{"brakelights":0.49, "signal_R":1.0}, "off":"invis", "on":"invis", "on_intense":"sdd_g82_blights_on_intense"},
+			    "sdd_g82_brakelight_L":{"simpleFunction":{"brakelights":0.49, "signal_L":1.0}, "off":"invis", "on":"invis", "on_intense":"sdd_g82_blights_on_intense"},
+				
+				  "sdd_g82_brakelight_RR":{"simpleFunction":{"brakelights":0.49, "signal_right_input":1}, "off":"sdd_g82_blights", "on":"sdd_g82_blights_on_intense", "on_intense":"sdd_g82_blights"},
+				  	  "sdd_g82_brakelight_LL":{"simpleFunction":{"brakelights":0.49, "signal_left_input":1}, "off":"sdd_g82_blights", "on":"sdd_g82_blights_on_intense", "on_intense":"sdd_g82_blights"},
+		   
+		
+            "sdd_g82_taillight_R":{"simpleFunction":{"sdd_g82_taillight_R":0.49}, "off":"sdd_g82_tlights", "on":"sdd_g82_tlights_on", "on_intense":"sdd_g82_tlights_on_intense"},
+			 "sdd_g82_taillight_L":{"simpleFunction":{"sdd_g82_taillight_L":0.49}, "off":"sdd_g82_tlights", "on":"sdd_g82_tlights_on", "on_intense":"sdd_g82_tlights_on_intense"},
+			
+			    "sdd_g82_taillightlogo":{"simpleFunction":{"lowhighbeam":0.49}, "off":"sdd_g82_taillightlogo", "on":"sdd_g82_taillightlogo_on", "on_intense":"sdd_g82_taillightlogo_on"},
+          
+            "sdd_g82_chmsl":{"simpleFunction":{"brakelights":100}, "off":"sdd_g82_lights", "on":"sdd_g82_blights_on", "on_intense":"sdd_g82_blights_on_intense"},
+            "sdd_g82_lowbeam":{"simpleFunction":{"lowhighbeam":0.49}, "off":"sdd_g82_lights", "on":"sdd_g82_lights_on", "on_intense":"sdd_g82_lights_on_intense"},
+			
+			    "sdd_g82_headlightglass_glow":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_glass", "on":"sdd_g82_headlightglass_glow_on", "on_intense":"sdd_g82_headlightglass_glow_on_intense"},
+				 "sdd_g82_headlightstickers_glow":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlightstickers", "on":"sdd_g82_headlightstickers_glow_on", "on_intense":"sdd_g82_headlightstickers_glow_on_intense"},
+				  "sdd_g82_headlight_L_matteblack":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlight_matteblack_off", "on":"sdd_g82_headlight_matteblack_on", "on_intense":"sdd_g82_headlight_matteblack_on_intense"},
+				   "sdd_g82_headlight_L_glossblack":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlight_glossblack_off", "on":"sdd_g82_headlight_glossblack_on", "on_intense":"sdd_g82_headlight_glossblack_on_intense"},
+				    "sdd_g82_headlight_L_blue":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlight_blue_off", "on":"sdd_g82_headlight_blue_on", "on_intense":"sdd_g82_headlight_blue_on_intense"},
+				  "sdd_g82_headlight_R_matteblack":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlight_matteblack_off", "on":"sdd_g82_headlight_matteblack_on", "on_intense":"sdd_g82_headlight_matteblack_on_intense"},
+				   "sdd_g82_headlight_R_glossblack":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlight_glossblack_off", "on":"sdd_g82_headlight_glossblack_on", "on_intense":"sdd_g82_headlight_glossblack_on_intense"},
+				    "sdd_g82_headlight_R_blue":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlight_blue_off", "on":"sdd_g82_headlight_blue_on", "on_intense":"sdd_g82_headlight_blue_on_intense"},
+				
+				  "sdd_g82_headlight_L_matteblack_drl_off":{"simpleFunction":{"running":0.49}, "off":"RRpbrMatteBlack", "on":"invis", "on_intense":"invis"},
+				   "sdd_g82_headlight_L_glossblack_drl_off":{"simpleFunction":{"running":0.49}, "off":"RRpbrGlossBlack", "on":"invis", "on_intense":"invis"},
+				    "sdd_g82_headlight_L_blue_drl_off":{"simpleFunction":{"running":0.49}, "off":"RRpbrVinylWrapBlue", "on":"invis", "on_intense":"invis"},
+				  "sdd_g82_headlight_R_matteblack_drl_off":{"simpleFunction":{"running":0.49}, "off":"RRpbrMatteBlack", "on":"invis", "on_intense":"invis"},
+				   "sdd_g82_headlight_R_glossblack_drl_off":{"simpleFunction":{"running":0.49}, "off":"RRpbrGlossBlack", "on":"invis", "on_intense":"invis"},
+				    "sdd_g82_headlight_R_blue_drl_off":{"simpleFunction":{"running":0.49}, "off":"RRpbrVinylWrapBlue", "on":"invis", "on_intense":"invis"},
+				  
+				  
+				   "sdd_g82_headlightglass_lci":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_glass", "on":"sdd_g82_headlightglass_lci_on", "on_intense":"sdd_g82_headlightglass_lci_on_intense"},
+				  "sdd_g82_headlight_lci_L_matteblack":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlight_lci_matteblack", "on":"sdd_g82_headlight_lci_matteblack_on", "on_intense":"sdd_g82_headlight_lci_matteblack_on_intense"},
+				   "sdd_g82_headlight_lci_L_glossblack":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlight_lci_glossblack", "on":"sdd_g82_headlight_lci_glossblack_on", "on_intense":"sdd_g82_headlight_lci_glossblack_on_intense"},
+				    "sdd_g82_headlight_lci_L_blue":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlight_lci_blue", "on":"sdd_g82_headlight_lci_blue_on", "on_intense":"sdd_g82_headlight_lci_blue_on_intense"},
+					  "sdd_g82_headlight_lci_L_aluminum":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_headlight_lci_aluminum", "on":"sdd_g82_headlight_lci_aluminum_on", "on_intense":"sdd_g82_headlight_lci_aluminum_on_intense"},
+	
+	  "sdd_g82_headlight_lci_L_matteblack_off":{"simpleFunction":{"running":0.49}, "off":"RRpbrMatteBlack", "on":"invis", "on_intense":"invis"},
+	   "sdd_g82_headlight_lci_L_glossblack_off":{"simpleFunction":{"running":0.49}, "off":"RRpbrGlossBlack", "on":"invis", "on_intense":"invis"},
+	   "sdd_g82_headlight_lci_L_blue_off":{"simpleFunction":{"running":0.49}, "off":"RRpbrVinylWrapBlue", "on":"invis", "on_intense":"invis"},
+	   "sdd_g82_headlight_lci_L_aluminum_off":{"simpleFunction":{"running":0.49}, "off":"RRpbrAluminumSemiPolish", "on":"invis", "on_intense":"invis"},
+				  
+				"sdd_g82_lowhighbeam":{"simpleFunction":{"lowbeam":0.49,"highbeam":1}, "off":"sdd_g82_lights", "on":"sdd_g82_lights_on", "on_intense":"sdd_g82_lights_on_intense"},
+            "sdd_g82_highbeam":{"simpleFunction":{"highbeam":0.49}, "off":"sdd_g82_lights", "on":"sdd_g82_lights_on", "on_intense":"sdd_g82_lights_on"},
+            "sdd_g82_headlightglass":{"simpleFunction":{"lowbea":0.49,"hghbeam":1}, "off":"sdd_g82_glass", "on":"sdd_g82_glass_on", "on_intense":"sdd_g82_glass_on_intense"},
+            "sdd_g82_runninglight":{"simpleFunction":{"running":1}, "off":"sdd_g82_lights", "on":"sdd_g82_lights_on_intense", "on_intense":"sdd_g82_lights_on_intense"},
+            "sdd_g82_reverse":{"simpleFunction":{"reverse":1}, "off":"sdd_g82_lights", "on":"sdd_g82_lights_on_intense", "on_intense":"sdd_g82_lights_on_intense"},
+			 "sdd_g82_reverse_csl":{"simpleFunction":{"reverse":1}, "off":"sdd_g82_lights", "on":"sdd_g82_lights_on_intense", "on_intense":"sdd_g82_lights_on_intense"},
+            "sdd_g82_foglight":{"simpleFunction":{"fog":1}, "off":"sdd_g82_lights", "on":"sdd_g82_lights_on_intense", "on_intense":"sdd_g82_lights_on_intense"},
+			
+			    "sdd_g82_adro_chmsl":{"simpleFunction":{"fog":1}, "off":"RrpbrGlossBlack", "on":"RrpbrGlossBlack", "on_intense":"RrpbrGlossBlack"},
+
+         
+			   "sdd_g82_alarmlight":{"simpleFunction":"alarmSystemActive", "off":"RrpbrMatteBlack", "on":"RrpbrMatteBlack"},
+			   "sdd_g82_alarmglass":{"simpleFunction":"alarmSystemActive", "off":"RrpbrMatteBlack", "on":"RrpbrMatteBlack"},
+			   
+				"sdd_g82_lamp_FL_glass":{"simpleFunction":"lampFL", "off":"sdd_g82_lamp_RR_glass", "on":"sdd_g82_lamp_glass_on"},
+				"sdd_g82_lamp_FR_glass":{"simpleFunction":"lampFR", "off":"sdd_g82_lamp_RR_glass", "on":"sdd_g82_lamp_glass_on"},
+				"sdd_g82_lamphousing_FL":{"simpleFunction":"lampFL", "off":"sdd_g82_lamphousing_RR", "on":"sdd_g82_lamphousing_on"},
+				"sdd_g82_lamphousing_FR":{"simpleFunction":"lampFR", "off":"sdd_g82_lamphousing_RR", "on":"sdd_g82_lamphousing_on"},   
+				"sdd_g82_lamp_FR":{"simpleFunction":"lampFR", "off":"sdd_g82_lamp_RR", "on":"sdd_g82_lamp_on"},
+				"sdd_g82_lamp_FL":{"simpleFunction":"lampFL", "off":"sdd_g82_lamp_RR", "on":"sdd_g82_lamp_on"},
+			   
+			   
+
+"sdd_g82_gauge":{"simpleFunction":{"ignitionLevel":1}, "off":"RrpbrGlossBlack", "on":"sdd_g82_gauge_on", "on_intense":"sdd_g82_gauge_on"},
+"sdd_g82_symbols":{"simpleFunction":{"ignitionLevel":1}, "off":"sdd_g82_symbols", "on":"sdd_g82_symbols_on", "on_intense":"sdd_g82_symbols_on"},
+"RRpbrTertiaryGlow":{"simpleFunction":{"ignitionLevel":1}, "off":"RrpbrGlossBlack", "on":"RRpbrTertiaryGlow", "on_intense":"RRpbrTertiaryGlow"},
+
+"sdd_g82_steerscreen":{"simpleFunction":{"ignitionLevel":1}, "off":"RrpbrGlossBlack", "on":"sdd_g82_steerscreen", "on_intense":"sdd_g82_shiftscreen"},
+"sdd_g82_seatbadge":{"simpleFunction":{"ignitionLevel":1}, "off":"RrpbrGlossBlack", "on":"sdd_g82_seatbadge", "on_intense":"sdd_g82_seatbadge"},
+
+
+//Afterfire
+"sdd_teme_backfire":        {"simpleFunction":{"afterFire2":0.49, "nos":0.49},   "off":"invis", "on":"sdd_backfire", "on_intense":"sdd_backfire_intense"},
+"sdd_teme_backfire_alt":        {"simpleFunction":{"afterFire2":0.49, "nos":0.49},   "off":"invis", "on":"sdd_backfire", "on_intense":"sdd_backfire_intense"},
+				"sdd_teme_backfire2":        {"simpleFunction":{"afterFire2":0.49, "nos":0.49},   "off":"invis", "on":"invis", "on_intense":"sdd_backfire_intense"},
+				"sdd_teme_exhaustinner":        {"simpleFunction":{"afterFire2":0.49, "nos":0.49},   "off":"RrpbrMatteBlack", "on":"sdd_backfire_glow", "on_intense":"sdd_backfire_glow_intense"},
+					"sdd_teme_tipglow1":        {"simpleFunction":{"afterFire2":0.49, "nos":0.49},   "off":"RRpbrAluminumSemiPolish", "on":"sdd_teme_tipglow1", "on_intense":"sdd_teme_tipglow1_intense"},
+            "sdd_teme_tipglow2":        {"simpleFunction":{"afterFire2":0.49, "nos":0.49},   "off":"RRpbrSteel", "on":"sdd_teme_tipglow2", "on_intense":"sdd_teme_tipglow2_intense"},
+
+            //gauge lights
+            "signal_L":{"simpleFunction":"signal_L", "off":"invis", "on":"decals_gauges"},
+            "signal_R":{"simpleFunction":"signal_R", "off":"invis", "on":"decals_gauges"},
+            "checkengine":{"simpleFunction":"checkengine", "off":"invis", "on":"decals_gauges"},
+            //"battery":{"simpleFunction":"battery", "off":"invis", "on":"decals_gauges"},
+            "parkingbrake":{"simpleFunction":"parkingbrakelight", "off":"invis", "on":"decals_gauges"},
+            "lowfuel":{"simpleFunction":"lowfuel", "off":"invis", "on":"decals_gauges"},
+            "lowpressure":{"simpleFunction":"lowpressure", "off":"invis", "on":"decals_gauges"},
+            "abs":{"simpleFunction":"abswarn", "off":"invis", "on":"decals_gauges"},
+            "esc":{"simpleFunction":"esc", "off":"invis", "on":"decals_gauges"},
+            "tcs":{"simpleFunction":"tcs", "off":"invis", "on":"decals_gauges"},
+            "foglight":{"simpleFunction":"fog", "off":"invis", "on":"decals_gauges"},
+            "rearfog":{"simpleFunction":"rearfog", "off":"invis", "on":"decals_gauges"},
+            "oil":{"simpleFunction":"oil", "off":"invis", "on":"decals_gauges"},
+            "lowbeam":{"simpleFunction":"lowhighbeam", "off":"invis", "on":"decals_gauges"},
+            "highbeam":{"simpleFunction":"highbeam", "off":"invis", "on":"decals_gauges"},
+    },
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
+        ["$brakestrength", "range", "", "Brakes", 1, 0.6, 1.0, "Brake Force Multiplier", "Scales the overall brake torque for this setup", {"minDis":60, "maxDis":100}],
+        ["$ffbstrength", "range", "", "Chassis", 1, 0.5, 1.5, "Setup-Specific Force Feedback Multiplier", "Scales the force feedback strength for THIS SETUP ONLY", {"minDis":50, "maxDis":150}],
+    ],
+
+},
+"scintilla_glass_skin_glass_none": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"No Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "none",
+},
+"scintilla_glass_skin_glass_75": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"75% Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "75",
+},
+"scintilla_glass_skin_glass_50": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"50% Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "50",
+},
+"scintilla_glass_skin_glass_35": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"35% Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "35",
+},
+"scintilla_glass_skin_glass_20": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"20% Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "20",
+},
+"scintilla_glass_skin_glass_20": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"20% Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "20",
+},
+"scintilla_glass_skin_glass_15": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"15% Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "15",
+},
+"scintilla_glass_skin_glass_5": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"5% Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "5",
+},
+"scintilla_glass_skin_glass_mirror": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Mirror Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "mirror",
+},
+"scintilla_glass_skin_glass_bmirror": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Blue Mirror Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "bmirror",
+},
+"scintilla_glass_skin_glass_rmirror": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Red Mirror Tint",
+        "value":1200,
+    },
+    "slotType" : "skin_glass",
+    "skinName" : "rmirror",
+},
+"sdd_g82_skin_interior_white": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Silverstone White Interior",
+        "value":1200,
+    },
+    "slotType" : "skin_interior",
+    "skinName" : "",
+},
+"sdd_g82_skin_interior_white2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Individual Ivory White Interior",
+        "value":1200,
+    },
+    "slotType" : "skin_interior",
+    "skinName" : "white2",
+},
+"sdd_g82_skin_interior_black": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Black Interior",
+        "value":1200,
+    },
+    "slotType" : "skin_interior",
+    "skinName" : "black",
+},
+"sdd_g82_skin_interior_red": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Fiona Red Interior",
+        "value":1200,
+    },
+    "slotType" : "skin_interior",
+    "skinName" : "red",
+},
+"sdd_g82_skin_interior_brown": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Tartufo Brown Interior",
+        "value":1200,
+    },
+    "slotType" : "skin_interior",
+    "skinName" : "brown",
+},
+"sdd_g82_skin_interior_blue": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Fjord Blue Interior",
+        "value":1200,
+    },
+    "slotType" : "skin_interior",
+    "skinName" : "blue",
+},
+"sdd_g82_skin_interior_blue2": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Yas Marina Blue Interior",
+        "value":1200,
+    },
+    "slotType" : "skin_interior",
+    "skinName" : "blue2",
+},
+"sdd_g82_skin_interior_orange": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Kyalami Orange Interior",
+        "value":1200,
+    },
+    "slotType" : "skin_interior",
+    "skinName" : "orange",
+},
+"sdd_g82_skin_interior_kith": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"KITH Edition Interior",
+        "value":1200,
+    },
+    "slotType" : "skin_interior",
+    "skinName" : "kith",
+},
+"sdd_g82_skin_drivingacademy": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Driving Academy (Colorable)",
+        "value":3600
+    },
+    "slotType" : "paint_design",
+    "globalSkin" : "drivingacademy"
+},
+}

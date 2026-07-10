@@ -1,0 +1,3948 @@
+{
+  "bastion_glass": {
+    "name": "bastion_glass",
+    "mapTo": "bastion_glass",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.158304796,
+          0.158304796,
+          0.158304796,
+          0.469483614
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucent": true
+  },
+  "bastion_glass_int": {
+    "name": "bastion_glass_int",
+    "mapTo": "bastion_glass_int",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucent": true
+  },
+  "etkc_grille": {
+    "name": "etkc_grille",
+    "mapTo": "etkc_grille",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "mat_47": {
+    "name": "mat_47",
+    "mapTo": "mat_47",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_82_lamp_RR": {
+    "name": "sdd_82_lamp_RR",
+    "mapTo": "sdd_82_lamp_RR",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_aluminumgrip": {
+    "name": "sdd_g82_aluminumgrip",
+    "mapTo": "sdd_g82_aluminumgrip",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_PatternB_Normal.dds",
+        "roughnessFactor": 0.425000012
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_backlightheater": {
+    "name": "sdd_g82_backlightheater",
+    "mapTo": "sdd_g82_backlightheater",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "RED120"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_badge_50th": {
+    "name": "sdd_g82_badge_50th",
+    "mapTo": "sdd_g82_badge_50th",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/bmw_logo_new.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_blindspot_L": {
+    "name": "sdd_g82_blindspot_L",
+    "mapTo": "sdd_g82_blindspot_L",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.318539411,
+          0.318539411,
+          0.318539411,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_blindspot_R": {
+    "name": "sdd_g82_blindspot_R",
+    "mapTo": "sdd_g82_blindspot_R",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.318539411,
+          0.318539411,
+          0.318539411,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_bmwlogo": {
+    "name": "sdd_g82_bmwlogo",
+    "mapTo": "sdd_g82_bmwlogo",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/bmw_badge_003_diff",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": 1,
+        "opacityMap": "/vehicles/sdd_g82/textures/bmw_badge_003_op.png",
+        "roughnessFactor": 0
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "activeLayers": 2,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_bolt": {
+    "name": "sdd_g82_bolt",
+    "mapTo": "sdd_g82_bolt",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/screw_017_diff_b.dds",
+        "normalMap": "/vehicles/sdd_g82/textures/screw_017_nrml.dds",
+        "roughnessFactor": 0.423000008
+      },
+      {
+        "roughnessFactor": null
+      },
+      {
+        "roughnessFactor": null
+      },
+      {
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 188,
+    "alphaTest": true,
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_brakelight_csl": {
+    "name": "sdd_g82_brakelight_csl",
+    "mapTo": "sdd_g82_brakelight_csl",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/light.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_camera": {
+    "name": "sdd_g82_camera",
+    "mapTo": "sdd_g82_camera",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.679252028,
+          0.679252028,
+          0.679252028,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/camera-lens-close-dark-mysterious-600nw-2318841253.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": 1,
+        "roughnessFactor": 0.559000015
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_carbon_ext": {
+    "name": "sdd_g82_carbon_ext",
+    "mapTo": "sdd_g82_carbon_ext",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/002af000",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.512000024,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/002b0000.dds",
+        "normalMapStrength": 1.5,
+        "roughnessFactor": 0.296999991
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_carbon_int": {
+    "name": "sdd_g82_carbon_int",
+    "mapTo": "sdd_g82_carbon_int",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/002af000.dds",
+        "clearCoatBottomNormalMap": "/vehicles/sdd_g82/textures/002b0000.dds",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/002b0000.dds",
+        "normalMapStrength": 1.5,
+        "roughnessFactor": 0.460999995
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_carpet": {
+    "name": "sdd_g82_carpet",
+    "mapTo": "sdd_g82_carpet",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/CarpetDFS",
+        "metallicFactor": 0.559000015,
+        "normalMap": "/vehicles/sdd_g82/textures/CarpetBMP.dds",
+        "roughnessFactor": 0.531000018
+      },
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/CarpetDFS.dds",
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_chassis": {
+    "name": "sdd_g82_chassis",
+    "mapTo": "sdd_g82_chassis",
+    "class": "Material",
+    "Stages": [
+      {
+        "ambientOcclusionMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_aodata.dds",
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_bcolor.dds",
+        "clearCoatFactor": null,
+        "colorPaletteMapUseUV": null,
+        "instanceDiffuse": null,
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_mdata.dds",
+        "normalMap": "vehicles/common/RRpbrPaint/RR_Paint_PBR_n.dds",
+        "normalMapStrength": null,
+        "roughnessMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_rdata.dds"
+      },
+      {
+        "ambientOcclusionMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_aodata.dds",
+        "baseColorFactor": [
+          0.644886017,
+          0.644886017,
+          0.644886017,
+          0.603922009
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMWM4G82_frame_d.png",
+        "clearCoatFactor": 1,
+        "clearCoatMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_ccdata.dds",
+        "colorPaletteMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_skin_metallic_uv1color.dds",
+        "colorPaletteMapUseUV": 1,
+        "instanceDiffuse": true,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/BMWM4G82_frame_n.png",
+        "normalMapStrength": 2,
+        "opacityMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_skin_odata.dds"
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "colorPaletteMapUseUV": null,
+        "instanceDiffuse": null,
+        "metallicFactor": null,
+        "normalMapStrength": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "colorPaletteMapUseUV": null,
+        "instanceDiffuse": null,
+        "metallicFactor": null,
+        "normalMapStrength": null
+      }
+    ],
+    "activeLayers": 2,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_chassis2": {
+    "name": "sdd_g82_chassis2",
+    "mapTo": "sdd_g82_chassis2",
+    "class": "Material",
+    "Stages": [
+      {
+        "ambientOcclusionMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_aodata.dds",
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_bcolor.dds",
+        "clearCoatFactor": null,
+        "colorPaletteMapUseUV": null,
+        "instanceDiffuse": null,
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_mdata.dds",
+        "normalMap": "vehicles/common/RRpbrPaint/RR_Paint_PBR_n.dds",
+        "roughnessMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_rdata.dds"
+      },
+      {
+        "ambientOcclusionMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_aodata.dds",
+        "baseColorFactor": [
+          0.644886017,
+          0.644886017,
+          0.644886017,
+          0.603922009
+        ],
+        "clearCoatFactor": 1,
+        "clearCoatMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_ccdata.dds",
+        "colorPaletteMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_skin_metallic_uv1color.dds",
+        "colorPaletteMapUseUV": 1,
+        "instanceDiffuse": true,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/BMWM4G82_misc_n.png",
+        "opacityMap": "/vehicles/common/RRpbrPaint/RR_Paint_PBR_skin_odata.dds"
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "colorPaletteMapUseUV": null,
+        "instanceDiffuse": null,
+        "metallicFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "colorPaletteMapUseUV": null,
+        "instanceDiffuse": null,
+        "metallicFactor": null
+      }
+    ],
+    "activeLayers": 2,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_chassis_secondary": {
+    "name": "sdd_g82_chassis_secondary",
+    "mapTo": "sdd_g82_chassis_secondary",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.148652807,
+          0.593994081,
+          0.0774578527,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_compbadge": {
+    "name": "sdd_g82_compbadge",
+    "mapTo": "sdd_g82_compbadge",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Exterior_A_Badges_ColourOpacity.dds",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.0810000002,
+        "metallicFactor": 0.40200001,
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Exterior_A_Badges_Normal.dds",
+        "roughnessFactor": 0.5
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_consolescreen": {
+    "name": "sdd_g82_consolescreen",
+    "mapTo": "sdd_g82_consolescreen",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "BMW_M4CompetitionG82_2021_Interior_A_Screens_Emissive"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_corneringlights": {
+    "name": "sdd_g82_corneringlights",
+    "mapTo": "sdd_g82_corneringlights",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_LightFront_A_Light_headlight.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_csl_doorsils": {
+    "name": "sdd_g82_csl_doorsils",
+    "mapTo": "sdd_g82_csl_doorsils",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "interior"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_csl_interior": {
+    "name": "sdd_g82_csl_interior",
+    "mapTo": "sdd_g82_csl_interior",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.564698994,
+          0.564698994,
+          0.564698994,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/interior",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.52700001
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_csl_interior2": {
+    "name": "sdd_g82_csl_interior2",
+    "mapTo": "sdd_g82_csl_interior2",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/grille6",
+        "metallicFactor": 0.657000005,
+        "normalMap": "/vehicles/sdd_g82/textures/grille6_norm.dds",
+        "normalMapStrength": 3,
+        "roughnessFactor": 0.495999992
+      },
+      {
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_csl_seatbadge": {
+    "name": "sdd_g82_csl_seatbadge",
+    "mapTo": "sdd_g82_csl_seatbadge",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/interior",
+        "emissive": true,
+        "emissiveFactor": [
+          19.6078434,
+          0,
+          0
+        ],
+        "metallicFactor": 1
+      },
+      {
+        "emissive": null,
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "emissive": null,
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "emissive": null,
+        "emissiveFactor": null,
+        "metallicFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_csl_seats": {
+    "name": "sdd_g82_csl_seats",
+    "mapTo": "sdd_g82_csl_seats",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.673524976,
+          0.673524976,
+          0.673524976,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/interior",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.512000024
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_cslbadge": {
+    "name": "sdd_g82_cslbadge",
+    "mapTo": "sdd_g82_cslbadge",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/badge.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_dashspeaker": {
+    "name": "sdd_g82_dashspeaker",
+    "mapTo": "sdd_g82_dashspeaker",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.85680902,
+          0.85680902,
+          0.85680902,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_Speaker_053000.dds",
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_Details_Normal.dds",
+        "roughnessFactor": 0.30399999
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_diff_F": {
+    "name": "sdd_g82_diff_F",
+    "mapTo": "sdd_g82_diff_F",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.272590011,
+          0.272590011,
+          0.272590011,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0.40200001
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_doorlabels": {
+    "name": "sdd_g82_doorlabels",
+    "mapTo": "sdd_g82_doorlabels",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_Labels_ColourOpacity.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaRef": 4,
+    "alphaTest": true,
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_doorsilglow": {
+    "name": "sdd_g82_doorsilglow",
+    "mapTo": "sdd_g82_doorsilglow",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_drl_w": {
+    "name": "sdd_g82_drl_w",
+    "mapTo": "sdd_g82_drl_w",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/lightdim_alpha50",
+        "emissiveFactor": [
+          12.5490198,
+          12.5490198,
+          15.6862745
+        ],
+        "emissiveMap": "/vehicles/sdd_g82/textures/lightdim_alpha50.dds",
+        "metallicFactor": 1,
+        "opacityMap": "/vehicles/sdd_g82/textures/lightdim_alpha50.dds",
+        "roughnessFactor": 0
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "dynamicCubemap": true,
+    "translucent": true,
+    "translucentBlendOp": "AddAlpha",
+    "version": 1.5
+  },
+  "sdd_g82_drlglass": {
+    "name": "sdd_g82_drlglass",
+    "mapTo": "sdd_g82_drlglass",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.255407006,
+          0.255407006,
+          0.255407006,
+          0.727699995
+        ],
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "emissiveFactor": [
+          0.123671003,
+          0.123671003,
+          0.123671003
+        ],
+        "metallicFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissiveFactor": null,
+        "metallicFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucent": true,
+    "translucentBlendOp": "AddAlpha",
+    "version": 1.5
+  },
+  "sdd_g82_enggrille": {
+    "name": "sdd_g82_enggrille",
+    "mapTo": "sdd_g82_enggrille",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.495968014,
+          0.495968014,
+          0.495968014,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M2G87_2023_Engine_PatternA_MaskAOSOOpacity.dds",
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M2G87_2023_Engine_PatternA_Normal.dds",
+        "opacityMap": "/vehicles/sdd_g82/textures/BMW_M2G87_2023_Engine_PatternA_MaskAOSOOpacity.dds"
+      },
+      {
+        "baseColorFactor": null
+      },
+      {
+        "baseColorFactor": null
+      },
+      {
+        "baseColorFactor": null
+      }
+    ],
+    "alphaRef": 59,
+    "alphaTest": true,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_exhaust": {
+    "name": "sdd_g82_exhaust",
+    "mapTo": "sdd_g82_exhaust",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.610520005,
+          0.50670898,
+          0.460155994,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0.358999997
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_exhaust_001": {
+    "name": "sdd_g82_exhaust_001",
+    "mapTo": "sdd_g82_exhaust.001",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.2202546,
+          0.173842296,
+          0.153029501,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_fabricliner": {
+    "name": "sdd_g82_fabricliner",
+    "mapTo": "sdd_g82_fabricliner",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.925540984,
+          0.925540984,
+          0.925540984,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/003d2000.dds",
+        "metallicFactor": 0.550999999,
+        "normalMap": "/vehicles/sdd_g82/textures/003d4000.dds",
+        "roughnessFactor": 0.538999975
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_glass": {
+    "name": "sdd_g82_glass",
+    "mapTo": "sdd_g82_glass",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.639159024,
+          0.639159024,
+          0.639159024,
+          0.485915005
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/headlightglass.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": 1,
+        "opacityFactor": 0.298999995,
+        "roughnessFactor": 0,
+        "roughnessMap": "/vehicles/sdd_g82/textures/headlightglass.png"
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucent": true,
+    "translucentBlendOp": "AddAlpha",
+    "version": 1.5
+  },
+  "sdd_g82_glossred": {
+    "name": "sdd_g82_glossred",
+    "mapTo": "sdd_g82_glossred",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.55960077,
+          0,
+          0.000539197994,
+          1
+        ],
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "roughnessFactor": 0.150999993
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_headlightstickers": {
+    "name": "sdd_g82_headlightstickers",
+    "mapTo": "sdd_g82_headlightstickers",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Engine_A_Labels_ColourOpacity.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaRef": 111,
+    "alphaTest": true,
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_hexstitch": {
+    "name": "sdd_g82_hexstitch",
+    "mapTo": "sdd_g82_hexstitch",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/stitch_000_bmw.color.dds",
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/stitch_000_nrml.dds",
+        "opacityMap": "/vehicles/sdd_g82/textures/stitch_000_bmw_op.png",
+        "roughnessFactor": 0.504000008
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 45,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_highbeam": {
+    "name": "sdd_g82_highbeam",
+    "mapTo": "sdd_g82_highbeam",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/bmw_m4competitiong82_2021_lightfront_a_light_headlight"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_kwpurple": {
+    "name": "sdd_g82_kwpurple",
+    "mapTo": "sdd_g82_kwpurple",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.417409986,
+          0,
+          0.462322801,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_kwyellow": {
+    "name": "sdd_g82_kwyellow",
+    "mapTo": "sdd_g82_kwyellow",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.463713706,
+          0.392796487,
+          0,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_lamp_RR_glass": {
+    "name": "sdd_g82_lamp_RR_glass",
+    "mapTo": "sdd_g82_lamp_RR_glass",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0,
+          0,
+          0,
+          0.485915482
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucent": true
+  },
+  "sdd_g82_lamphousing_RR": {
+    "name": "sdd_g82_lamphousing_RR",
+    "mapTo": "sdd_g82_lamphousing_RR",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.318539411,
+          0.318539411,
+          0.318539411,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_leather": {
+    "name": "sdd_g82_leather",
+    "mapTo": "sdd_g82_leather",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.306955993,
+          0.306955993,
+          0.306955993,
+          1
+        ],
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/leather_black_nrml.dds",
+        "roughnessFactor": 0.455000013
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_leather2": {
+    "name": "sdd_g82_leather2",
+    "mapTo": "sdd_g82_leather2",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/Leather_2.dds",
+        "normalMap": "/vehicles/sdd_g82/textures/Leather_1B_nrml.dds",
+        "normalMapStrength": 2,
+        "roughnessFactor": 0.869000018
+      },
+      {
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_lowbeam": {
+    "name": "sdd_g82_lowbeam",
+    "mapTo": "sdd_g82_lowbeam",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/bmw_m4competitiong82_2021_lightfront_a_light_headlight"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_mattesymbols": {
+    "name": "sdd_g82_mattesymbols",
+    "mapTo": "sdd_g82_mattesymbols",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.278317004,
+          0.278317004,
+          0.278317004,
+          1
+        ],
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_LabelsEmissive_nrml.dds",
+        "roughnessFactor": 0.347000003
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_mirror_signal_L": {
+    "name": "sdd_g82_mirror_signal_L",
+    "mapTo": "sdd_g82_mirror_signal_L",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/bmw_m4competitiong82_2021_lightfront_a_light_headlight"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_mirror_signal_R": {
+    "name": "sdd_g82_mirror_signal_R",
+    "mapTo": "sdd_g82_mirror_signal_R",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/bmw_m4competitiong82_2021_lightfront_a_light_headlight"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_mstripe": {
+    "name": "sdd_g82_mstripe",
+    "mapTo": "sdd_g82_mstripe",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M2G87_2023_Exterior_A_ManufacturerPlate_Colour.dds",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_net_csl": {
+    "name": "sdd_g82_net_csl",
+    "mapTo": "sdd_g82_net_csl",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.765166998,
+          0.765166998,
+          0.765166998,
+          1
+        ],
+        "normalMap": "/vehicles/sdd_g82/textures/grille5_norm.dds"
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "alphaRef": 81,
+    "alphaTest": true,
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_orange": {
+    "name": "sdd_g82_orange",
+    "mapTo": "sdd_g82_orange",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "rgbafff69a18"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_orangeplastic": {
+    "name": "sdd_g82_orangeplastic",
+    "mapTo": "sdd_g82_orangeplastic",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.730800986,
+          0.397294998,
+          0.282923996,
+          1
+        ],
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": 0.638999999,
+        "roughnessFactor": 0.515999973
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_platelights": {
+    "name": "sdd_g82_platelights",
+    "mapTo": "sdd_g82_platelights",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_LightRear_A_Light_Colour_a90.dds",
+        "metallicFactor": 0.519999981,
+        "roughnessFactor": 0.453000009
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_reflector": {
+    "name": "sdd_g82_reflector",
+    "mapTo": "sdd_g82_reflector",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/bmw_m4competitiong82_2021_lightrear_a_light_red"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_reflector_R": {
+    "name": "sdd_g82_reflector_R",
+    "mapTo": "sdd_g82_reflector_R",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/PatternReflectorA_red64",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": 0.523999989,
+        "normalMap": "/vehicles/sdd_g82/textures/PatternReflectorA_Normal.dds",
+        "normalMapStrength": 20,
+        "roughnessFactor": 0
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_reflector_R2": {
+    "name": "sdd_g82_reflector_R2",
+    "mapTo": "sdd_g82_reflector_R2",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.467330009,
+          0,
+          0,
+          1
+        ],
+        "metallicFactor": 0.703000009,
+        "roughnessFactor": 0
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_reverse": {
+    "name": "sdd_g82_reverse",
+    "mapTo": "sdd_g82_reverse",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_LightRear_A_Light_Colour.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_reverse_csl": {
+    "name": "sdd_g82_reverse_csl",
+    "mapTo": "sdd_g82_reverse_csl",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/light.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_roofliner": {
+    "name": "sdd_g82_roofliner",
+    "mapTo": "sdd_g82_roofliner",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/fabrica_surface_addedroughnessaoso",
+        "metallicFactor": 0.432999998,
+        "normalMap": "/vehicles/sdd_g82/textures/FabricA_Surface_Normal.dds",
+        "normalMapStrength": 1.5,
+        "roughnessFactor": 0.508000016
+      },
+      {
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "normalMapStrength": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "translucentRecvShadows": true,
+    "version": 1.5
+  },
+  "sdd_g82_s58_belt": {
+    "name": "sdd_g82_s58_belt",
+    "mapTo": "sdd_g82_s58_belt",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.0540403016,
+          0.0540403016,
+          0.0540403016,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_s58_engine": {
+    "name": "sdd_g82_s58_engine",
+    "mapTo": "sdd_g82_s58_engine",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.564698994,
+          0.564698994,
+          0.564698994,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0.197999999
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_s58_transmission": {
+    "name": "sdd_g82_s58_transmission",
+    "mapTo": "sdd_g82_s58_transmission",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.404325008,
+          0.404325008,
+          0.404325008,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0.186000004
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_screen": {
+    "name": "sdd_g82_screen",
+    "mapTo": "sdd_g82_screen",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "baseColorMap": "@sdd_g82_screen",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "emissive": true,
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveMap": "@sdd_g82_screen",
+        "metallicFactor": 1,
+        "roughnessFactor": 0
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "emissiveFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_screws": {
+    "name": "sdd_g82_screws",
+    "mapTo": "sdd_g82_screws",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/screw_017_diff_b.dds",
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "normalMap": "/vehicles/sdd_g82/textures/screw_017_nrml.dds"
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "alphaRef": 28,
+    "alphaTest": true,
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_scrollgrip": {
+    "name": "sdd_g82_scrollgrip",
+    "mapTo": "sdd_g82_scrollgrip",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/bmw_m4competitiong82_2021_interior_patternb_010000",
+        "metallicFactor": 0.508000016,
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_PatternB_Normal.dds",
+        "roughnessFactor": 0.409999996
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_seatbadge": {
+    "name": "sdd_g82_seatbadge",
+    "mapTo": "sdd_g82_seatbadge",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/bmw_emblem_024_basecoloralpha_fjzo9sl.dds",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "emissiveFactor": [
+          5.15607882,
+          7.11121511,
+          7.5999999
+        ],
+        "emissiveMap": "/vehicles/sdd_g82/textures/bmw_emblem_024_basecoloralpha_fjzo9sl.dds",
+        "roughnessFactor": 0
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissiveFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissiveFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissiveFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_seatbelt": {
+    "name": "sdd_g82_seatbelt",
+    "mapTo": "sdd_g82_seatbelt",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/SeatBelDFS_B.dds",
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/SeatBelDFS_nrml.dds",
+        "roughnessFactor": 0.123999998
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_seatbeltstripe": {
+    "name": "sdd_g82_seatbeltstripe",
+    "mapTo": "sdd_g82_seatbeltstripe",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M2G87_2023_Interior_A_Stitches_Colour.dds",
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M2G87_2023_Interior_A_Stitches_Normal.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_seatdots": {
+    "name": "sdd_g82_seatdots",
+    "mapTo": "sdd_g82_seatdots",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.168626994,
+          0.168626994,
+          0.168626994,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_StitchesPatternA_MaterialAOSOMask_w.png",
+        "colorPaletteMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_StitchesPatternA_MaterialAOSOMask.dds",
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_StitchesPatternA_Normal.dds",
+        "roughnessFactor": 0.495999992
+      },
+      {
+        "baseColorFactor": null,
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_StitchesPatternA_MaterialAOSOMask.dds",
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_StitchesPatternA_Normal.dds",
+        "opacityMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_StitchesPatternA_MaterialAOSOMask.dds",
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_seatdown_symbols": {
+    "name": "sdd_g82_seatdown_symbols",
+    "mapTo": "sdd_g82_seatdown_symbols",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Boot_A_Labels_ColourOpacity.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaRef": 41,
+    "alphaTest": true,
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_speakergrille": {
+    "name": "sdd_g82_speakergrille",
+    "mapTo": "sdd_g82_speakergrille",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.249678999,
+          0.249678999,
+          0.249678999,
+          1
+        ],
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M2G87_2023_Engine_PatternA_Normal.dds",
+        "opacityFactor": 0.81400001,
+        "opacityMap": "/vehicles/sdd_g82/textures/BMW_M2G87_2023_Engine_PatternA_MaskAOSOOpacity.dds",
+        "roughnessFactor": 0.432999998
+      },
+      {
+        "baseColorFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 34,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_speakers": {
+    "name": "sdd_g82_speakers",
+    "mapTo": "sdd_g82_speakers",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M2G87_2023_Engine_PatternA_MaskAOSOOpacity.dds",
+        "metallicFactor": 0.845000029,
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M2G87_2023_Engine_PatternA_Normal.dds",
+        "roughnessFactor": 0.470999986
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_steermbadge": {
+    "name": "sdd_g82_steermbadge",
+    "mapTo": "sdd_g82_steermbadge",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/bmw_emblem_096_basecoloralpha_jfjc8jq",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": 0.852999985,
+        "roughnessFactor": 0.143000007
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_steersymbols": {
+    "name": "sdd_g82_steersymbols",
+    "mapTo": "sdd_g82_steersymbols",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_Details_ao",
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_Details_Normal.dds",
+        "opacityMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_Details_ao.dds"
+      },
+      {
+        "metallicFactor": null
+      },
+      {
+        "metallicFactor": null
+      },
+      {
+        "metallicFactor": null
+      }
+    ],
+    "alphaRef": 43,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_stitch1": {
+    "name": "sdd_g82_stitch1",
+    "mapTo": "sdd_g82_stitch1",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/stitch_002w_glos_rewise",
+        "metallicFactor": 0.672999978,
+        "normalMap": "/vehicles/sdd_g82/textures/stitch_002_nrml.dds",
+        "opacityMap": "/vehicles/sdd_g82/textures/stitch_002_OP.png",
+        "roughnessFactor": 0.515999973
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 37,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_stitch1_steer": {
+    "name": "sdd_g82_stitch1_steer",
+    "mapTo": "sdd_g82_stitch1_steer",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.381415009,
+          0.381415009,
+          0.381415009,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/stitch_002w_glos_rewise",
+        "metallicFactor": 0.400999993,
+        "normalMap": "/vehicles/sdd_g82/textures/stitch_002_nrml.dds",
+        "opacityMap": "/vehicles/sdd_g82/textures/stitch_002_OP.png",
+        "roughnessFactor": 0.47299999
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 52,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_stitch2": {
+    "name": "sdd_g82_stitch2",
+    "mapTo": "sdd_g82_stitch2",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/stitch_003_bb",
+        "metallicFactor": 0.586000025,
+        "normalMap": "/vehicles/sdd_g82/textures/stitch_003_gap_nrml.dds",
+        "opacityMap": "/vehicles/sdd_g82/textures/stitch_003_OP.png",
+        "roughnessFactor": 0.735000014
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 191,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_stitchseam": {
+    "name": "sdd_g82_stitchseam",
+    "mapTo": "sdd_g82_stitchseam",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/stitch_005"
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaRef": 29,
+    "alphaTest": true,
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_suede": {
+    "name": "sdd_g82_suede",
+    "mapTo": "sdd_g82_suede",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/003d2000.dds",
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/sdd_g82/textures/003d4000.dds",
+        "roughnessFactor": 0.586000025
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_suspension": {
+    "name": "sdd_g82_suspension",
+    "mapTo": "sdd_g82_suspension",
+    "class": "Material",
+    "Stages": [
+      {
+        "ambientOcclusionMap": "/vehicles/sdd_g82/textures/sdd_g82_mechanical_ao.data.DDS",
+        "baseColorMap": "/vehicles/sdd_g82/textures/sdd_g82_mechanical_b.DDS",
+        "metallicFactor": 1,
+        "metallicMap": "/vehicles/sdd_g82/textures/sdd_g82_mechanical_m.data.DDS",
+        "normalMap": "/vehicles/sdd_g82/textures/sdd_g82_mechanical_nm.normal.DDS",
+        "roughnessFactor": 0.635999978,
+        "roughnessMap": "/vehicles/sdd_g82/textures/sdd_g82_mechanical_r.data.DDS"
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_symbols": {
+    "name": "sdd_g82_symbols",
+    "mapTo": "sdd_g82_symbols",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.524605989,
+          0.524605989,
+          0.524605989,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_LabelsEmissive_ColourOpacity.dds",
+        "metallicFactor": 1,
+        "opacityMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_LabelsEmissive_053000.dds",
+        "roughnessFactor": 0.479999989
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 14,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_symbols_b": {
+    "name": "sdd_g82_symbols_b",
+    "mapTo": "sdd_g82_symbols_b",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.828171015,
+          0.828171015,
+          0.828171015,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_LabelsEmissive_053000",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": 0.319999993,
+        "opacityMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_LabelsEmissive_053000.dds",
+        "roughnessFactor": 0.52700001
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 10,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_symbols_b_off": {
+    "name": "sdd_g82_symbols_b_off",
+    "mapTo": "sdd_g82_symbols_b_off",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_LabelsEmissive_053000.dds",
+        "metallicFactor": 0.760999978,
+        "opacityMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_Interior_A_LabelsEmissive_053000.dds",
+        "roughnessFactor": 0.56099999
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 18,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_taillight_csl": {
+    "name": "sdd_g82_taillight_csl",
+    "mapTo": "sdd_g82_taillight_csl",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/light.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_taillightblack": {
+    "name": "sdd_g82_taillightblack",
+    "mapTo": "sdd_g82_taillightblack",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_LightRear_A_Light_Colour.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_taillightglass": {
+    "name": "sdd_g82_taillightglass",
+    "mapTo": "sdd_g82_taillightglass",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.490240008,
+          0.0134490002,
+          0,
+          0.523473978
+        ],
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0,
+        "metallicFactor": 0.754999995,
+        "opacityFactor": 0.43599999,
+        "roughnessFactor": 0
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucent": true,
+    "version": 1.5
+  },
+  "sdd_g82_taillighthousing_csl": {
+    "name": "sdd_g82_taillighthousing_csl",
+    "mapTo": "sdd_g82_taillighthousing_csl",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.753711998,
+          0.753711998,
+          0.753711998,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/light",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.492000014,
+        "metallicFactor": 1,
+        "roughnessFactor": 0.27700001
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "metallicFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_taillightlogo": {
+    "name": "sdd_g82_taillightlogo",
+    "mapTo": "sdd_g82_taillightlogo",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          0.306955993,
+          0.306955993,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_LightRear_A_Details_097000.dds",
+        "normalMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_LightRear_A_Details_Normal.dds",
+        "opacityMap": "/vehicles/sdd_g82/textures/BMW_M4CompetitionG82_2021_LightRear_A_Details_MaskAOSOOpacity.dds"
+      },
+      {
+        "baseColorFactor": null
+      },
+      {
+        "baseColorFactor": null
+      },
+      {
+        "baseColorFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_taillightred": {
+    "name": "sdd_g82_taillightred",
+    "mapTo": "sdd_g82_taillightred",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.0133830504,
+          0.00123348599,
+          0.000136208997,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_tailsignal_L_csl": {
+    "name": "sdd_g82_tailsignal_L_csl",
+    "mapTo": "sdd_g82_tailsignal_L_csl",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/light.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_tailsignal_R_csl": {
+    "name": "sdd_g82_tailsignal_R_csl",
+    "mapTo": "sdd_g82_tailsignal_R_csl",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/vehicles/sdd_g82/textures/light.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_vin": {
+    "name": "sdd_g82_vin",
+    "mapTo": "sdd_g82_vin",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.736528993,
+          0.736528993,
+          0.736528993,
+          1
+        ],
+        "baseColorMap": "/vehicles/sdd_g82/textures/s-l1200.jpg",
+        "metallicFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_void": {
+    "name": "sdd_g82_void",
+    "mapTo": "sdd_g82_void",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "sdd_g82_washerfluid": {
+    "name": "sdd_g82_washerfluid",
+    "mapTo": "sdd_g82_washerfluid",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.115252003,
+          0.322293997,
+          0.461602002,
+          1
+        ],
+        "roughnessFactor": 0.389999986
+      },
+      {
+        "baseColorFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "sdd_g82_washers": {
+    "name": "sdd_g82_washers",
+    "mapTo": "sdd_g82_washers",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ],
+        "metallicFactor": 1,
+        "opacityFactor": 0.381999999,
+        "opacityMap": "/vehicles/sdd_g82/textures/screw_022_op.png",
+        "roughnessFactor": 0.307999998
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "metallicFactor": null,
+        "opacityFactor": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 253,
+    "alphaTest": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "vehicle_badges_014": {
+    "name": "vehicle_badges_014",
+    "mapTo": "vehicle_badges.014",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_badges_015": {
+    "name": "vehicle_badges_015",
+    "mapTo": "vehicle_badges.015",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_badges_016": {
+    "name": "vehicle_badges_016",
+    "mapTo": "vehicle_badges.016",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_badges_021": {
+    "name": "vehicle_badges_021",
+    "mapTo": "vehicle_badges.021",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_badges_028": {
+    "name": "vehicle_badges_028",
+    "mapTo": "vehicle_badges.028",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_badges_029": {
+    "name": "vehicle_badges_029",
+    "mapTo": "vehicle_badges.029",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_cloth": {
+    "name": "vehicle_cloth",
+    "mapTo": "vehicle_cloth",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "interior"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_dash_emissive_001": {
+    "name": "vehicle_dash_emissive_001",
+    "mapTo": "vehicle_dash_emissive.001",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_dash_emissive_002": {
+    "name": "vehicle_dash_emissive_002",
+    "mapTo": "vehicle_dash_emissive.002",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_decal2_003": {
+    "name": "vehicle_decal2_003",
+    "mapTo": "vehicle_decal2.003",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_detail2": {
+    "name": "vehicle_detail2",
+    "mapTo": "vehicle_detail2",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "int_nappablack"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_detail2_001": {
+    "name": "vehicle_detail2_001",
+    "mapTo": "vehicle_detail2.001",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "intalcantarakith"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_detail2_002": {
+    "name": "vehicle_detail2_002",
+    "mapTo": "vehicle_detail2.002",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "int_nappablue"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_detail2_004": {
+    "name": "vehicle_detail2_004",
+    "mapTo": "vehicle_detail2.004",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "intplastick"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_detail2_006": {
+    "name": "vehicle_detail2_006",
+    "mapTo": "vehicle_detail2.006",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "intkith"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_detail2_008": {
+    "name": "vehicle_detail2_008",
+    "mapTo": "vehicle_detail2.008",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "kithleather"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_interior": {
+    "name": "vehicle_interior",
+    "mapTo": "vehicle_interior",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_interior_001": {
+    "name": "vehicle_interior_001",
+    "mapTo": "vehicle_interior.001",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_interior_004": {
+    "name": "vehicle_interior_004",
+    "mapTo": "vehicle_interior.004",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_interior_005": {
+    "name": "vehicle_interior_005",
+    "mapTo": "vehicle_interior.005",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_licenseplate": {
+    "name": "vehicle_licenseplate",
+    "mapTo": "vehicle_licenseplate",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_lightsemissive_010": {
+    "name": "vehicle_lightsemissive_010",
+    "mapTo": "vehicle_lightsemissive.010",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "light"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_022": {
+    "name": "vehicle_mesh_022",
+    "mapTo": "vehicle_mesh.022",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_023": {
+    "name": "vehicle_mesh_023",
+    "mapTo": "vehicle_mesh.023",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_029": {
+    "name": "vehicle_mesh_029",
+    "mapTo": "vehicle_mesh.029",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_030": {
+    "name": "vehicle_mesh_030",
+    "mapTo": "vehicle_mesh.030",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_031": {
+    "name": "vehicle_mesh_031",
+    "mapTo": "vehicle_mesh.031",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_038": {
+    "name": "vehicle_mesh_038",
+    "mapTo": "vehicle_mesh.038",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_044": {
+    "name": "vehicle_mesh_044",
+    "mapTo": "vehicle_mesh.044",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_050": {
+    "name": "vehicle_mesh_050",
+    "mapTo": "vehicle_mesh.050",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_053": {
+    "name": "vehicle_mesh_053",
+    "mapTo": "vehicle_mesh.053",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_058": {
+    "name": "vehicle_mesh_058",
+    "mapTo": "vehicle_mesh.058",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_059": {
+    "name": "vehicle_mesh_059",
+    "mapTo": "vehicle_mesh.059",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_060": {
+    "name": "vehicle_mesh_060",
+    "mapTo": "vehicle_mesh.060",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_061": {
+    "name": "vehicle_mesh_061",
+    "mapTo": "vehicle_mesh.061",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_062": {
+    "name": "vehicle_mesh_062",
+    "mapTo": "vehicle_mesh.062",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_063": {
+    "name": "vehicle_mesh_063",
+    "mapTo": "vehicle_mesh.063",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_065": {
+    "name": "vehicle_mesh_065",
+    "mapTo": "vehicle_mesh.065",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_066": {
+    "name": "vehicle_mesh_066",
+    "mapTo": "vehicle_mesh.066",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_067": {
+    "name": "vehicle_mesh_067",
+    "mapTo": "vehicle_mesh.067",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_070": {
+    "name": "vehicle_mesh_070",
+    "mapTo": "vehicle_mesh.070",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_073": {
+    "name": "vehicle_mesh_073",
+    "mapTo": "vehicle_mesh.073",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "b010"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_078": {
+    "name": "vehicle_mesh_078",
+    "mapTo": "vehicle_mesh.078",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_080": {
+    "name": "vehicle_mesh_080",
+    "mapTo": "vehicle_mesh.080",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_081": {
+    "name": "vehicle_mesh_081",
+    "mapTo": "vehicle_mesh.081",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_085": {
+    "name": "vehicle_mesh_085",
+    "mapTo": "vehicle_mesh.085",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_086": {
+    "name": "vehicle_mesh_086",
+    "mapTo": "vehicle_mesh.086",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_087": {
+    "name": "vehicle_mesh_087",
+    "mapTo": "vehicle_mesh.087",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_091": {
+    "name": "vehicle_mesh_091",
+    "mapTo": "vehicle_mesh.091",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_092": {
+    "name": "vehicle_mesh_092",
+    "mapTo": "vehicle_mesh.092",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_093": {
+    "name": "vehicle_mesh_093",
+    "mapTo": "vehicle_mesh.093",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_094": {
+    "name": "vehicle_mesh_094",
+    "mapTo": "vehicle_mesh.094",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_095": {
+    "name": "vehicle_mesh_095",
+    "mapTo": "vehicle_mesh.095",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_096": {
+    "name": "vehicle_mesh_096",
+    "mapTo": "vehicle_mesh.096",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_097": {
+    "name": "vehicle_mesh_097",
+    "mapTo": "vehicle_mesh.097",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_099": {
+    "name": "vehicle_mesh_099",
+    "mapTo": "vehicle_mesh.099",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_101": {
+    "name": "vehicle_mesh_101",
+    "mapTo": "vehicle_mesh.101",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_102": {
+    "name": "vehicle_mesh_102",
+    "mapTo": "vehicle_mesh.102",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_106": {
+    "name": "vehicle_mesh_106",
+    "mapTo": "vehicle_mesh.106",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "plastic"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_mesh_107": {
+    "name": "vehicle_mesh_107",
+    "mapTo": "vehicle_mesh.107",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "pbr_rim_carbon_r"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_paint1": {
+    "name": "vehicle_paint1",
+    "mapTo": "vehicle_paint1",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_paint1_001": {
+    "name": "vehicle_paint1_001",
+    "mapTo": "vehicle_paint1.001",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_tire": {
+    "name": "vehicle_tire",
+    "mapTo": "vehicle_tire",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_tire_001": {
+    "name": "vehicle_tire_001",
+    "mapTo": "vehicle_tire.001",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_tire_002": {
+    "name": "vehicle_tire_002",
+    "mapTo": "vehicle_tire.002",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_tire_003": {
+    "name": "vehicle_tire_003",
+    "mapTo": "vehicle_tire.003",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_tire_008": {
+    "name": "vehicle_tire_008",
+    "mapTo": "vehicle_tire.008",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_tire_012": {
+    "name": "vehicle_tire_012",
+    "mapTo": "vehicle_tire.012",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_vehglass_008": {
+    "name": "vehicle_vehglass_008",
+    "mapTo": "vehicle_vehglass.008",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "vehicle_vehglass_inner_001": {
+    "name": "vehicle_vehglass_inner_001",
+    "mapTo": "vehicle_vehglass_inner.001",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.800000012,
+          0.800000012,
+          0.800000012,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "0-100 km/h": 3.7,
+  "0-100 mph": 7.6,
+  "0-120 mph": 10.5,
+  "0-200 km/h": 10.6,
+  "0-60 mph": 3.6,
+  "100-0 km/h": 32.0,
+  "100-200 km/h": 6.9,
+  "60-0 mph": 105,
+  "60-100 mph": 4.0,
+  "60-120 mph": 6.9,
+  "Body Style": "Coupe",
+  "BoundingBox": [
+    [
+      -0.73,
+      -2.12,
+      -0.165
+    ],
+    [
+      1.39,
+      2.33,
+      1.16
+    ]
+  ],
+  "Braking G": 1.15,
+  "Config Type": "Factory",
+  "Configuration": "G82 M4 CSL (DCT)",
+  "Description": "Limited edition (1,000 units) lightweight performance variant with a 3.0L twin-turbocharged inline-6 engine (S58) tuned to 543 hp. Features carbon fiber components, reduced sound insulation, and track-focused suspension. CSL stands for 'Competition, Sport, Lightweight'.",
+  "Drag Times": {
+    "time_1000": 10.62,
+    "time_1_4": 12.20,
+    "time_1_8": 7.95,
+    "time_330": 5.25,
+    "time_60": 2.19,
+    "velAt_1_4": 51.80,
+    "velAt_1_8": 40.95
+  },
+  "Drivetrain": "RWD",
+  "Fuel Type": "Gasoline",
+  "Induction Type": "Twin Turbo",
+  "Off-Road Score": 30,
+  "Population": 1000,
+  "Power": 543,
+  "PowerPeakRPM": "6250",
+  "Propulsion": "ICE",
+  "Top Speed": 81.57,
+  "Torque": 479,
+  "TorquePeakRPM": "2750 - 5950",
+  "Transmission": "Automatic",
+  "Value": 139900,
+  "Weight": 3640,
+  "Weight/Power": 6.70,
+  "defaultPaintName1": "Skyscraper Gray"
+}
